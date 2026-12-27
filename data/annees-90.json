@@ -1,0 +1,74 @@
+[
+{
+"text": "Quel petit animal virtuel sur porte-clés fallait-il nourrir en 1997 ?",
+"options": ["Furby", "Tamagotchi", "Polly Pocket", "Digimon"],
+"correct": 1,
+"note": "Créé par Bandai, le Tamagotchi a envahi toutes les cours de récré."
+},
+{
+"text": "Dans "Friends", quel est le nom du café où la bande se retrouve ?",
+"options": ["Central Perk", "Monk’s Café", "MacLaren’s", "Luke’s Diner"],
+"correct": 0,
+"note": "Le célèbre canapé orange du Central Perk !"
+},
+{
+"text": "Quelle console portable de Nintendo avait un écran monochrome vert ?",
+"options": ["Game Gear", "Game Boy", "Game Boy Advance", "PSP"],
+"correct": 1,
+"note": "La Game Boy originale est sortie en 1989 (1990 en Europe)."
+},
+{
+"text": "Quel groupe a chanté le tube "Wannabe" en 1996 ?",
+"options": ["All Saints", "Destiny's Child", "Spice Girls", "Atomic Kitten"],
+"correct": 2,
+"note": "Un des singles les plus vendus de l’histoire."
+},
+{
+"text": "Quel logiciel de messagerie instantanée avait un logo de deux bonhommes ?",
+"options": ["Skype", "MSN Messenger", "ICQ", "AIM"],
+"correct": 1,
+"note": "Le fameux "Wizz" de MSN Messenger !"
+},
+{
+"text": "Quel film d’animation Pixar est sorti en premier en 1995 ?",
+"options": ["1001 Pattes", "Toy Story", "Monstres & Cie", "Le Monde de Nemo"],
+"correct": 1,
+"note": "Toy Story a été le premier long-métrage entièrement en images de synthèse."
+},
+{
+"text": "Quelle série met en scène Buffy Summers ?",
+"options": ["Charmed", "Smallville", "Buffy contre les vampires", "Sabrina"],
+"correct": 2,
+"note": "Diffusée à partir de 1997."
+},
+{
+"text": "Quelle carte mémoire était célèbre sur PlayStation 1 ?",
+"options": ["Carte SD", "Memory Card", "SmartMedia", "CompactFlash"],
+"correct": 1,
+"note": "Indispensable pour sauvegarder sa partie de Crash Bandicoot."
+},
+{
+"text": "Quel lecteur audio numérique a été lancé par Apple en 2001 ?",
+"options": ["Walkman", "iPod", "Zune", "Discman"],
+"correct": 1,
+"note": "Avec son slogan "1 000 chansons dans votre poche"."
+},
+{
+"text": "Quel personnage porte une salopette rouge et une casquette "M" ?",
+"options": ["Luigi", "Sonic", "Mario", "Rayman"],
+"correct": 2,
+"note": "La mascotte emblématique de Nintendo."
+},
+{
+"text": "Quel film avec Leonardo DiCaprio est sorti en 1997 ?",
+"options": ["Inception", "Titanic", "Aviator", "Attrape-moi si tu peux"],
+"correct": 1,
+"note": "Réalisé par James Cameron, il a battu tous les records au box-office."
+},
+{
+"text": "Quelle émission musicale faisait voter par SMS pour des chanteurs en château ?",
+"options": ["Popstars", "Star Academy", "Nouvelle Star", "X Factor"],
+"correct": 1,
+"note": "Lancée en 2001 sur TF1."
+}
+]

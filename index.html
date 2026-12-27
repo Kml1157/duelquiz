@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DuelQuiz — Affronte tes proches</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Polices Google Fonts festives et lisibles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Fredoka', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Arrière-plan festif, lumineux et ultra-coloré (style jeu mobile viral) */
+    body {
+      background: linear-gradient(135deg, #4f46e5 0%, #9333ea 35%, #ec4899 70%, #f97316 100%);
+      background-size: 250% 250%;
+      animation: gradientShift 12s ease infinite;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Cartes style jeu mobile rond et contrasté */
+    .game-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: #1e1b4b;
+      border-radius: 2rem;
+      box-shadow: 0 20px 40px -12px rgba(30, 27, 75, 0.35), 0 8px 0 rgba(30, 27, 75, 0.12);
+    }
+
+    /* Boutons 3D tactiles façon "Candy" */
+    .btn-3d {
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+    }
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(4px);
+    }
+    .btn-primary-3d {
+      background: linear-gradient(180deg, #ff6b6b 0%, #e11d48 100%);
+      box-shadow: 0 6px 0 #9f1239, 0 12px 24px rgba(225, 29, 72, 0.35);
+    }
+    .btn-primary-3d:active:not(:disabled) {
+      box-shadow: 0 2px 0 #9f1239;
+    }
+    .btn-wa-3d {
+      background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+      box-shadow: 0 6px 0 #047857, 0 12px 24px rgba(16, 185, 129, 0.35);
+    }
+    .btn-wa-3d:active:not(:disabled) {
+      box-shadow: 0 2px 0 #047857;
+    }
+    .btn-soft-3d {
+      background: #f1f5f9;
+      color: #334155;
+      box-shadow: 0 4px 0 #cbd5e1;
+    }
+    .btn-soft-3d:active:not(:disabled) {
+      box-shadow: 0 1px 0 #cbd5e1;
+    }
+
+    /* Animations fluides d'apparition */
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(18px) scale(0.95); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-pop {
+      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    @keyframes pulseBorder {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.025); }
+    }
+    .pulse-coral {
+      animation: pulseBorder 1.8s ease-in-out infinite;
+    }
+
+    /* Style de la barre de chrono */
+    .timer-transition {
+      transition: width 0.1s linear, background-color 0.2s ease;
+    }
+
+    /* Effet de secousse sous la pression des 3 dernières secondes */
+    @keyframes shakeStress {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-4px); }
+      40% { transform: translateX(4px); }
+      60% { transform: translateX(-3px); }
+      80% { transform: translateX(3px); }
+    }
+    .stress-shake {
+      animation: shakeStress 0.26s infinite;
+    }
+
+    @keyframes redGlow {
+      0%, 100% { box-shadow: 0 20px 40px -12px rgba(244, 63, 94, 0.4), 0 8px 0 rgba(225, 29, 72, 0.35); }
+      50% { box-shadow: 0 20px 48px -4px rgba(244, 63, 94, 0.75), 0 8px 0 rgba(225, 29, 72, 0.55); }
+    }
+    .stress-glow {
+      animation: redGlow 0.5s infinite;
+    }
+
+    /* Confettis animés */
+    @keyframes confettiFall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(105vh) rotate(720deg); opacity: 0; }
+    }
+    .confetti-piece {
+      position: fixed;
+      top: 0;
+      width: 10px;
+      height: 16px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 60;
+      animation: confettiFall linear forwards;
+    }
+
+    /* Boutons de réponse avec effet tactile */
+    .answer-btn {
+      transition: transform 0.1s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .answer-btn:active:not(:disabled) {
+      transform: translateY(3px);
+    }
+
+    /* Toast notification personnalisé (sans alert()) */
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-300/60 selection:text-indigo-950">
+  <!-- Conteneur principal mobile-first centré -->
+  <div class="mx-auto flex min-h-screen w-full max-w-lg flex-col justify-between px-4 py-5 sm:py-7">
+    <!-- En-tête compact festif -->
+    <header class="mb-5 flex items-center justify-between">
+      <button type="button" id="btn-home-logo" class="group flex items-center gap-2.5 text-left focus:outline-none">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-300 via-orange-400 to-rose-500 shadow-lg shadow-black/20 ring-2 ring-white/60 transition group-hover:rotate-6 group-hover:scale-105">
+          <svg class="h-6 w-6 text-white drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </div>
+        <span class="font-display text-2xl font-extrabold tracking-tight text-white drop-shadow">DuelQuiz</span>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <!-- Bouton Statistiques locales -->
+        <button
+          type="button"
+          id="btn-stats-open"
+          class="flex items-center gap-1 rounded-full border-2 border-white/40 bg-white/20 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-md transition hover:bg-white/30 active:scale-95"
+          aria-label="Voir les statistiques"
+        >
+          <span>📊</span>
+          <span class="hidden sm:inline">Stats</span>
+        </button>
+        <!-- Bouton Son ON / OFF accessible en permanence -->
+        <button
+          type="button"
+          id="btn-sound-toggle"
+          class="flex items-center gap-1.5 rounded-full border-2 border-white/40 bg-white/20 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-md transition hover:bg-white/30 active:scale-95"
+          aria-label="Activer ou couper le son"
+        >
+          <span id="sound-icon">🔊</span>
+          <span id="sound-label">Son ON</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Zone principale des écrans -->
+    <main class="flex-1">
+      <!-- ==================== 1. ÉCRAN D'ACCUEIL ==================== -->
+      <section id="screen-home" class="animate-pop space-y-4">
+        <!-- Bannière de défi reçu (masquée par défaut) -->
+        <div id="challenge-banner" class="hidden rounded-3xl border-2 border-amber-300 bg-white/95 p-4 text-indigo-950 shadow-xl">
+          <div class="flex items-start gap-3">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-300 to-orange-500 text-2xl shadow">
+              🔥
+            </div>
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-rose-500">Défi reçu !</p>
+              <p id="challenge-banner-text" class="mt-0.5 text-sm font-bold leading-snug text-indigo-950">
+                Julien a fait 7/10 sur Années 90 / 2000. Prêt à le battre ?
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte héro lumineuse -->
+        <div class="game-card p-6">
+          <div class="mb-5 text-center">
+            <span class="inline-block rounded-full bg-gradient-to-r from-violet-100 to-pink-100 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-fuchsia-600">
+              ⚡ 10 questions • 10 secondes
+            </span>
+            <h1 class="font-display mt-2.5 text-4xl font-extrabold leading-tight tracking-tight text-indigo-950">
+              Duel<span class="bg-gradient-to-r from-violet-600 via-fuchsia-500 to-orange-500 bg-clip-text text-transparent">Quiz</span>
+            </h1>
+            <p class="mt-1 text-sm font-semibold text-slate-500">
+              Défie tes proches sur vos thèmes préférés.
+            </p>
+          </div>
+
+          <!-- Prénom du joueur -->
+          <div class="mb-5">
+            <label for="player-name" class="mb-1.5 block text-xs font-extrabold uppercase tracking-wider text-indigo-900/70">
+              Ton prénom (ou surnom)
+            </label>
+            <input
+              type="text"
+              id="player-name"
+              maxlength="18"
+              placeholder="Ex. Alex, Léa, Samir..."
+              class="w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-4 py-3 text-base font-bold text-indigo-950 placeholder-slate-400 outline-none transition focus:border-fuchsia-500 focus:bg-white focus:ring-4 focus:ring-fuchsia-500/15"
+            />
+          </div>
+
+          <!-- Sélection du thème -->
+          <div class="mb-6">
+            <div class="mb-2.5 flex items-center justify-between">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-indigo-900/70">
+                Choisis ton thème
+              </p>
+              <span class="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-700">
+                6 thèmes 🎉
+              </span>
+            </div>
+            <div id="themes-list" class="grid max-h-[260px] grid-cols-1 gap-2.5 overflow-y-auto pr-1">
+              <!-- Généré dynamiquement par JS -->
+            </div>
+          </div>
+
+          <!-- Boutons d'action 3D -->
+          <div class="space-y-3">
+            <button
+              type="button"
+              id="btn-start"
+              class="btn-3d btn-primary-3d w-full rounded-2xl px-5 py-4 text-lg font-extrabold tracking-wide text-white"
+            >
+              Lancer un duel 🚀
+            </button>
+
+            <button
+              type="button"
+              id="btn-simulate"
+              class="btn-3d btn-soft-3d w-full rounded-2xl px-5 py-3 text-sm font-bold"
+            >
+              🎯 Essayer un défi d'un ami
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. ÉCRAN DE JEU ==================== -->
+      <section id="screen-quiz" class="hidden space-y-4">
+        <div id="quiz-card" class="game-card p-5 transition-colors">
+          <div class="mb-3 flex items-center justify-between text-xs font-extrabold">
+            <span id="quiz-theme-badge" class="rounded-full bg-indigo-100 px-3 py-1 text-indigo-700">
+              Thème
+            </span>
+            <span id="quiz-progress-text" class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">
+              Question 1 / 10
+            </span>
+          </div>
+
+          <!-- Barre de progression des questions -->
+          <div class="mb-4 h-2.5 w-full overflow-hidden rounded-full bg-slate-200">
+            <div id="quiz-progress-bar" class="h-full rounded-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-orange-400 transition-all duration-300" style="width: 10%;"></div>
+          </div>
+
+          <!-- Chrono visuel à haute pression -->
+          <div class="mb-5">
+            <div class="mb-1.5 flex items-center justify-between text-xs font-extrabold">
+              <span id="timer-label" class="text-slate-500">⏱️ Chrono</span>
+              <span id="timer-text" class="text-emerald-600">10s</span>
+            </div>
+            <div class="h-3.5 w-full overflow-hidden rounded-full bg-slate-200 p-0.5">
+              <div id="timer-bar" class="timer-transition h-full rounded-full bg-emerald-500" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <!-- Question -->
+          <div class="mb-5 min-h-[76px]">
+            <h2 id="question-text" class="font-display text-xl font-extrabold leading-snug text-indigo-950 sm:text-2xl">
+              Chargement de la question...
+            </h2>
+          </div>
+
+          <!-- Options de réponse -->
+          <div id="answers-container" class="space-y-2.5">
+            <!-- Généré dynamiquement -->
+          </div>
+
+          <!-- Feedback instantané (explication courte) -->
+          <div id="feedback-box" class="mt-4 hidden rounded-2xl border-2 p-3.5 text-sm font-bold">
+            <p id="feedback-title" class="font-extrabold"></p>
+            <p id="feedback-detail" class="mt-0.5 text-xs font-semibold opacity-90"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. ÉCRAN DE VERDICT / FIN ==================== -->
+      <section id="screen-result" class="hidden animate-pop space-y-4">
+        <div class="game-card p-6 text-center">
+          <!-- En-tête Mode Nouvelle Partie -->
+          <div id="result-solo-header">
+            <div id="result-badge-emoji" class="mx-auto mb-3 flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-amber-300 via-orange-400 to-rose-500 text-5xl shadow-lg">
+              👑
+            </div>
+            <p class="text-xs font-extrabold uppercase tracking-widest text-fuchsia-600">Ton titre</p>
+            <h2 id="result-ego-title" class="font-display mt-0.5 text-3xl font-extrabold text-indigo-950">
+              Au sommet !
+            </h2>
+            <p id="result-ego-subtitle" class="mt-1 text-sm font-semibold text-slate-500">
+              Envoie ce score à un proche pour voir s'il fait mieux.
+            </p>
+            <div class="my-5 inline-flex items-baseline gap-1.5 rounded-3xl border-2 border-indigo-100 bg-indigo-50 px-7 py-3">
+              <span id="result-score-num" class="font-display text-5xl font-extrabold text-indigo-700">8</span>
+              <span id="result-score-total" class="text-xl font-extrabold text-indigo-400">/ 10</span>
+            </div>
+          </div>
+
+          <!-- En-tête Mode Défi Reçu (Duel) -->
+          <div id="result-duel-header" class="hidden">
+            <div id="duel-verdict-emoji" class="mx-auto mb-2 flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-violet-100 to-pink-100 text-5xl shadow-inner">
+              🏆
+            </div>
+            <h2 id="duel-verdict-title" class="font-display text-3xl font-extrabold text-indigo-950">
+              Victoire !
+            </h2>
+            <p id="duel-verdict-sub" class="mt-1 text-sm font-semibold text-slate-500">
+              Tu viens de remettre les pendules à l'heure.
+            </p>
+
+            <!-- Tableau des scores du duel -->
+            <div class="my-5 grid grid-cols-3 items-center gap-2 rounded-3xl border-2 border-indigo-100 bg-indigo-50/70 p-4">
+              <div>
+                <p id="duel-opp-name" class="truncate text-xs font-extrabold text-slate-500">Julien</p>
+                <p id="duel-opp-score" class="font-display mt-1 text-4xl font-extrabold text-slate-700">7</p>
+              </div>
+              <div class="text-center">
+                <span class="rounded-full bg-gradient-to-r from-violet-600 to-rose-500 px-3 py-1 text-xs font-extrabold text-white shadow">VS</span>
+              </div>
+              <div>
+                <p id="duel-my-name" class="truncate text-xs font-extrabold text-fuchsia-600">Toi</p>
+                <p id="duel-my-score" class="font-display mt-1 text-4xl font-extrabold text-indigo-700">8</p>
+              </div>
+            </div>
+
+            <!-- Gage amical suggéré -->
+            <div class="mb-5 rounded-2xl border-2 border-amber-300 bg-amber-50 p-3.5 text-left">
+              <p class="text-[11px] font-extrabold uppercase tracking-wider text-amber-700">🎲 Gage amical suggéré</p>
+              <p id="duel-gage-text" class="mt-1 text-sm font-bold text-indigo-950">
+                Le perdant paie le prochain café.
+              </p>
+            </div>
+          </div>
+
+          <!-- Boutons d'actions de fin -->
+          <div id="result-actions-solo" class="space-y-3">
+            <a
+              id="btn-whatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-3d btn-wa-3d pulse-coral flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-4 text-base font-extrabold text-white"
+            >
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.22c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.59-.36.79-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.13.07.71-.17 1.39z"/>
+              </svg>
+              Défier sur WhatsApp
+            </a>
+
+            <button
+              type="button"
+              id="btn-copy-link"
+              class="btn-3d btn-soft-3d w-full rounded-2xl px-5 py-3 text-sm font-bold"
+            >
+              🔗 Copier le lien de défi
+            </button>
+
+            <button
+              type="button"
+              id="btn-replay-home"
+              class="w-full rounded-2xl px-5 py-2 text-sm font-bold text-slate-400 transition hover:text-indigo-700"
+            >
+              Choisir un autre thème
+            </button>
+          </div>
+
+          <!-- Boutons spécifiques après un défi reçu -->
+          <div id="result-actions-duel" class="hidden space-y-3">
+            <a
+              id="btn-revenge-whatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-3d btn-primary-3d flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-4 text-base font-extrabold text-white"
+            >
+              🔁 Envoyer ma revanche
+            </a>
+
+            <button
+              type="button"
+              id="btn-copy-revenge"
+              class="btn-3d btn-soft-3d w-full rounded-2xl px-5 py-3 text-sm font-bold"
+            >
+              🔗 Copier le lien de revanche
+            </button>
+
+            <button
+              type="button"
+              id="btn-new-theme-duel"
+              class="w-full rounded-2xl px-5 py-2 text-sm font-bold text-slate-400 transition hover:text-indigo-700"
+            >
+              Nouveau thème
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page grand public -->
+    <footer class="mt-5 text-center text-xs font-bold text-white/80 drop-shadow">
+      DuelQuiz • Affronte tes proches
+    </footer>
+  </div>
+
+  <!-- Modale de Statistiques (passage, thèmes & partages) -->
+  <div id="stats-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-indigo-950/60 p-4 backdrop-blur-sm">
+    <div class="game-card w-full max-w-md animate-pop p-6">
+      <div class="mb-4 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-xl font-extrabold text-indigo-950">📊 Statistiques</h3>
+          <p class="text-xs font-semibold text-slate-500">Suivi local (ce navigateur)</p>
+        </div>
+        <button type="button" id="btn-stats-close" class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-lg font-bold text-slate-600 hover:bg-slate-200">
+          ×
+        </button>
+      </div>
+
+      <!-- Compteurs clés -->
+      <div class="mb-4 grid grid-cols-3 gap-2.5 text-center">
+        <div class="rounded-2xl bg-indigo-50 p-3">
+          <p id="stat-visits" class="font-display text-2xl font-extrabold text-indigo-700">0</p>
+          <p class="text-[11px] font-bold text-slate-500">Visites</p>
+        </div>
+        <div class="rounded-2xl bg-fuchsia-50 p-3">
+          <p id="stat-games" class="font-display text-2xl font-extrabold text-fuchsia-600">0</p>
+          <p class="text-[11px] font-bold text-slate-500">Parties</p>
+        </div>
+        <div class="rounded-2xl bg-emerald-50 p-3">
+          <p id="stat-shares" class="font-display text-2xl font-extrabold text-emerald-600">0</p>
+          <p class="text-[11px] font-bold text-slate-500">Partages</p>
+        </div>
+      </div>
+
+      <!-- Popularité par thème -->
+      <div class="mb-4">
+        <p class="mb-2 text-xs font-extrabold uppercase tracking-wider text-slate-500">Thèmes les plus joués</p>
+        <div id="stats-themes-bars" class="max-h-48 space-y-2 overflow-y-auto pr-1">
+          <!-- Généré par JS -->
+        </div>
+      </div>
+
+      <p class="mb-3 rounded-xl bg-amber-50 p-2.5 text-[11px] font-semibold text-amber-800">
+        💡 Astuce : ces stats sont locales pour tester. Pour voir tous tes visiteurs en temps réel sur GitHub Pages, ajoute un script <strong>Umami</strong>, <strong>Plausible</strong> ou <strong>Google Analytics 4</strong> dans le <code>&lt;head&gt;</code>.
+      </p>
+
+      <div class="flex gap-2">
+        <button type="button" id="btn-stats-reset" class="btn-3d btn-soft-3d flex-1 rounded-xl px-4 py-2.5 text-xs font-bold">
+          Réinitialiser
+        </button>
+        <button type="button" id="btn-stats-ok" class="btn-3d btn-primary-3d flex-1 rounded-xl px-4 py-2.5 text-xs font-extrabold text-white">
+          Fermer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de notification (remplace alert) -->
+  <div
+    id="toast"
+    class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-full border-2 border-white/40 bg-indigo-950/95 px-5 py-2.5 text-sm font-bold text-white opacity-0 shadow-2xl backdrop-blur-md"
+  >
+    Lien copié !
+  </div>
+
+  <script>
+    /*************************************************************************
+     * MÉTADONNÉES DES 6 THÈMES (LES QUESTIONS SONT CHARGÉES DEPUIS data/*.json)
+     *************************************************************************/
+    const QUESTION_DURATION = 10;
+    const QUESTIONS_PER_DUEL = 10;
+
+    const QUIZ_DATA = [
+      {
+        id: 'annees-90',
+        title: 'Années 90 / 2000',
+        emoji: '📼',
+        description: 'Nostalgie, jouets, séries & hits cultes',
+        accent: 'from-violet-500 to-fuchsia-500',
+        file: 'data/annees-90.json'
+      },
+      {
+        id: 'rap-pop',
+        title: 'Rap FR & Pop',
+        emoji: '🎧',
+        description: 'Refrains, albums & classiques musicaux',
+        accent: 'from-rose-500 to-orange-500',
+        file: 'data/rap-pop.json'
+      },
+      {
+        id: 'cine-series',
+        title: 'Ciné & Séries',
+        emoji: '🎬',
+        description: 'Répliques, sagas & grands classiques',
+        accent: 'from-sky-500 to-indigo-600',
+        file: 'data/cine-series.json'
+      },
+      {
+        id: 'culture-g',
+        title: 'Culture G & Pièges',
+        emoji: '🧠',
+        description: 'Questions malignes & faux amis',
+        accent: 'from-emerald-500 to-teal-600',
+        file: 'data/culture-g.json'
+      },
+      {
+        id: 'geo',
+        title: 'Géo & Capitales',
+        emoji: '🌍',
+        description: 'Pays, drapeaux, fleuves & villes',
+        accent: 'from-amber-400 to-orange-500',
+        file: 'data/geo.json'
+      },
+      {
+        id: 'sport',
+        title: 'Sport & Records',
+        emoji: '⚽',
+        description: 'Foot, JO, tennis & exploits légendaires',
+        accent: 'from-lime-500 to-emerald-600',
+        file: 'data/sport.json'
+      }
+    ];
+
+    // Cache mémoire des questions déjà chargées pour éviter de re-télécharger le JSON
+    const questionsCache = {};
+
+    async function loadThemeQuestions(theme) {
+      if (questionsCache[theme.id]) return questionsCache[theme.id];
+      const response = await fetch(theme.file, { cache: 'no-cache' });
+      if (!response.ok) {
+        throw new Error(`Impossible de charger ${theme.file} (statut ${response.status})`);
+      }
+      const data = await response.json();
+      if (!Array.isArray(data) || data.length === 0) {
+        throw new Error(`Le fichier ${theme.file} est vide ou invalide.`);
+      }
+      questionsCache[theme.id] = data;
+      return data;
+    }
+
+    const GAGES = [
+      'Le perdant choisit le prochain resto… mais c’est lui qui offre le dessert.',
+      'Le perdant doit envoyer un vocal de 10s en chantant le refrain de son choix.',
+      'Le perdant paie le prochain café ou la prochaine boisson.',
+      'Le gagnant choisit le film ou la série de la prochaine soirée.',
+      'Le perdant doit dire une qualité sincère au gagnant… en majuscules !'
+    ];
+
+    /*************************************************************************
+     * MOTEUR AUDIO WEB AUDIO API (tic-tac stressant + effets de réponse)
+     *************************************************************************/
+    const AudioEngine = {
+      ctx: null,
+      enabled: true,
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume().catch(() => {});
+        }
+      },
+
+      tone(freq, duration, type = 'sine', volume = 0.08, delay = 0) {
+        if (!this.enabled || !this.ctx) return;
+        try {
+          const now = this.ctx.currentTime + delay;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(volume, now);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(now);
+          osc.stop(now + duration);
+        } catch (e) {}
+      },
+
+      playTick(urgent = false) {
+        this.tone(urgent ? 880 : 520, urgent ? 0.09 : 0.06, urgent ? 'square' : 'triangle', urgent ? 0.06 : 0.035);
+      },
+
+      playCorrect() {
+        this.tone(523.25, 0.12, 'triangle', 0.09, 0);
+        this.tone(659.25, 0.12, 'triangle', 0.09, 0.08);
+        this.tone(783.99, 0.22, 'triangle', 0.1, 0.16);
+      },
+
+      playWrong() {
+        this.tone(240, 0.18, 'sawtooth', 0.07, 0);
+        this.tone(180, 0.25, 'sawtooth', 0.07, 0.12);
+      },
+
+      playTimeout() {
+        this.tone(300, 0.16, 'square', 0.07, 0);
+        this.tone(220, 0.22, 'square', 0.07, 0.12);
+      },
+
+      playVictory() {
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+          this.tone(f, 0.24, 'triangle', 0.1, i * 0.1);
+        });
+      },
+
+      playDefeat() {
+        [330, 293.66, 261.63, 220].forEach((f, i) => {
+          this.tone(f, 0.22, 'sawtooth', 0.06, i * 0.12);
+        });
+      }
+    };
+
+    /*************************************************************************
+     * ÉTAT GLOBAL DE L'APPLICATION
+     *************************************************************************/
+    const state = {
+      selectedThemeId: QUIZ_DATA[0].id,
+      playerName: '',
+      activeQuestions: [],
+      activeQuestionIndices: [],
+      currentIndex: 0,
+      score: 0,
+      answered: false,
+      timeLeft: QUESTION_DURATION,
+      timerInterval: null,
+      lastTickSecond: QUESTION_DURATION,
+      incomingChallenge: null,
+      currentChallengeUrl: ''
+    };
+
+    /*************************************************************************
+     * STATISTIQUES LOCALES (visites, parties, partages, thèmes)
+     *************************************************************************/
+    const STATS_STORAGE_KEY = 'duelquiz_stats_v1';
+
+    function loadStats() {
+      try {
+        const raw = localStorage.getItem(STATS_STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { visits: 0, games: 0, shares: 0, themes: {} };
+    }
+
+    function saveStats(stats) {
+      try {
+        localStorage.setItem(STATS_STORAGE_KEY, JSON.stringify(stats));
+      } catch (e) {}
+    }
+
+    function trackEvent(type, themeId = null) {
+      const stats = loadStats();
+      if (type === 'visit') stats.visits++;
+      if (type === 'game') {
+        stats.games++;
+        if (themeId) stats.themes[themeId] = (stats.themes[themeId] || 0) + 1;
+      }
+      if (type === 'share') stats.shares++;
+      saveStats(stats);
+    }
+
+    function renderStatsModal() {
+      const stats = loadStats();
+      document.getElementById('stat-visits').textContent = stats.visits;
+      document.getElementById('stat-games').textContent = stats.games;
+      document.getElementById('stat-shares').textContent = stats.shares;
+
+      const barsContainer = document.getElementById('stats-themes-bars');
+      barsContainer.innerHTML = '';
+
+      const sorted = QUIZ_DATA.map(t => ({
+        title: t.title,
+        emoji: t.emoji,
+        count: stats.themes[t.id] || 0
+      })).sort((a, b) => b.count - a.count);
+
+      const maxCount = Math.max(1, ...sorted.map(s => s.count));
+
+      sorted.forEach(item => {
+        const pct = Math.round((item.count / maxCount) * 100);
+        const row = document.createElement('div');
+        row.innerHTML = `
+          <div class="mb-0.5 flex items-center justify-between text-xs font-bold text-indigo-950">
+            <span>${item.emoji} ${item.title}</span>
+            <span class="text-slate-500">${item.count} partie${item.count > 1 ? 's' : ''}</span>
+          </div>
+          <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-200">
+            <div class="h-full rounded-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-orange-400" style="width: ${pct}%;"></div>
+          </div>
+        `;
+        barsContainer.appendChild(row);
+      });
+    }
+
+    /*************************************************************************
+     * UTILITAIRES : CONFETTIS, URL BASE64, TOAST, COPIE
+     *************************************************************************/
+    function launchConfetti(count = 40) {
+      const colors = ['#facc15', '#fb7185', '#34d399', '#38bdf8', '#c084fc', '#fb923c'];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.left = Math.random() * 100 + 'vw';
+        piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.animationDuration = (1.6 + Math.random() * 1.4) + 's';
+        piece.style.animationDelay = (Math.random() * 0.25) + 's';
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 3300);
+      }
+    }
+
+    function encodePayload(obj) {
+      const json = JSON.stringify(obj);
+      const utf8Bytes = new TextEncoder().encode(json);
+      let binary = '';
+      utf8Bytes.forEach(b => (binary += String.fromCharCode(b)));
+      return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+
+    function decodePayload(str) {
+      try {
+        let b64 = str.replace(/-/g, '+').replace(/_/g, '/');
+        while (b64.length % 4) b64 += '=';
+        const binary = atob(b64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        return JSON.parse(new TextDecoder().decode(bytes));
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function getThemeById(id) {
+      return QUIZ_DATA.find(t => t.id === id) || QUIZ_DATA[0];
+    }
+
+    function shuffleIndices(length) {
+      const arr = Array.from({ length }, (_, i) => i);
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2200);
+    }
+
+    function copyTextToClipboard(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Lien de défi copié !');
+      } catch (e) {
+        showToast('Impossible de copier automatiquement');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showScreen(screenId) {
+      ['screen-home', 'screen-quiz', 'screen-result'].forEach(id => {
+        const el = document.getElementById(id);
+        if (id === screenId) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    }
+
+    /*************************************************************************
+     * GESTION DES DÉFIS (BANNIÈRE & URL)
+     *************************************************************************/
+    function applyChallengeBanner(challenge) {
+      const banner = document.getElementById('challenge-banner');
+      const bannerText = document.getElementById('challenge-banner-text');
+      const theme = getThemeById(challenge.t);
+      state.selectedThemeId = theme.id;
+      const total = Array.isArray(challenge.q) ? challenge.q.length : QUESTIONS_PER_DUEL;
+      bannerText.textContent = `${challenge.n} a fait ${challenge.s}/${total} sur ${theme.title}. Prêt à faire mieux ?`;
+      banner.classList.remove('hidden');
+      renderThemes();
+    }
+
+    function clearIncomingChallenge() {
+      state.incomingChallenge = null;
+      document.getElementById('challenge-banner').classList.add('hidden');
+    }
+
+    function checkUrlForChallenge() {
+      const params = new URLSearchParams(window.location.search);
+      const raw = params.get('d');
+      if (!raw) return;
+      const payload = decodePayload(raw);
+      if (payload && payload.t && Array.isArray(payload.q) && typeof payload.s === 'number') {
+        state.incomingChallenge = payload;
+        applyChallengeBanner(payload);
+      }
+    }
+
+    function buildChallengeUrl(themeId, indices, name, score) {
+      const payload = { t: themeId, q: indices, n: name, s: score };
+      const encoded = encodePayload(payload);
+      const baseUrl = window.location.href.split('?')[0];
+      return `${baseUrl}?d=${encoded}`;
+    }
+
+    /*************************************************************************
+     * RENDU DE L'ÉCRAN D'ACCUEIL & THÈMES
+     *************************************************************************/
+    function renderThemes() {
+      const container = document.getElementById('themes-list');
+      container.innerHTML = '';
+
+      QUIZ_DATA.forEach(theme => {
+        const isSelected = theme.id === state.selectedThemeId;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `flex w-full items-center gap-3 rounded-2xl border-2 p-3 text-left transition active:scale-[0.98] ${
+          isSelected
+            ? 'border-fuchsia-500 bg-fuchsia-50 shadow-md shadow-fuchsia-500/15'
+            : 'border-slate-200 bg-slate-50 hover:border-indigo-300 hover:bg-white'
+        }`;
+        btn.innerHTML = `
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${theme.accent} text-2xl shadow-sm">
+            ${theme.emoji}
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-extrabold text-indigo-950">${theme.title}</p>
+            <p class="truncate text-xs font-medium text-slate-500">${theme.description}</p>
+          </div>
+          <div class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${
+            isSelected ? 'border-fuchsia-500 bg-fuchsia-500 text-white' : 'border-slate-300 bg-white'
+          }">
+            ${isSelected ? '<span class="text-xs font-bold">✓</span>' : ''}
+          </div>
+        `;
+        btn.addEventListener('click', () => {
+          state.selectedThemeId = theme.id;
+          if (state.incomingChallenge) {
+            clearIncomingChallenge();
+          }
+          renderThemes();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    /*************************************************************************
+     * LOGIQUE DU QUIZ & CHRONO
+     *************************************************************************/
+    function stopTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+      const card = document.getElementById('quiz-card');
+      if (card) card.classList.remove('stress-shake', 'stress-glow');
+    }
+
+    function updateTimerUI() {
+      const bar = document.getElementById('timer-bar');
+      const text = document.getElementById('timer-text');
+      const label = document.getElementById('timer-label');
+      const card = document.getElementById('quiz-card');
+
+      const pct = Math.max(0, (state.timeLeft / QUESTION_DURATION) * 100);
+      bar.style.width = `${pct}%`;
+      text.textContent = `${Math.ceil(state.timeLeft)}s`;
+
+      bar.classList.remove('bg-emerald-500', 'bg-amber-400', 'bg-rose-500', 'animate-pulse');
+      text.classList.remove('text-emerald-600', 'text-amber-600', 'text-rose-600');
+
+      if (state.timeLeft <= 3.0) {
+        bar.classList.add('bg-rose-500', 'animate-pulse');
+        text.classList.add('text-rose-600');
+        label.textContent = '🚨 VITE !';
+        card.classList.add('stress-shake', 'stress-glow');
+      } else if (state.timeLeft <= 6.0) {
+        bar.classList.add('bg-amber-400');
+        text.classList.add('text-amber-600');
+        label.textContent = '⚠️ Chrono';
+        card.classList.remove('stress-shake', 'stress-glow');
+      } else {
+        bar.classList.add('bg-emerald-500');
+        text.classList.add('text-emerald-600');
+        label.textContent = '⏱️ Chrono';
+        card.classList.remove('stress-shake', 'stress-glow');
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      state.timeLeft = QUESTION_DURATION;
+      state.lastTickSecond = QUESTION_DURATION;
+    async function startQuiz() {
+      AudioEngine.init();
+      const nameInput = document.getElementById('player-name').value.trim();
+      state.playerName = nameInput || 'Toi';
+
+      const theme = getThemeById(state.selectedThemeId);
+      const startBtn = document.getElementById('btn-start');
+      const originalBtnText = startBtn.textContent;
+      startBtn.disabled = true;
+      startBtn.textContent = 'Chargement des questions...';
+
+      let pool = [];
+      try {
+        pool = await loadThemeQuestions(theme);
+      } catch (err) {
+        console.error(err);
+        showToast(`Erreur : fichier ${theme.file} introuvable`);
+        startBtn.disabled = false;
+        startBtn.textContent = originalBtnText;
+        return;
+      } finally {
+        startBtn.disabled = false;
+        startBtn.textContent = originalBtnText;
+      }
+
+      trackEvent('game', theme.id);
+
+      // Si défi reçu, rejouer exactement les mêmes questions ; sinon tirage aléatoire de 10 questions
+      if (state.incomingChallenge && state.incomingChallenge.t === theme.id && Array.isArray(state.incomingChallenge.q)) {
+        state.activeQuestionIndices = state.incomingChallenge.q
+          .filter(idx => idx >= 0 && idx < pool.length)
+          .slice(0, QUESTIONS_PER_DUEL);
+        if (state.activeQuestionIndices.length < Math.min(QUESTIONS_PER_DUEL, pool.length)) {
+          state.activeQuestionIndices = shuffleIndices(pool.length).slice(0, QUESTIONS_PER_DUEL);
+        }
+      } else {
+        state.activeQuestionIndices = shuffleIndices(pool.length).slice(0, QUESTIONS_PER_DUEL);
+      }
+
+      state.activeQuestions = state.activeQuestionIndices.map(idx => pool[idx]);
+      state.currentIndex = 0;
+      state.score = 0;
+
+      document.getElementById('quiz-theme-badge').textContent = `${theme.emoji} ${theme.title}`;
+      showScreen('screen-quiz');
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const q = state.activeQuestions[state.currentIndex];
+      const total = state.activeQuestions.length;
+
+      state.answered = false;
+      document.getElementById('quiz-progress-text').textContent = `Question ${state.currentIndex + 1} / ${total}`;
+      document.getElementById('quiz-progress-bar').style.width = `${((state.currentIndex + 1) / total) * 100}%`;
+      document.getElementById('question-text').textContent = q.text;
+
+      const feedbackBox = document.getElementById('feedback-box');
+      feedbackBox.classList.add('hidden');
+
+      const container = document.getElementById('answers-container');
+      container.innerHTML = '';
+
+      const badgeColors = [
+        'bg-violet-500 text-white',
+        'bg-sky-500 text-white',
+        'bg-amber-400 text-indigo-950',
+        'bg-rose-500 text-white'
+      ];
+
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.index = idx;
+        btn.className = 'answer-btn flex w-full items-center gap-3 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3.5 text-left text-sm font-bold text-indigo-950 shadow-[0_4px_0_#e2e8f0] hover:border-fuchsia-400 hover:bg-fuchsia-50 sm:text-base';
+        btn.innerHTML = `
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl ${badgeColors[idx % 4]} text-xs font-extrabold shadow-sm">
+            ${String.fromCharCode(65 + idx)}
+          </span>
+          <span class="flex-1">${opt}</span>
+        `;
+        btn.addEventListener('click', () => handleAnswer(idx));
+        container.appendChild(btn);
+      });
+
+      startTimer();
+    }
+
+    function handleAnswer(selectedIndex) {
+      if (state.answered) return;
+      state.answered = true;
+      stopTimer();
+
+      const q = state.activeQuestions[state.currentIndex];
+      const isCorrect = selectedIndex === q.correct;
+      if (isCorrect) state.score++;
+
+      const buttons = document.querySelectorAll('#answers-container .answer-btn');
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === q.correct) {
+          btn.classList.remove('border-slate-200', 'bg-white', 'text-indigo-950');
+          btn.classList.add('border-emerald-500', 'bg-emerald-100', 'text-emerald-900', 'shadow-[0_4px_0_#10b981]');
+        } else if (idx === selectedIndex && !isCorrect) {
+          btn.classList.remove('border-slate-200', 'bg-white', 'text-indigo-950');
+          btn.classList.add('border-rose-500', 'bg-rose-100', 'text-rose-900', 'shadow-[0_4px_0_#f43f5e]');
+        } else {
+          btn.classList.add('opacity-45');
+        }
+      });
+
+      const feedbackBox = document.getElementById('feedback-box');
+      const feedbackTitle = document.getElementById('feedback-title');
+      const feedbackDetail = document.getElementById('feedback-detail');
+      feedbackBox.classList.remove(
+        'hidden',
+        'border-emerald-400', 'bg-emerald-50', 'text-emerald-800',
+        'border-rose-400', 'bg-rose-50', 'text-rose-800'
+      );
+
+      if (isCorrect) {
+        AudioEngine.playCorrect();
+        launchConfetti(14);
+        feedbackBox.classList.add('border-emerald-400', 'bg-emerald-50', 'text-emerald-800');
+        feedbackTitle.textContent = '✅ Bien joué ! +1 point';
+      } else if (selectedIndex === -1) {
+        AudioEngine.playTimeout();
+        feedbackBox.classList.add('border-rose-400', 'bg-rose-50', 'text-rose-800');
+        feedbackTitle.textContent = '⏰ Temps écoulé !';
+      } else {
+        AudioEngine.playWrong();
+        feedbackBox.classList.add('border-rose-400', 'bg-rose-50', 'text-rose-800');
+        feedbackTitle.textContent = '❌ Raté !';
+      }
+      feedbackDetail.textContent = q.note;
+
+      setTimeout(() => {
+        state.currentIndex++;
+        if (state.currentIndex < state.activeQuestions.length) {
+          renderQuestion();
+        } else {
+          showResults();
+        }
+      }, 1150);
+    }
+
+    /*************************************************************************
+     * ÉCRAN DE RÉSULTAT / VERDICT
+     *************************************************************************/
+    function showResults() {
+      const theme = getThemeById(state.selectedThemeId);
+      const total = state.activeQuestions.length;
+
+      state.currentChallengeUrl = buildChallengeUrl(
+        theme.id,
+        state.activeQuestionIndices,
+        state.playerName,
+        state.score
+      );
+
+      const soloHeader = document.getElementById('result-solo-header');
+      const duelHeader = document.getElementById('result-duel-header');
+      const soloActions = document.getElementById('result-actions-solo');
+      const duelActions = document.getElementById('result-actions-duel');
+
+      if (state.incomingChallenge) {
+        // Mode duel reçu
+        soloHeader.classList.add('hidden');
+        soloActions.classList.add('hidden');
+        duelHeader.classList.remove('hidden');
+        duelActions.classList.remove('hidden');
+
+        const oppName = state.incomingChallenge.n;
+        const oppScore = state.incomingChallenge.s;
+        const myScore = state.score;
+
+        document.getElementById('duel-opp-name').textContent = oppName;
+        document.getElementById('duel-opp-score').textContent = oppScore;
+        document.getElementById('duel-my-name').textContent = state.playerName;
+        document.getElementById('duel-my-score').textContent = myScore;
+
+        const emojiEl = document.getElementById('duel-verdict-emoji');
+        const titleEl = document.getElementById('duel-verdict-title');
+        const subEl = document.getElementById('duel-verdict-sub');
+
+        if (myScore > oppScore) {
+          AudioEngine.playVictory();
+          launchConfetti(50);
+          emojiEl.textContent = '🏆';
+          titleEl.textContent = 'Victoire !';
+          titleEl.className = 'font-display text-3xl font-extrabold text-emerald-600';
+          subEl.textContent = `${oppName} ${oppScore} – ${myScore} ${state.playerName} ! Tu l’as battu.`;
+        } else if (myScore < oppScore) {
+          AudioEngine.playDefeat();
+          emojiEl.textContent = '😭';
+          titleEl.textContent = 'Défaite...';
+          titleEl.className = 'font-display text-3xl font-extrabold text-rose-500';
+          subEl.textContent = `${oppName} ${oppScore} – ${myScore} ${state.playerName}. Il va falloir la revanche.`;
+        } else {
+          AudioEngine.playVictory();
+          launchConfetti(28);
+          emojiEl.textContent = '🤝';
+          titleEl.textContent = 'Égalité !';
+          titleEl.className = 'font-display text-3xl font-extrabold text-amber-500';
+          subEl.textContent = `${oppName} ${oppScore} – ${myScore} ${state.playerName}. Impossible d’en rester là !`;
+        }
+
+        const gage = GAGES[Math.floor(Math.random() * GAGES.length)];
+        document.getElementById('duel-gage-text').textContent = gage;
+
+        const waMsg = `DuelQuiz (${theme.title}) : ${oppName} ${oppScore} – ${myScore} ${state.playerName} ! Prends ta revanche ici : ${state.currentChallengeUrl}`;
+        document.getElementById('btn-revenge-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
+      } else {
+        // Mode nouvelle partie (prêt à défier un proche)
+        duelHeader.classList.add('hidden');
+        duelActions.classList.add('hidden');
+        soloHeader.classList.remove('hidden');
+        soloActions.classList.remove('hidden');
+
+        document.getElementById('result-score-num').textContent = state.score;
+        document.getElementById('result-score-total').textContent = `/ ${total}`;
+
+        const ratio = state.score / total;
+        const badgeEl = document.getElementById('result-badge-emoji');
+        const titleEl = document.getElementById('result-ego-title');
+        const subEl = document.getElementById('result-ego-subtitle');
+
+        if (ratio >= 0.9) {
+          badgeEl.textContent = '👑';
+          titleEl.textContent = 'Légendaire !';
+          subEl.textContent = 'Un sans-faute ou presque. Qui peut rivaliser ?';
+        } else if (ratio >= 0.7) {
+          badgeEl.textContent = '🔥';
+          titleEl.textContent = 'Très solide !';
+          subEl.textContent = 'Envoie ce score à un proche pour voir s’il fait mieux.';
+        } else if (ratio >= 0.5) {
+          badgeEl.textContent = '😎';
+          titleEl.textContent = 'Bien joué !';
+          subEl.textContent = 'Il y a moyen de défier quelqu’un sur ce thème.';
+        } else {
+          badgeEl.textContent = '😅';
+          titleEl.textContent = 'Chaud, chaud…';
+          subEl.textContent = 'Envoie le lien pour voir si tes proches font pire !';
+        }
+
+        if (ratio >= 0.5) {
+          AudioEngine.playVictory();
+          launchConfetti(42);
+        } else {
+          AudioEngine.playDefeat();
+        }
+
+        const waMsg = `J’ai fait ${state.score}/${total} sur le thème "${theme.title}" ! Tu fais mieux ? ${state.currentChallengeUrl}`;
+        document.getElementById('btn-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
+      }
+
+      showScreen('screen-result');
+    }
+
+    /*************************************************************************
+     * INITIALISATION & ÉCOUTEURS D'ÉVÉNEMENTS
+     *************************************************************************/
+    function init() {
+      trackEvent('visit');
+      renderThemes();
+      checkUrlForChallenge();
+
+      // Modale Statistiques
+      const statsModal = document.getElementById('stats-modal');
+      const openStats = () => {
+        renderStatsModal();
+        statsModal.classList.remove('hidden');
+        statsModal.classList.add('flex');
+      };
+      const closeStats = () => {
+        statsModal.classList.add('hidden');
+        statsModal.classList.remove('flex');
+      };
+      document.getElementById('btn-stats-open').addEventListener('click', openStats);
+      document.getElementById('btn-stats-close').addEventListener('click', closeStats);
+      document.getElementById('btn-stats-ok').addEventListener('click', closeStats);
+      document.getElementById('btn-stats-reset').addEventListener('click', () => {
+        saveStats({ visits: 1, games: 0, shares: 0, themes: {} });
+        renderStatsModal();
+        showToast('Stats réinitialisées');
+      });
+      statsModal.addEventListener('click', (e) => {
+        if (e.target === statsModal) closeStats();
+      });
+
+      // Toggle Son ON / OFF
+      document.getElementById('btn-sound-toggle').addEventListener('click', () => {
+        AudioEngine.init();
+        AudioEngine.enabled = !AudioEngine.enabled;
+        document.getElementById('sound-icon').textContent = AudioEngine.enabled ? '🔊' : '🔇';
+        document.getElementById('sound-label').textContent = AudioEngine.enabled ? 'Son ON' : 'Son OFF';
+      });
+
+      // Logo retour accueil
+      document.getElementById('btn-home-logo').addEventListener('click', () => {
+        stopTimer();
+        showScreen('screen-home');
+      });
+
+      // Bouton principal Lancer un duel
+      document.getElementById('btn-start').addEventListener('click', startQuiz);
+
+      // Bouton Essayer un défi d'un ami
+      document.getElementById('btn-simulate').addEventListener('click', () => {
+        const theme = QUIZ_DATA[0];
+        const fakeChallenge = {
+          t: theme.id,
+          q: shuffleIndices(QUESTIONS_PER_DUEL),
+          n: 'Julien',
+          s: 7
+        };
+        state.incomingChallenge = fakeChallenge;
+        applyChallengeBanner(fakeChallenge);
+        showToast('Défi de Julien chargé !');
+      });
+
+      // Retour à l'accueil depuis l'écran de fin
+      document.getElementById('btn-replay-home').addEventListener('click', () => {
+        clearIncomingChallenge();
+        showScreen('screen-home');
+      });
+      document.getElementById('btn-new-theme-duel').addEventListener('click', () => {
+        clearIncomingChallenge();
+        showScreen('screen-home');
+      });
+
+      // Copier les liens de défi / revanche + tracking de partage
+      document.getElementById('btn-copy-link').addEventListener('click', () => {
+        trackEvent('share');
+        copyTextToClipboard(state.currentChallengeUrl);
+      });
+      document.getElementById('btn-copy-revenge').addEventListener('click', () => {
+        trackEvent('share');
+        copyTextToClipboard(state.currentChallengeUrl);
+      });
+      document.getElementById('btn-whatsapp').addEventListener('click', () => trackEvent('share'));
+      document.getElementById('btn-revenge-whatsapp').addEventListener('click', () => trackEvent('share'));
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+{
+"text": "Combien de joueurs par équipe sont sur un terrain de football ?",
+"options": ["9", "10", "11", "12"],
+"correct": 2,
+"note": "10 joueurs de champ + 1 gardien."
+},
+{
+"text": "En quelle année la France a-t-elle gagné sa première Coupe du Monde de foot ?",
+"options": ["1994", "1998", "2000", "2006"],
+"correct": 1,
+"note": "Le 12 juillet 1998 au Stade de France."
+},
+{
+"text": "Quel tournoi du Grand Chelem se joue sur terre battue à Paris ?",
+"options": ["Wimbledon", "Roland-Garros", "US Open", "Open d’Australie"],
+"correct": 1,
+"note": "Dominé pendant des années par Rafael Nadal."
+},
+{
+"text": "Quelle est la durée réglementaire d’un match de rugby à XV ?",
+"options": ["60 minutes", "70 minutes", "80 minutes", "90 minutes"],
+"correct": 2,
+"note": "Deux mi-temps de 40 minutes."
+},
+{
+"text": "Quel sprinteur jamaïcain détient le record du monde du 100 m (9,58 s) ?",
+"options": ["Asafa Powell", "Usain Bolt", "Yohan Blake", "Carl Lewis"],
+"correct": 1,
+"note": "Établi à Berlin en 2009."
+},
+{
+"text": "Quelle couleur de maillot porte le leader du Tour de France ?",
+"options": ["Vert", "Jaune", "À pois", "Blanc"],
+"correct": 1,
+"note": "Le célèbre maillot jaune."
+},
+{
+"text": "Combien de points vaut un panier à longue distance au basket ?",
+"options": ["2 points", "3 points", "4 points", "5 points"],
+"correct": 1,
+"note": "Derrière la ligne des 3 points."
+},
+{
+"text": "Dans quel sport utilise-t-on un volant ?",
+"options": ["Tennis de table", "Squash", "Badminton", "Padel"],
+"correct": 2,
+"note": "Le badminton, un des sports de raquette les plus rapides."
+},
+{
+"text": "Quelle ville a accueilli les Jeux Olympiques d’été en 2024 ?",
+"options": ["Londres", "Tokyo", "Paris", "Rio"],
+"correct": 2,
+"note": "Paris 2024 !"
+},
+{
+"text": "Combien de sets gagnants faut-il pour remporter un match masculin en Grand Chelem ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Au meilleur des 5 sets (donc 3 sets gagnants)."
+},
+{
+"text": "Quel pays a remporté le plus de Coupes du Monde de football ?",
+"options": ["Allemagne", "Italie", "Brésil", "Argentine"],
+"correct": 2,
+"note": "Le Brésil avec 5 titres."
+},
+{
+"text": "Dans quel sport évolue Teddy Riner ?",
+"options": ["Boxe", "Judo", "Lutte", "Escrime"],
+"correct": 1,
+"note": "Multiple champion olympique et du monde de judo."
+}
+]
