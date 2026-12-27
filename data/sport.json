@@ -180,3 +180,305 @@
 "note": "Avec laquelle il a gagné 6 titres NBA."
 }
 ]
+... existing code ...
+{
+"text": "Quelle équipe NBA a drafté Michael Jordan en 1984 ?",
+"options": ["Boston Celtics", "Chicago Bulls", "Los Angeles Lakers", "Miami Heat"],
+"correct": 1,
+"note": "Avec laquelle il a gagné 6 titres NBA."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+"options": ["Croatie", "France", "Belgique", "Brésil"],
+"correct": 1,
+"note": "Victoire 4-2 face à la Croatie en Russie."
+},
+{
+"text": "Combien de joueurs composent une équipe de hockey sur glace sur la glace (gardien inclus) ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Un gardien et cinq joueurs de champ."
+},
+{
+"text": "Quel tennisman espagnol est surnommé le « Taureau de Manacor » ?",
+"options": ["Carlos Alcaraz", "Rafael Nadal", "David Ferrer", "Tommy Robredo"],
+"correct": 1,
+"note": "Roi incontesté de Roland-Garros."
+},
+{
+"text": "Dans quel sport utilise-t-on un fleuret, un sabre ou une épée ?",
+"options": ["Escrime", "Tir à l'arc", "Kendo", "Pentathlon"],
+"correct": 0,
+"note": "Les trois armes de l'escrime olympique."
+},
+{
+"text": "Quel pays a remporté le plus de Coupes du monde de football ?",
+"options": ["Allemagne", "Italie", "Brésil", "Argentine"],
+"correct": 2,
+"note": "Cinq étoiles pour la Seleçao."
+},
+{
+"text": "Combien de points vaut un lancer franc réussi au basket ?",
+"options": ["1 point", "2 points", "3 points", "0,5 point"],
+"correct": 0,
+"note": "1 point par lancer franc."
+},
+{
+"text": "Quel cycliste français a remporté 5 Tours de France ?",
+"options": ["Laurent Fignon", "Bernard Hinault", "Richard Virenque", "Julian Alaphilippe"],
+"correct": 1,
+"note": "Le Blaireau, quintuple vainqueur."
+},
+{
+"text": "Dans quel sport s'affrontent deux joueurs sur une table avec une balle en celluloïd ?",
+"options": ["Squash", "Tennis de table", "Badminton", "Pelote"],
+"correct": 1,
+"note": "Aussi appelé ping-pong."
+},
+{
+"text": "Quel club de football est surnommé les « Blaugrana » ?",
+"options": ["Atlético Madrid", "FC Barcelone", "Inter Milan", "Naples"],
+"correct": 1,
+"note": "Bleu et grenat."
+},
+{
+"text": "Quelle distance mesure le 100 mètres haies féminin ?",
+"options": ["80 m", "100 m", "110 m", "200 m"],
+"correct": 1,
+"note": "Les hommes courent le 110 m haies."
+},
+{
+"text": "Quel sport se joue sur un terrain appelé « diamond » ?",
+"options": ["Cricket", "Baseball", "Rugby à XIII", "Crosse"],
+"correct": 1,
+"note": "En forme de losange avec 4 bases."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'été 2024 ?",
+"options": ["États-Unis", "France", "Australie", "Japon"],
+"correct": 1,
+"note": "Paris 2024."
+},
+{
+"text": "Combien de joueurs composent une équipe de rugby à XV ?",
+"options": ["11", "13", "15", "18"],
+"correct": 2,
+"note": "Huit avants et sept arrières."
+},
+{
+"text": "Quel pilote brésilien de F1 a remporté 3 titres mondiaux dans les années 80-90 ?",
+"options": ["Nelson Piquet", "Ayrton Senna", "Rubens Barrichello", "Felipe Massa"],
+"correct": 1,
+"note": "Légende absolue d'Interlagos."
+},
+{
+"text": "Dans quel sport marque-t-on un « birdie » ?",
+"options": ["Badminton", "Golf", "Tennis", "Fléchettes"],
+"correct": 1,
+"note": "Un coup sous le par sur un trou."
+},
+{
+"text": "Quel gardien de but italien a remporté la Coupe du monde 2006 ?",
+"options": ["Buffon", "Donnarumma", "Zoff", "Toldo"],
+"correct": 0,
+"note": "Gianluigi Buffon."
+},
+{
+"text": "Combien de minutes dure un quart-temps en NBA ?",
+"options": ["10 minutes", "12 minutes", "15 minutes", "20 minutes"],
+"correct": 1,
+"note": "4 x 12 = 48 minutes."
+},
+{
+"text": "Quel sport combine natation, cyclisme et course à pied ?",
+"options": ["Décathlon", "Triathlon", "Pentathlon", "Duathlon"],
+"correct": 1,
+"note": "Enchaînés sans interruption."
+},
+{
+"text": "Quelle joueuse de tennis détient le record de titres du Grand Chelem en simple ?",
+"options": ["Serena Williams", "Margaret Court", "Steffi Graf", "Martina Navratilova"],
+"correct": 1,
+"note": "24 titres du Grand Chelem (égalés par Novak Djokovic chez les hommes)."
+},
+{
+"text": "Quel pays a inventé le judo ?",
+"options": ["Corée du Sud", "Japon", "Chine", "Mongolie"],
+"correct": 1,
+"note": "Créé en 1882 par Jigoro Kano."
+},
+{
+"text": "Combien de fautes personnelles éliminent un joueur en NBA ?",
+"options": ["4", "5", "6", "7"],
+"correct": 2,
+"note": "6 fautes en NBA (5 en règle FIBA)."
+},
+{
+"text": "Quel nageur sud-africain a marqué le 50 m nage libre et le papillon ?",
+"options": ["Chad le Clos", "Cameron van der Burgh", "Roland Schoeman", "Pieter van den Hoogenband"],
+"correct": 0,
+"note": "Champion olympique du 200 m papillon en 2012."
+},
+{
+"text": "Dans quel sport utilise-t-on un « puck » ?",
+"options": ["Curling", "Hockey sur glace", "Polo", "Water-polo"],
+"correct": 1,
+"note": "Le palet en caoutchouc vulcanisé."
+},
+{
+"text": "Quel club anglais joue à Anfield ?",
+"options": ["Manchester City", "Liverpool", "Arsenal", "Chelsea"],
+"correct": 1,
+"note": "Célèbre pour son kop et « You'll Never Walk Alone »."
+},
+{
+"text": "Combien de joueurs sont sur le terrain par équipe en futsal ?",
+"options": ["4", "5", "6", "7"],
+"correct": 1,
+"note": "Quatre joueurs de champ et un gardien."
+},
+{
+"text": "Quel sport se pratique sur un vélodrome ?",
+"options": ["BMX", "Cyclisme sur piste", "VTT", "Triathlon"],
+"correct": 1,
+"note": "Poursuite, vitesse, keirin..."
+},
+{
+"text": "Quel pays a remporté l'Euro 2020 (joué en 2021) ?",
+"options": ["Angleterre", "Italie", "Espagne", "France"],
+"correct": 1,
+"note": "Victoire aux tirs au but à Wembley."
+},
+{
+"text": "Combien de quilles y a-t-il au bowling classique ?",
+"options": ["8", "9", "10", "12"],
+"correct": 2,
+"note": "Disposées en triangle."
+},
+{
+"text": "Quel sprinter jamaïcain détient les records du 100 m et du 200 m ?",
+"options": ["Yohan Blake", "Usain Bolt", "Asafa Powell", "Justin Gatlin"],
+"correct": 1,
+"note": "9,58 s au 100 m et 19,19 s au 200 m."
+},
+{
+"text": "Dans quel sport se joue la Coupe Davis ?",
+"options": ["Golf", "Tennis", "Rugby", "Hockey"],
+"correct": 1,
+"note": "Compétition mondiale par équipes masculines."
+},
+{
+"text": "Quel joueur français a remporté la Ligue des champions avec le Real Madrid en 2022 ?",
+"options": ["Antoine Griezmann", "Karim Benzema", "Kylian Mbappé", "Paul Pogba"],
+"correct": 1,
+"note": "Ballon d'or 2022."
+},
+{
+"text": "Combien de manches faut-il gagner pour remporter un set de tennis de table ?",
+"options": ["11 points (avec 2 d'écart)", "15 points", "21 points", "7 points"],
+"correct": 0,
+"note": "11 points minimum avec deux points d'écart."
+},
+{
+"text": "Quel pays a accueilli la Coupe du monde de rugby 2023 ?",
+"options": ["Nouvelle-Zélande", "France", "Japon", "Angleterre"],
+"correct": 1,
+"note": "Remportée par l'Afrique du Sud."
+},
+{
+"text": "Quel sport utilise un « shuttle » et un filet haut ?",
+"options": ["Volley-ball", "Badminton", "Tennis", "Squash"],
+"correct": 1,
+"note": "Le volant de badminton."
+},
+{
+"text": "Combien de tours dure un Grand Prix de Formule 1 ? (Piège)",
+"options": ["Toujours 50", "Variable selon le circuit", "Toujours 70", "Toujours 60"],
+"correct": 1,
+"note": "La distance totale est d'environ 305 km (sauf Monaco)."
+},
+{
+"text": "Quel club italien joue en noir et blanc à Turin ?",
+"options": ["AC Milan", "Juventus", "Inter Milan", "Torino"],
+"correct": 1,
+"note": "La Vieille Dame."
+},
+{
+"text": "Dans quel sport brille Nikola Jokic ?",
+"options": ["Hockey", "Basket-ball", "Football", "Tennis"],
+"correct": 1,
+"note": "Pivot serbe des Denver Nuggets."
+},
+{
+"text": "Quel est le nom du tournoi de tennis sur terre battue à Paris ?",
+"options": ["Bercy", "Roland-Garros", "Monte-Carlo", "Lyon"],
+"correct": 1,
+"note": "Porte d'Auteuil."
+},
+{
+"text": "Combien de points vaut un drop au rugby à XV ?",
+"options": ["2 points", "3 points", "5 points", "7 points"],
+"correct": 1,
+"note": "Comme une pénalité."
+},
+{
+"text": "Quel pays a remporté le plus de médailles d'or aux JO d'été de Paris 2024 ?",
+"options": ["Chine", "États-Unis", "France", "Grande-Bretagne"],
+"correct": 1,
+"note": "À égalité de médailles d'or avec la Chine (40), les États-Unis en tête au total."
+},
+{
+"text": "Quel sport se pratique sur un half-pipe avec une planche ?",
+"options": ["Surf", "Skateboard", "Patinage artistique", "Curlings"],
+"correct": 1,
+"note": "Aussi en snowboard sur neige."
+},
+{
+"text": "Quel joueur argentin a marqué la « Main de Dieu » en 1986 ?",
+"options": ["Lionel Messi", "Diego Maradona", "Mario Kempes", "Sergio Agüero"],
+"correct": 1,
+"note": "Lors du quart de finale contre l'Angleterre."
+},
+{
+"text": "Combien de joueurs composent une équipe de water-polo dans l'eau ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "Six joueurs de champ et un gardien."
+},
+{
+"text": "Quel est le surnom de l'équipe de France de rugby ?",
+"options": ["Les Lions", "Le XV de France", "Les Coqs", "Les Aigles"],
+"correct": 1,
+"note": "Aussi surnommés les Bleus."
+},
+{
+"text": "Dans quel sport utilise-t-on un « caddie » ?",
+"options": ["Tennis", "Golf", "Cyclisme", "Aviron"],
+"correct": 1,
+"note": "Le sac ou la personne qui porte les clubs."
+},
+{
+"text": "Quel nageur français a remporté 4 titres olympiques à Paris 2024 ?",
+"options": ["Florent Manaudou", "Léon Marchand", "Camille Lacourt", "Alain Bernard"],
+"correct": 1,
+"note": "200 m papillon, 200 m brasse, 200 m 4 nages et 400 m 4 nages."
+},
+{
+"text": "Quel pays a gagné l'Euro 2024 de football ?",
+"options": ["Angleterre", "Espagne", "Allemagne", "France"],
+"correct": 1,
+"note": "Quatrième Euro pour l'Espagne."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match masculin en Grand Chelem ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Au meilleur des 5 sets."
+},
+{
+"text": "Quel sport se joue avec un filet de 2,43 m de haut pour les hommes ?",
+"options": ["Badminton", "Volley-ball", "Tennis", "Water-polo"],
+"correct": 1,
+"note": "2,24 m pour les femmes."
+}
+]
