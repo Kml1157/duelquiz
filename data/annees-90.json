@@ -1,3 +1,4 @@
+[
 {
 "text": "Quel dessin animé des années 90 mettait en scène des tortues ninjas fans de pizza ?",
 "options": ["Biker Mice", "Tortues Ninja", "Street Sharks", "Gargoyles"],
@@ -174,7 +175,7 @@
 },
 {
 "text": "Quelle série animée de 1998 suit des chasseurs de démons dans un lycée ?",
-"options": ["Buffy", "Yu Yu Hakusho", " GTO", "Hunter x Hunter"],
+"options": ["Buffy", "Yu Yu Hakusho", "GTO", "Hunter x Hunter"],
 "correct": 0,
 "note": "Buffy contre les vampires."
 },
