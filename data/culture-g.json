@@ -1,74 +1,74 @@
 [
 {
-"text": "Dans "Star Wars", qui est le père de Luke Skywalker ?",
-"options": ["Obi-Wan Kenobi", "Yoda", "Dark Vador", "Han Solo"],
+"text": "Combien de côtés a un hexagone ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Comme la France métropolitaine."
+},
+{
+"text": "Quelle planète est surnommée la « planète rouge » ?",
+"options": ["Vénus", "Jupiter", "Mars", "Saturne"],
 "correct": 2,
-"note": "La réplique la plus célèbre du cinéma."
+"note": "À cause de l’oxyde de fer sur son sol."
 },
 {
-"text": "Quel est le prénom du professeur de chimie dans "Breaking Bad" ?",
-"options": ["Jesse", "Walter", "Hank", "Saul"],
+"text": "Qui a peint la Joconde ?",
+"options": ["Michel-Ange", "Léonard de Vinci", "Raphaël", "Monet"],
 "correct": 1,
-"note": "Walter White, alias Heisenberg."
+"note": "Exposée au musée du Louvre à Paris."
 },
 {
-"text": "Combien y a-t-il de films dans la saga principale "Le Seigneur des Anneaux" ?",
-"options": ["2", "3", "4", "5"],
+"text": "Quelle est la durée de la guerre de Cent Ans ?",
+"options": ["100 ans exactement", "116 ans", "99 ans", "104 ans"],
 "correct": 1,
-"note": "La Communauté, Les Deux Tours et Le Retour du Roi."
+"note": "De 1337 à 1453, soit 116 ans !"
 },
 {
-"text": "Quelle maison de Poudlard a pour emblème un lion ?",
-"options": ["Serpentard", "Serdaigle", "Poufsouffle", "Gryffondor"],
-"correct": 3,
-"note": "Rouge et or : Gryffondor."
+"text": "Quel est le plus grand mammifère du monde ?",
+"options": ["L’éléphant d’Afrique", "La baleine bleue", "L’orque", "La girafe"],
+"correct": 1,
+"note": "Elle peut dépasser les 30 mètres de long."
 },
 {
-"text": "Dans "La Casa de Papel", quel est le nom de code de la narratrice ?",
-"options": ["Berlin", "Rio", "Tokyo", "Nairobi"],
+"text": "Quel métal est liquide à température ambiante ?",
+"options": ["Le gallium", "Le mercure", "L’étain", "Le zinc"],
+"correct": 1,
+"note": "Le mercure (Hg), longtemps utilisé dans les thermomètres."
+},
+{
+"text": "Combien de cœurs possède une pieuvre ?",
+"options": ["1", "2", "3", "4"],
 "correct": 2,
-"note": "Chaque braqueur porte le nom d’une ville."
+"note": "Deux pour les branchies et un pour le reste du corps."
 },
 {
-"text": "Quel réalisateur a signé "Inception" et "Interstellar" ?",
-"options": ["Steven Spielberg", "Christopher Nolan", "Denis Villeneuve", "James Cameron"],
-"correct": 1,
-"note": "Christopher Nolan, maître des récits complexes."
+"text": "Quelle langue est la plus parlée au monde en nombre de locuteurs natifs ?",
+"options": ["Anglais", "Espagnol", "Mandarin", "Hindi"],
+"correct": 2,
+"note": "Le chinois mandarin arrive largement en tête."
 },
 {
-"text": "Quel film français raconte l’amitié entre Philippe et Driss ?",
-"options": ["Les Choristes", "Intouchables", "Bienvenue chez les Ch’tis", "La Haine"],
+"text": "En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ?",
+"options": ["1965", "1969", "1971", "1974"],
 "correct": 1,
-"note": "Avec François Cluzet et Omar Sy."
+"note": "Neil Armstrong, le 21 juillet 1969 (mission Apollo 11)."
 },
 {
-"text": "Dans "Le Roi Lion", comment s’appelle le père de Simba ?",
-"options": ["Scar", "Mufasa", "Rafiki", "Zazu"],
+"text": "Quel est l’élément chimique représenté par le symbole « O » ?",
+"options": ["Or", "Oxygène", "Osmium", "Ozone"],
 "correct": 1,
-"note": "Mufasa, le roi de la Terre des Lions."
+"note": "L’or, c’est Au !"
 },
 {
-"text": "Quelle série met en scène la ville de Hawkins et le Monde à l’Envers ?",
-"options": ["Dark", "Stranger Things", "Lost", "Twin Peaks"],
-"correct": 1,
-"note": "Avec Eleven et sa bande d’amis."
+"text": "De quel pays vient la pizza Margherita ?",
+"options": ["France", "États-Unis", "Italie", "Espagne"],
+"correct": 2,
+"note": "Inventée à Naples en 1889."
 },
 {
-"text": "Dans "Matrix", quelle pilule Neo prend-il pour voir la réalité ?",
-"options": ["La bleue", "La rouge", "La verte", "La jaune"],
+"text": "Quel animal est le plus rapide sur terre ?",
+"options": ["Le lion", "Le guépard", "L’antilope", "Le lévrier"],
 "correct": 1,
-"note": "La pilule rouge pour connaître la vérité."
-},
-{
-"text": "Quel acteur joue Jack Sparrow dans "Pirates des Caraïbes" ?",
-"options": ["Orlando Bloom", "Johnny Depp", "Brad Pitt", "Tom Cruise"],
-"correct": 1,
-"note": "Un rôle devenu immédiatement iconique."
-},
-{
-"text": "Quel est le nom du vaisseau de Han Solo ?",
-"options": ["Enterprise", "Faucon Millenium", "X-Wing", "Nostromo"],
-"correct": 1,
-"note": "Il a fait le raid de Kessel en moins de 12 parsecs !"
+"note": "Il peut atteindre environ 110 km/h en pointe."
 }
 ]
