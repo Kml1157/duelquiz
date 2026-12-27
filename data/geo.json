@@ -1,74 +1,74 @@
 [
 {
-"text": "Combien de côtés a un hexagone ?",
+"text": "Quelle est la capitale de l’Australie ?",
+"options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+"correct": 2,
+"note": "Piège classique : ce n’est ni Sydney ni Melbourne !"
+},
+{
+"text": "Quel fleuve traverse Paris ?",
+"options": ["La Loire", "La Seine", "Le Rhône", "La Garonne"],
+"correct": 1,
+"note": "La Seine traverse la capitale d’est en ouest."
+},
+{
+"text": "Sur quel continent se trouve l’Égypte ?",
+"options": ["Asie", "Afrique", "Europe", "Océanie"],
+"correct": 1,
+"note": "En Afrique du Nord (avec une petite partie en Asie, le Sinaï)."
+},
+{
+"text": "Quel est le plus petit pays du monde ?",
+"options": ["Monaco", "Malte", "Le Vatican", "Saint-Marin"],
+"correct": 2,
+"note": "Seulement 0,44 km² au cœur de Rome."
+},
+{
+"text": "Quelle est la capitale du Canada ?",
+"options": ["Toronto", "Montréal", "Vancouver", "Ottawa"],
+"correct": 3,
+"note": "Ottawa est la capitale fédérale."
+},
+{
+"text": "Quel océan est le plus grand de la planète ?",
+"options": ["Atlantique", "Indien", "Pacifique", "Arctique"],
+"correct": 2,
+"note": "Il couvre environ un tiers de la surface terrestre."
+},
+{
+"text": "Quel pays possède une feuille d’érable sur son drapeau ?",
+"options": ["États-Unis", "Canada", "Suède", "Danemark"],
+"correct": 1,
+"note": "L’unifolié canadien."
+},
+{
+"text": "Quelle est la capitale du Japon ?",
+"options": ["Kyoto", "Osaka", "Tokyo", "Nagoya"],
+"correct": 2,
+"note": "Kyoto a été l’ancienne capitale impériale."
+},
+{
+"text": "Dans quel pays se trouve la ville de Marrakech ?",
+"options": ["Tunisie", "Algérie", "Maroc", "Égypte"],
+"correct": 2,
+"note": "Surnommée la Ville rouge."
+},
+{
+"text": "Quel détroit sépare l’Espagne du Maroc ?",
+"options": ["Détroit de Béring", "Détroit de Gibraltar", "Bosphore", "Ormuz"],
+"correct": 1,
+"note": "Environ 14 km séparent les deux continents."
+},
+{
+"text": "Quelle est la capitale du Portugal ?",
+"options": ["Porto", "Lisbonne", "Faro", "Coimbra"],
+"correct": 1,
+"note": "Lisbonne, la ville aux sept collines."
+},
+{
+"text": "Combien y a-t-il de continents sur Terre (modèle le plus courant en France) ?",
 "options": ["5", "6", "7", "8"],
 "correct": 1,
-"note": "Comme la France métropolitaine."
-},
-{
-"text": "Quelle planète est surnommée la "planète rouge" ?",
-"options": ["Vénus", "Jupiter", "Mars", "Saturne"],
-"correct": 2,
-"note": "À cause de l’oxyde de fer sur son sol."
-},
-{
-"text": "Qui a peint la Joconde ?",
-"options": ["Michel-Ange", "Léonard de Vinci", "Raphaël", "Monet"],
-"correct": 1,
-"note": "Exposée au musée du Louvre à Paris."
-},
-{
-"text": "Quelle est la durée de la guerre de Cent Ans ?",
-"options": ["100 ans exactement", "116 ans", "99 ans", "104 ans"],
-"correct": 1,
-"note": "De 1337 à 1453, soit 116 ans !"
-},
-{
-"text": "Quel est le plus grand mammifère du monde ?",
-"options": ["L’éléphant d’Afrique", "La baleine bleue", "L’orque", "La girafe"],
-"correct": 1,
-"note": "Elle peut dépasser les 30 mètres de long."
-},
-{
-"text": "Quel métal est liquide à température ambiante ?",
-"options": ["Le gallium", "Le mercure", "L’étain", "Le zinc"],
-"correct": 1,
-"note": "Le mercure (Hg), longtemps utilisé dans les thermomètres."
-},
-{
-"text": "Combien de cœurs possède une pieuvre ?",
-"options": ["1", "2", "3", "4"],
-"correct": 2,
-"note": "Deux pour les branchies et un pour le reste du corps."
-},
-{
-"text": "Quelle langue est la plus parlée au monde en nombre de locuteurs natifs ?",
-"options": ["Anglais", "Espagnol", "Mandarin", "Hindi"],
-"correct": 2,
-"note": "Le chinois mandarin arrive largement en tête."
-},
-{
-"text": "En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ?",
-"options": ["1965", "1969", "1971", "1974"],
-"correct": 1,
-"note": "Neil Armstrong, le 21 juillet 1969 (mission Apollo 11)."
-},
-{
-"text": "Quel est l’élément chimique représenté par le symbole "O" ?",
-"options": ["Or", "Oxygène", "Osmium", "Ozone"],
-"correct": 1,
-"note": "L’or, c’est Au !"
-},
-{
-"text": "De quel pays vient la pizza Margherita ?",
-"options": ["France", "États-Unis", "Italie", "Espagne"],
-"correct": 2,
-"note": "Inventée à Naples en 1889."
-},
-{
-"text": "Quel animal est le plus rapide sur terre ?",
-"options": ["Le lion", "Le guépard", "L’antilope", "Le lévrier"],
-"correct": 1,
-"note": "Il peut atteindre environ 110 km/h en pointe."
+"note": "Europe, Asie, Afrique, Amérique, Océanie, Antarctique (6)."
 }
 ]
