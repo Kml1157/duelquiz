@@ -1,51 +1,51 @@
 [
 {
-"text": "Quel duo français a sorti l’album "Dans la légende" en 2016 ?",
+"text": "Quel duo français a sorti l'album Dans la légende en 2016 ?",
 "options": ["Bigflo & Oli", "PNL", "Djaja & Dinaz", "NTM"],
 "correct": 1,
-"note": "Porté par les tubes "Bené" et "Naha"."
+"note": "Porté par les tubes Bené et Naha."
 },
 {
 "text": "De quelle ville est originaire IAM ?",
 "options": ["Paris", "Lyon", "Marseille", "Toulouse"],
 "correct": 2,
-"note": "Marseille, avec l’album culte "L’École du micro d’argent"."
+"note": "Marseille, avec l'album culte L'École du micro d'argent."
 },
 {
-"text": "Quel artiste a battu des records avec "Alors on danse" en 2009 ?",
+"text": "Quel artiste a battu des records avec Alors on danse en 2009 ?",
 "options": ["Maître Gims", "Stromae", "Orelsan", "Soprano"],
 "correct": 1,
 "note": "Un hit international signé Stromae."
 },
 {
-"text": "Quel groupe a chanté "Thriller" ? (Piège !)",
+"text": "Quel groupe a chanté Thriller ? (Piège !)",
 "options": ["Un groupe", "Michael Jackson en solo", "Prince", "Earth, Wind & Fire"],
 "correct": 1,
-"note": "C’est bien Michael Jackson en solo (album de 1982)."
+"note": "C'est bien Michael Jackson en solo (album de 1982)."
 },
 {
-"text": "Quel rappeur français est surnommé "Le Duc" ?",
+"text": "Quel rappeur français est surnommé Le Duc ?",
 "options": ["Rohff", "Booba", "Kaaris", "Lacrim"],
 "correct": 1,
 "note": "Booba, surnommé le Duc de Boulogne."
 },
 {
-"text": "Qui interprète "Djadja" sorti en 2018 ?",
+"text": "Qui interprète Djadja sorti en 2018 ?",
 "options": ["Aya Nakamura", "Shay", "Wejdene", "Vitaa"],
 "correct": 0,
 "note": "Un tube planétaire dépassant le milliard de vues."
 },
 {
-"text": "Quel rappeur est connu pour son album "Civilisation" ?",
+"text": "Quel rappeur est connu pour son album Civilisation ?",
 "options": ["Nekfeu", "Ninho", "Orelsan", "Damso"],
 "correct": 2,
 "note": "Certifié disque de diamant en un temps record."
 },
 {
-"text": "Quel artiste britannique a sorti "Shape of You" ?",
+"text": "Quel artiste britannique a sorti Shape of You ?",
 "options": ["Sam Smith", "Ed Sheeran", "Harry Styles", "Lewis Capaldi"],
 "correct": 1,
-"note": "Sorti en 2017 sur l’album ÷ (Divide)."
+"note": "Sorti en 2017 sur l'album Divide."
 },
 {
 "text": "Quel groupe français porte des casques de robot ?",
@@ -54,13 +54,13 @@
 "note": "Thomas Bangalter et Guy-Manuel de Homem-Christo."
 },
 {
-"text": "Quel tube de Jul est devenu un hymne de l’été 2020 ?",
-"options": ["Tchikita", "Bande organisée", "C’est pas des LOL", "Wesh alors"],
+"text": "Quel tube de Jul est devenu un hymne de l'été 2020 ?",
+"options": ["Tchikita", "Bande organisée", "C'est pas des LOL", "Wesh alors"],
 "correct": 1,
 "note": "Avec tout le collectif 13 Organisé !"
 },
 {
-"text": "Qui a chanté "Formidable" en faisant semblant d’être ivre dans le clip ?",
+"text": "Qui a chanté Formidable en faisant semblant d'être ivre dans le clip ?",
 "options": ["Stromae", "Vianney", "Slimane", "Kendji"],
 "correct": 0,
 "note": "Tourné en caméra cachée à Bruxelles."
