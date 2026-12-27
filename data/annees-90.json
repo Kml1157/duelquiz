@@ -70,5 +70,185 @@
 "options": ["Nokia 3310", "iPhone 4", "BlackBerry Bold", "Razr V3"],
 "correct": 0,
 "note": "Avec le jeu Snake intégré."
+},
+{
+"text": "Quelle série animée de 1999 suit l’équipage du Chapeau de paille ?",
+"options": ["Naruto", "One Piece", "Bleach", "Fairy Tail"],
+"correct": 1,
+"note": "Monkey D. Luffy et son rêve de devenir roi des pirates."
+},
+{
+"text": "Quel jeu vidéo de 1998 a révolutionné l’infiltration sur PlayStation ?",
+"options": ["Metal Gear Solid", "Crash Bandicoot", "Tekken 3", "Spyro"],
+"correct": 0,
+"note": "Solid Snake dans Shadow Moses."
+},
+{
+"text": "Quelle émission française de TF1 a lancé la télé-réalité en 2001 ?",
+"options": ["Secret Story", "Loft Story", "Koh-Lanta", "Star Academy"],
+"correct": 1,
+"note": "Diffusée à partir d’avril 2001."
+},
+{
+"text": "Quel groupe a chanté « Barbie Girl » en 1997 ?",
+"options": ["Aqua", "Vengaboys", "Eiffel 65", "ATC"],
+"correct": 0,
+"note": "Le tube eurodance du groupe dano-norvégien Aqua."
+},
+{
+"text": "Quelle console de Sony est sortie en France en 1995 ?",
+"options": ["PlayStation 2", "PlayStation (PS1)", "PSP", "Dreamcast"],
+"correct": 1,
+"note": "La première PlayStation grise avec lecteur CD."
+},
+{
+"text": "Quel film de 1999 met en scène un club clandestin avec Brad Pitt et Edward Norton ?",
+"options": ["Seven", "Fight Club", "Snatch", "Matrix"],
+"correct": 1,
+"note": "Réalisé par David Fincher."
+},
+{
+"text": "Quelle chanteuse française a cartonné en 2001 avec « Moi... Lolita » ?",
+"options": ["Alizée", "Lorie", "Leslie", "Sheryfa Luna"],
+"correct": 0,
+"note": "Un titre écrit par Mylène Farmer et Laurent Boutonnat."
+},
+{
+"text": "Quel logiciel de téléchargement peer-to-peer était célèbre au début des années 2000 ?",
+"options": ["eMule", "Spotify", "Deezer", "SoundCloud"],
+"correct": 0,
+"note": "Avec la fameuse mule qui clignote."
+},
+{
+"text": "Dans « Malcolm », quel est le prénom du père ?",
+"options": ["Francis", "Hal", "Reese", "Dewey"],
+"correct": 1,
+"note": "Hal Wilkerson, interprété par Bryan Cranston."
+},
+{
+"text": "Quel jeu de société électronique des années 90 demandait de répéter des séquences lumineuses ?",
+"options": ["Simon", "Docteur Maboul", "Puissance 4", "Cluedo"],
+"correct": 0,
+"note": "Quatre couleurs, quatre sons et beaucoup de stress."
+},
+{
+"text": "Quel tube d’Eiffel 65 est sorti en 1998-1999 ?",
+"options": ["Blue (Da Ba Dee)", "Sandstorm", "Around the World", "Better Off Alone"],
+"correct": 0,
+"note": "Un hymne eurodance indissociable des années 90."
+},
+{
+"text": "Quel film Pixar de 1995 est le premier long-métrage entièrement en images de synthèse ?",
+"options": ["Monstres & Cie", "Toy Story", "1001 Pattes", "Cars"],
+"correct": 1,
+"note": "Woody et Buzz l’Éclair."
+},
+{
+"text": "Quel réseau social a précédé Facebook et était très populaire vers 2004-2006 ?",
+"options": ["MySpace", "TikTok", "BeReal", "Threads"],
+"correct": 0,
+"note": "Connu pour ses profils personnalisables et sa musique."
+},
+{
+"text": "Quel dessin animé de 1997 suit quatre enfants du Colorado : Stan, Kyle, Cartman et Kenny ?",
+"options": ["Les Simpson", "South Park", "Futurama", "American Dad"],
+"correct": 1,
+"note": "Créé par Trey Parker et Matt Stone."
+},
+{
+"text": "Quelle chanson de Céline Dion a accompagné « Titanic » en 1997 ?",
+"options": ["My Heart Will Go On", "Pour que tu m’aimes encore", "All by Myself", "I’m Alive"],
+"correct": 0,
+"note": "Oscar de la meilleure chanson originale."
+},
+{
+"text": "Quel jeu Nintendo 64 met en scène Mario sur des circuits délirants ?",
+"options": ["Mario Kart 64", "GoldenEye", "Zelda Ocarina", "Smash Bros"],
+"correct": 0,
+"note": "Les carapaces bleues ont brisé des amitiés."
+},
+{
+"text": "Quel chanteur a sorti l’album « 1999 » en 1982 mais reste une icône des 90s ?",
+"options": ["Prince", "George Michael", "Seal", "Lenny Kravitz"],
+"correct": 0,
+"note": "Prince, figure majeure de la pop et du funk."
+},
+{
+"text": "Quelle série des années 90 suivait une chasseuse de vampires nommée Buffy ?",
+"options": ["Charmed", "Buffy contre les vampires", "Sabrina", "Angel"],
+"correct": 1,
+"note": "Diffusée à partir de 1997."
+},
+{
+"text": "Quel accessoire permettait d’écouter des CD audio en marchant ?",
+"options": ["Walkman cassette", "Discman", "iPod Nano", "Minidisc"],
+"correct": 1,
+"note": "Avec l’anti-choc qui sautait quand même en courant."
+},
+{
+"text": "Quel groupe français a chanté « L’Aziza » en 1985 et reste culte dans les soirées rétro ?",
+"options": ["Daniel Balavoine", "Indochine", "Téléphone", "Niagara"],
+"correct": 0,
+"note": "Un classique indémodable des playlists rétro."
+},
+{
+"text": "Quel film de 1994 avec John Travolta et Uma Thurman a relancé Tarantino ?",
+"options": ["Reservoir Dogs", "Pulp Fiction", "Jackie Brown", "Kill Bill"],
+"correct": 1,
+"note": "Palme d’or à Cannes en 1994."
+},
+{
+"text": "Quel jeu de cartes à collectionner a explosé en France à la fin des années 90 ?",
+"options": ["Magic", "Pokémon TCG", "Uno", "Mille Bornes"],
+"correct": 1,
+"note": "Les échanges de cartes brillantes dans la cour."
+},
+{
+"text": "Quelle chanteuse française a sorti « Tout » en 1995 ?",
+"options": ["Lara Fabian", "Zazie", "Hélène Ségara", "Patricia Kaas"],
+"correct": 0,
+"note": "Un des grands succès francophones des années 90."
+},
+{
+"text": "Quel film de 2001 avec Audrey Tautou se déroule à Montmartre ?",
+"options": ["Un long dimanche de fiançailles", "Le Fabuleux Destin d’Amélie Poulain", "Hors de prix", "Coco avant Chanel"],
+"correct": 1,
+"note": "Réalisé par Jean-Pierre Jeunet."
+},
+{
+"text": "Quel système d’exploitation de Microsoft est sorti en 1995 avec le bouton Démarrer ?",
+"options": ["Windows 3.1", "Windows 95", "Windows XP", "Windows Vista"],
+"correct": 1,
+"note": "Lancé en grande pompe avec les Rolling Stones."
+},
+{
+"text": "Quel groupe britannique a chanté « Wonderwall » en 1995 ?",
+"options": ["Blur", "Oasis", "Radiohead", "Pulp"],
+"correct": 1,
+"note": "L’hymne britpop de l’album « (What’s the Story) Morning Glory? »."
+},
+{
+"text": "Quelle série animée de 2000 suit une famille jaune dans un univers de science-fiction ? (Piège)",
+"options": ["Futurama", "Les Simpson", "Rick and Morty", "Archer"],
+"correct": 0,
+"note": "Futurama (1999-2003), créée par Matt Groening."
+},
+{
+"text": "Quel film de 2000 avec Russell Crowe se passe dans la Rome antique ?",
+"options": ["Troie", "Gladiator", "300", "Alexandre"],
+"correct": 1,
+"note": "Maximus Decimus Meridius."
+},
+{
+"text": "Quel célèbre jeu de tir en réseau a marqué les cybercafés vers 1999-2000 ?",
+"options": ["Counter-Strike", "Fortnite", "Overwatch", "Valorant"],
+"correct": 0,
+"note": "Né en mod de Half-Life."
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène des tortues ninjas fans de pizza ?",
+"options": ["Biker Mice", "Tortues Ninja", "Street Sharks", "Gargoyles"],
+"correct": 1,
+"note": "Leonardo, Michelangelo, Donatello et Raphael."
 }
 ]
