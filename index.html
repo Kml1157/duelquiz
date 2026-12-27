@@ -950,6 +950,26 @@
       stopTimer();
       state.timeLeft = QUESTION_DURATION;
       state.lastTickSecond = QUESTION_DURATION;
+      updateTimerUI();
+
+      state.timerInterval = setInterval(() => {
+        state.timeLeft = Math.max(0, state.timeLeft - 0.1);
+        const currentSec = Math.ceil(state.timeLeft);
+
+        if (currentSec < state.lastTickSecond && currentSec > 0) {
+          state.lastTickSecond = currentSec;
+          AudioEngine.playTick(currentSec <= 3);
+        }
+
+        updateTimerUI();
+
+        if (state.timeLeft <= 0) {
+          stopTimer();
+          handleAnswer(-1);
+        }
+      }, 100);
+    }
+
     async function startQuiz() {
       AudioEngine.init();
       const nameInput = document.getElementById('player-name').value.trim();
