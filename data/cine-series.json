@@ -1,18 +1,18 @@
 [
 {
-"text": "Dans "Star Wars", qui est le père de Luke Skywalker ?",
+"text": "Dans « Star Wars », qui est le père de Luke Skywalker ?",
 "options": ["Obi-Wan Kenobi", "Yoda", "Dark Vador", "Han Solo"],
 "correct": 2,
 "note": "La réplique la plus célèbre du cinéma."
 },
 {
-"text": "Quel est le prénom du professeur de chimie dans "Breaking Bad" ?",
+"text": "Quel est le prénom du professeur de chimie dans « Breaking Bad » ?",
 "options": ["Jesse", "Walter", "Hank", "Saul"],
 "correct": 1,
 "note": "Walter White, alias Heisenberg."
 },
 {
-"text": "Combien y a-t-il de films dans la saga principale "Le Seigneur des Anneaux" ?",
+"text": "Combien y a-t-il de films dans la saga principale « Le Seigneur des Anneaux » ?",
 "options": ["2", "3", "4", "5"],
 "correct": 1,
 "note": "La Communauté, Les Deux Tours et Le Retour du Roi."
@@ -24,13 +24,13 @@
 "note": "Rouge et or : Gryffondor."
 },
 {
-"text": "Dans "La Casa de Papel", quel est le nom de code de la narratrice ?",
+"text": "Dans « La Casa de Papel », quel est le nom de code de la narratrice ?",
 "options": ["Berlin", "Rio", "Tokyo", "Nairobi"],
 "correct": 2,
 "note": "Chaque braqueur porte le nom d’une ville."
 },
 {
-"text": "Quel réalisateur a signé "Inception" et "Interstellar" ?",
+"text": "Quel réalisateur a signé « Inception » et « Interstellar » ?",
 "options": ["Steven Spielberg", "Christopher Nolan", "Denis Villeneuve", "James Cameron"],
 "correct": 1,
 "note": "Christopher Nolan, maître des récits complexes."
@@ -42,7 +42,7 @@
 "note": "Avec François Cluzet et Omar Sy."
 },
 {
-"text": "Dans "Le Roi Lion", comment s’appelle le père de Simba ?",
+"text": "Dans « Le Roi Lion », comment s’appelle le père de Simba ?",
 "options": ["Scar", "Mufasa", "Rafiki", "Zazu"],
 "correct": 1,
 "note": "Mufasa, le roi de la Terre des Lions."
@@ -54,13 +54,13 @@
 "note": "Avec Eleven et sa bande d’amis."
 },
 {
-"text": "Dans "Matrix", quelle pilule Neo prend-il pour voir la réalité ?",
+"text": "Dans « Matrix », quelle pilule Neo prend-il pour voir la réalité ?",
 "options": ["La bleue", "La rouge", "La verte", "La jaune"],
 "correct": 1,
 "note": "La pilule rouge pour connaître la vérité."
 },
 {
-"text": "Quel acteur joue Jack Sparrow dans "Pirates des Caraïbes" ?",
+"text": "Quel acteur joue Jack Sparrow dans « Pirates des Caraïbes » ?",
 "options": ["Orlando Bloom", "Johnny Depp", "Brad Pitt", "Tom Cruise"],
 "correct": 1,
 "note": "Un rôle devenu immédiatement iconique."
