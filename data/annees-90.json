@@ -1,74 +1,74 @@
 [
 {
-"text": "Quel petit animal virtuel sur porte-clés fallait-il nourrir en 1997 ?",
-"options": ["Furby", "Tamagotchi", "Polly Pocket", "Digimon"],
+"text": "Quel animal virtuel de poche fallait-il nourrir dans les années 90 ?",
+"options": ["Furby", "Tamagotchi", "Polly Pocket", "Beyblade"],
 "correct": 1,
-"note": "Créé par Bandai, le Tamagotchi a envahi toutes les cours de récré."
+"note": "Le Tamagotchi japonais a déferlé sur les cours de récré en 1996-1997."
 },
 {
-"text": "Dans "Friends", quel est le nom du café où la bande se retrouve ?",
+"text": "Dans « Friends », quel est le nom du café où la bande se retrouve ?",
 "options": ["Central Perk", "Monk’s Café", "MacLaren’s", "Luke’s Diner"],
 "correct": 0,
 "note": "Le célèbre canapé orange du Central Perk !"
 },
 {
-"text": "Quelle console portable de Nintendo avait un écran monochrome vert ?",
-"options": ["Game Gear", "Game Boy", "Game Boy Advance", "PSP"],
+"text": "Quel groupe a chanté « Wannabe » en 1996 ?",
+"options": ["TLC", "Spice Girls", "Destiny’s Child", "All Saints"],
 "correct": 1,
-"note": "La Game Boy originale est sortie en 1989 (1990 en Europe)."
+"note": "Le tube planétaire du girl power."
 },
 {
-"text": "Quel groupe a chanté le tube "Wannabe" en 1996 ?",
-"options": ["All Saints", "Destiny's Child", "Spice Girls", "Atomic Kitten"],
-"correct": 2,
-"note": "Un des singles les plus vendus de l’histoire."
-},
-{
-"text": "Quel logiciel de messagerie instantanée avait un logo de deux bonhommes ?",
-"options": ["Skype", "MSN Messenger", "ICQ", "AIM"],
+"text": "Quelle console portable de Nintendo a dominé les années 90 ?",
+"options": ["PSP", "Game Boy", "Nintendo DS", "Vita"],
 "correct": 1,
-"note": "Le fameux "Wizz" de MSN Messenger !"
+"note": "La Game Boy originale puis la Game Boy Color."
 },
 {
-"text": "Quel film d’animation Pixar est sorti en premier en 1995 ?",
-"options": ["1001 Pattes", "Toy Story", "Monstres & Cie", "Le Monde de Nemo"],
+"text": "Quel dessin animé français suivait les aventures de Titeuf ?",
+"options": ["Cédric", "Titeuf", "Adibou", "Martin Mystère"],
 "correct": 1,
-"note": "Toy Story a été le premier long-métrage entièrement en images de synthèse."
+"note": "Créé par Zep, avec sa célèbre mèche blonde."
 },
 {
-"text": "Quelle série met en scène Buffy Summers ?",
-"options": ["Charmed", "Smallville", "Buffy contre les vampires", "Sabrina"],
-"correct": 2,
-"note": "Diffusée à partir de 1997."
-},
-{
-"text": "Quelle carte mémoire était célèbre sur PlayStation 1 ?",
-"options": ["Carte SD", "Memory Card", "SmartMedia", "CompactFlash"],
+"text": "Quel moteur de recherche a lancé Google en 1998 ?",
+"options": ["Yahoo", "Google", "AltaVista", "Caramail"],
 "correct": 1,
-"note": "Indispensable pour sauvegarder sa partie de Crash Bandicoot."
+"note": "Fondé par Larry Page et Sergey Brin."
 },
 {
-"text": "Quel lecteur audio numérique a été lancé par Apple en 2001 ?",
-"options": ["Walkman", "iPod", "Zune", "Discman"],
+"text": "Quel film de 1997 a popularisé la réplique « Je suis le roi du monde » ?",
+"options": ["Matrix", "Titanic", "Gladiator", "Avatar"],
 "correct": 1,
-"note": "Avec son slogan "1 000 chansons dans votre poche"."
+"note": "Jack Dawson (Leonardo DiCaprio) à la proue du paquebot."
 },
 {
-"text": "Quel personnage porte une salopette rouge et une casquette "M" ?",
-"options": ["Luigi", "Sonic", "Mario", "Rayman"],
-"correct": 2,
-"note": "La mascotte emblématique de Nintendo."
-},
-{
-"text": "Quel film avec Leonardo DiCaprio est sorti en 1997 ?",
-"options": ["Inception", "Titanic", "Aviator", "Attrape-moi si tu peux"],
+"text": "Quel dessin animé met en scène Sacha et Pikachu ?",
+"options": ["Digimon", "Pokémon", "Yu-Gi-Oh!", "Dragon Ball"],
 "correct": 1,
-"note": "Réalisé par James Cameron, il a battu tous les records au box-office."
+"note": "Arrivé en France à la fin des années 90."
 },
 {
-"text": "Quelle émission musicale faisait voter par SMS pour des chanteurs en château ?",
-"options": ["Popstars", "Star Academy", "Nouvelle Star", "X Factor"],
+"text": "Quelle messagerie instantanée française était culte au début des années 2000 ?",
+"options": ["Discord", "MSN Messenger", "Slack", "Telegram"],
 "correct": 1,
-"note": "Lancée en 2001 sur TF1."
+"note": "Les wizz et les pseudos à rallonge !"
+},
+{
+"text": "Quel jouet articulé en peluche parlait et réagissait aux sons en 1998 ?",
+"options": ["Furby", "Lego Bionicle", "Gogo’s", "Yo-Yo"],
+"correct": 0,
+"note": "Le Furby, aussi attachant que flippant la nuit."
+},
+{
+"text": "Quel chanteur français a marqué les années 2000 avec « Le sens de la vie » ?",
+"options": ["Calogero", "Kyo", "Jean-Jacques Goldman", "Mylène Farmer"],
+"correct": 1,
+"note": "Le groupe Kyo et l’album « Le Chemin » (2003)."
+},
+{
+"text": "Quel téléphone Nokia mythique était surnommé « incassable » ?",
+"options": ["Nokia 3310", "iPhone 4", "BlackBerry Bold", "Razr V3"],
+"correct": 0,
+"note": "Avec le jeu Snake intégré."
 }
 ]
