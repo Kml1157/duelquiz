@@ -71,4 +71,185 @@
 "correct": 1,
 "note": "Multiple champion olympique et du monde de judo."
 }
+  // ... existing code ...
+{
+"text": "Dans quel sport évolue Teddy Riner ?",
+"options": ["Boxe", "Judo", "Lutte", "Escrime"],
+"correct": 1,
+"note": "Multiple champion olympique et du monde de judo."
+},
+{
+"text": "Combien de minutes dure un match de football professionnel (hors arrêts de jeu et prolongations) ?",
+"options": ["60", "80", "90", "100"],
+"correct": 2,
+"note": "Deux mi-temps de 45 minutes."
+},
+{
+"text": "Quel club a remporté le plus de Ligues des champions de l'UEFA ?",
+"options": ["AC Milan", "Bayern Munich", "Real Madrid", "Liverpool"],
+"correct": 2,
+"note": "Le Real Madrid domine largement le palmarès."
+},
+{
+"text": "Quelle surface recouvre le court central de Wimbledon ?",
+"options": ["Terre battue", "Gazon", "Dur", "Moquette"],
+"correct": 1,
+"note": "Le seul tournoi du Grand Chelem encore joué sur herbe."
+},
+{
+"text": "Combien de joueurs composent une équipe de basket sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 0,
+"note": "Cinq joueurs par équipe."
+},
+{
+"text": "Dans quel sport utilise-t-on un putter ?",
+"options": ["Hockey", "Golf", "Cricket", "Polo"],
+"correct": 1,
+"note": "Le club utilisé sur le green pour faire rouler la balle."
+},
+{
+"text": "Quel nageur américain est le plus médaillé de l'histoire olympique ?",
+"options": ["Mark Spitz", "Michael Phelps", "Ian Thorpe", "Ryan Lochte"],
+"correct": 1,
+"note": "28 médailles olympiques au total, dont 23 en or."
+},
+{
+"text": "Combien de joueurs sont sur le terrain par équipe en handball ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "Six joueurs de champ et un gardien."
+},
+{
+"text": "Quel pays a organisé la Coupe du monde de football 2022 ?",
+"options": ["Russie", "Qatar", "États-Unis", "Japon"],
+"correct": 1,
+"note": "Remportée par l'Argentine aux tirs au but."
+},
+{
+"text": "Quelle discipline combine ski de fond et tir à la carabine ?",
+"options": ["Combiné nordique", "Biathlon", "Slalom", "Ski acrobatique"],
+"correct": 1,
+"note": "Le biathlon, très populaire aux JO d'hiver."
+},
+{
+"text": "Combien de points vaut un essai non transformé au rugby à XV ?",
+"options": ["3 points", "4 points", "5 points", "7 points"],
+"correct": 2,
+"note": "5 points l'essai, +2 points la transformation."
+},
+{
+"text": "Quel pilote de Formule 1 est surnommé « Il Predestinato » ou a remporté 7 titres avec Michael Schumacher ?",
+"options": ["Ayrton Senna", "Lewis Hamilton", "Fernando Alonso", "Max Verstappen"],
+"correct": 1,
+"note": "Lewis Hamilton égale le record de 7 titres mondiaux."
+},
+{
+"text": "Dans quel sport s'affrontent deux équipes avec une crosse et un palet sur glace ?",
+"options": ["Curling", "Hockey sur glace", "Patinage", "Bandys"],
+"correct": 1,
+"note": "Six joueurs sur la glace par équipe."
+},
+{
+"text": "Quelle couleur n'est PAS présente sur les anneaux olympiques ?",
+"options": ["Rose", "Jaune", "Noir", "Vert"],
+"correct": 0,
+"note": "Bleu, jaune, noir, vert et rouge."
+},
+{
+"text": "Combien de trous compte un parcours de golf standard ?",
+"options": ["9", "12", "18", "24"],
+"correct": 2,
+"note": "18 trous (ou parfois 9 pour un parcours compact)."
+},
+{
+"text": "Quel boxeur américain était surnommé « The Greatest » ?",
+"options": ["Mike Tyson", "Muhammad Ali", "Floyd Mayweather", "Joe Frazier"],
+"correct": 1,
+"note": "Muhammad Ali, légende des poids lourds."
+},
+{
+"text": "Dans quel sport marque-t-on un « strike » ?",
+"options": ["Baseball", "Bowling", "Golf", "Squash"],
+"correct": 1,
+"note": "Faire tomber les 10 quilles dès la première boule."
+},
+{
+"text": "Quel pays a remporté l'Euro 2016 de football ?",
+"options": ["France", "Portugal", "Allemagne", "Espagne"],
+"correct": 1,
+"note": "Le Portugal au Stade de France."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match féminin en Grand Chelem ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Au meilleur des 3 sets."
+},
+{
+"text": "Quel sport se pratique sur un tatami avec des projections et des clés ?",
+"options": ["Boxe anglaise", "Judo", "Cyclisme", "Aviron"],
+"correct": 1,
+"note": "Art martial créé par Jigoro Kano."
+},
+{
+"text": "Quelle distance mesure un marathon officiel ?",
+"options": ["40,195 km", "42,195 km", "45 km", "50 km"],
+"correct": 1,
+"note": "42,195 kilomètres."
+},
+{
+"text": "Quel joueur de football a remporté le plus de Ballons d'or ?",
+"options": ["Cristiano Ronaldo", "Lionel Messi", "Michel Platini", "Johan Cruyff"],
+"correct": 1,
+"note": "Lionel Messi en tête du palmarès."
+},
+{
+"text": "Dans quel sport utilise-t-on un shuttlecock (volant) ?",
+"options": ["Tennis", "Badminton", "Ping-pong", "Padel"],
+"correct": 1,
+"note": "Le nom anglais du volant de badminton."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'hiver 2026 ?",
+"options": ["France", "Italie", "Suisse", "Canada"],
+"correct": 1,
+"note": "Milan-Cortina en Italie."
+},
+{
+"text": "Combien de cartons jaunes consécutifs entraînent un carton rouge dans un match de foot ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Deux avertissements = expulsion."
+},
+{
+"text": "Quel sport se joue avec un ballon ovale et sans hors-jeu vers l'avant ?",
+"options": ["Football américain", "Rugby", "Handball", "Water-polo"],
+"correct": 1,
+"note": "Les passes à la main doivent aller en arrière ou latéralement."
+},
+{
+"text": "Quel est le nom de la compétition annuelle de cyclisme en Italie ?",
+"options": ["La Vuelta", "Le Giro", "Paris-Nice", "Le Critérium"],
+"correct": 1,
+"note": "Le Giro d'Italia (maillot rose)."
+},
+{
+"text": "Dans quel sport français brille Léon Marchand ?",
+"options": ["Escrime", "Natation", "Athlétisme", "Tennis de table"],
+"correct": 1,
+"note": "Spécialiste des 4 nages et du papillon."
+},
+{
+"text": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Six joueurs par camp."
+},
+{
+"text": "Quelle équipe NBA a drafté Michael Jordan en 1984 ?",
+"options": ["Boston Celtics", "Chicago Bulls", "Los Angeles Lakers", "Miami Heat"],
+"correct": 1,
+"note": "Avec laquelle il a gagné 6 titres NBA."
+}
 ]
