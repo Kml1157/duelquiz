@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DuelQuiz — Affronte tes proches</title>
+  <!-- Favicon SVG inline pour éviter l'erreur 404 sur GitHub Pages -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f59e0b'/%3E%3Cstop offset='100%25' stop-color='%23e11d48'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpolygon points='36,10 16,36 32,36 28,54 48,28 32,28' fill='%23fff'/%3E%3C/svg%3E" />
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Polices Google Fonts festives et lisibles -->
@@ -616,8 +618,80 @@
       }
     ];
 
-    // Cache mémoire des questions déjà chargées pour éviter de re-télécharger le JSON
     const questionsCache = {};
+
+    const FALLBACK_QUESTIONS = [
+      {
+        text: "Quelle est la capitale de la France ?",
+        options: ["Lyon", "Marseille", "Paris", "Bordeaux"],
+        correct: 2,
+        note: "Paris est la capitale de la France."
+      },
+      {
+        text: "Combien de joueurs composent une équipe de football sur le terrain ?",
+        options: ["9", "10", "11", "12"],
+        correct: 2,
+        note: "11 joueurs par équipe, gardien inclus."
+      },
+      {
+        text: "Quelle planète est la plus proche du Soleil ?",
+        options: ["Vénus", "Mercure", "Mars", "Jupiter"],
+        correct: 1,
+        note: "Mercure est la planète la plus proche du Soleil."
+      },
+      {
+        text: "En quelle année a eu lieu la Coupe du monde de football en France (avant 2026) ?",
+        options: ["1994", "1998", "2002", "2006"],
+        correct: 1,
+        note: "La France a remporté sa première étoile en 1998."
+      },
+      {
+        text: "Quel est l'océan le plus vaste de la planète ?",
+        options: ["Atlantique", "Indien", "Pacifique", "Arctique"],
+        correct: 2,
+        note: "L'océan Pacifique couvre environ un tiers de la surface terrestre."
+      }
+    ];
+
+    function sanitizeJsonText(rawText) {
+      let text = rawText.trim();
+      text = text.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+      text = text.replace(/\\\[/g, '[').replace(/\\\]/g, ']');
+      text = text.replace(/\]\s*\]\s*$/, ']');
+      text = text.replace(/\\([^"\\/bfnrtu])/g, '$1');
+      text = text.replace(/\}\s*\{/g, '},{');
+      text = text.replace(/,\s*([\]}])/g, '$1');
+      return text;
+    }
+
+    function recoverValidQuestions(rawText) {
+      const recovered = [];
+      const sanitized = sanitizeJsonText(rawText);
+      const objectMatches = sanitized.match(/\{[\s\S]*?\}(?=\s*,|\s*\])/g) || [];
+
+      for (const block of objectMatches) {
+        try {
+          const item = JSON.parse(block);
+          if (
+            item &&
+            typeof item.text === 'string' &&
+            Array.isArray(item.options) &&
+            item.options.length >= 2 &&
+            typeof item.correct === 'number'
+          ) {
+            recovered.push({
+              text: item.text,
+              options: item.options,
+              correct: item.correct,
+              note: typeof item.note === 'string' ? item.note : ''
+            });
+          }
+        } catch (e) {
+          // Ignore malformed entry
+        }
+      }
+      return recovered;
+    }
 
     async function loadThemeQuestions(theme) {
       if (questionsCache[theme.id]) return questionsCache[theme.id];
@@ -626,17 +700,32 @@
         throw new Error(`Impossible de charger ${theme.file} (statut ${response.status})`);
       }
       const rawText = await response.text();
-      let data;
+
       try {
-        data = JSON.parse(rawText);
-      } catch (parseErr) {
-        throw new Error(`JSON invalide dans ${theme.file} : ${parseErr.message}`);
+        const data = JSON.parse(rawText);
+        if (Array.isArray(data) && data.length > 0) {
+          questionsCache[theme.id] = data;
+          return data;
+        }
+      } catch (e) {
+        try {
+          const cleaned = sanitizeJsonText(rawText);
+          const data = JSON.parse(cleaned);
+          if (Array.isArray(data) && data.length > 0) {
+            questionsCache[theme.id] = data;
+            return data;
+          }
+        } catch (cleanErr) {
+          const recovered = recoverValidQuestions(rawText);
+          if (recovered.length > 0) {
+            questionsCache[theme.id] = recovered;
+            return recovered;
+          }
+          throw new Error(`JSON invalide dans ${theme.file} : ${cleanErr.message}`);
+        }
       }
-      if (!Array.isArray(data) || data.length === 0) {
-        throw new Error(`Le fichier ${theme.file} est vide ou invalide.`);
-      }
-      questionsCache[theme.id] = data;
-      return data;
+
+      throw new Error(`Le fichier ${theme.file} est vide ou invalide.`);
     }
 
     const GAGES = [
@@ -648,11 +737,15 @@
     ];
 
     /*************************************************************************
-     * MOTEUR AUDIO WEB AUDIO API (tic-tac stressant + effets de réponse)
+     * MOTEUR AUDIO WEB AUDIO API (effets + musique de fond entraînante)
      *************************************************************************/
     const AudioEngine = {
       ctx: null,
       enabled: true,
+      bgmTimer: null,
+      bgmStep: 0,
+      bgmUrgent: false,
+      bgmPlaying: false,
 
       init() {
         if (!this.ctx) {
@@ -679,6 +772,82 @@
           osc.start(now);
           osc.stop(now + duration);
         } catch (e) {}
+      },
+
+      // Kick synthétique léger pour donner du groove à la boucle
+      playKick(volume = 0.09) {
+        if (!this.enabled || !this.ctx) return;
+        try {
+          const now = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(145, now);
+          osc.frequency.exponentialRampToValueAtTime(42, now + 0.11);
+          gain.gain.setValueAtTime(volume, now);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.13);
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.14);
+        } catch (e) {}
+      },
+
+      // Boucle musicale entraînante (style French Touch / jeu arcade)
+      startMusic(urgent = false) {
+        this.init();
+        this.bgmUrgent = urgent;
+        if (this.bgmPlaying) {
+          this.restartMusicLoop();
+          return;
+        }
+        this.bgmPlaying = true;
+        this.bgmStep = 0;
+        this.restartMusicLoop();
+      },
+
+      setMusicUrgent(urgent) {
+        if (this.bgmUrgent === urgent) return;
+        this.bgmUrgent = urgent;
+        if (this.bgmPlaying) this.restartMusicLoop();
+      },
+
+      restartMusicLoop() {
+        if (this.bgmTimer) {
+          clearInterval(this.bgmTimer);
+          this.bgmTimer = null;
+        }
+        const tempoMs = this.bgmUrgent ? 145 : 210;
+        const bassNotes = [130.81, 130.81, 155.56, 174.61, 196.0, 174.61, 155.56, 196.0];
+        const arpNotes = [523.25, 659.25, 783.99, 659.25, 880.0, 783.99, 659.25, 587.33];
+
+        this.bgmTimer = setInterval(() => {
+          if (!this.enabled || !this.ctx || this.ctx.state !== 'running') return;
+          const step = this.bgmStep % 8;
+
+          // Kick sur les temps pairs (0, 2, 4, 6)
+          if (step % 2 === 0) {
+            this.playKick(this.bgmUrgent ? 0.11 : 0.075);
+          }
+
+          // Basse groovy
+          this.tone(bassNotes[step], 0.14, 'triangle', this.bgmUrgent ? 0.065 : 0.045);
+
+          // Arpège entraînant
+          if (step % 2 === 1 || this.bgmUrgent) {
+            this.tone(arpNotes[step], 0.09, 'sine', this.bgmUrgent ? 0.04 : 0.025);
+          }
+
+          this.bgmStep++;
+        }, tempoMs);
+      },
+
+      stopMusic() {
+        this.bgmPlaying = false;
+        if (this.bgmTimer) {
+          clearInterval(this.bgmTimer);
+          this.bgmTimer = null;
+        }
       },
 
       playTick(urgent = false) {
@@ -715,7 +884,7 @@
     };
 
     /*************************************************************************
-     * ÉTAT GLOBAL DE L'APPLICATION
+     * ÉTAT GLOBAL & STATS
      *************************************************************************/
     const state = {
       selectedThemeId: QUIZ_DATA[0].id,
@@ -729,12 +898,10 @@
       timerInterval: null,
       lastTickSecond: QUESTION_DURATION,
       incomingChallenge: null,
-      currentChallengeUrl: ''
+      currentChallengeUrl: '',
+      currentShareMessage: ''
     };
 
-    /*************************************************************************
-     * STATISTIQUES LOCALES (visites, parties, partages, thèmes)
-     *************************************************************************/
     const STATS_STORAGE_KEY = 'duelquiz_stats_v1';
 
     function loadStats() {
@@ -796,7 +963,7 @@
     }
 
     /*************************************************************************
-     * UTILITAIRES : CONFETTIS, URL BASE64, TOAST, COPIE
+     * UTILITAIRES
      *************************************************************************/
     function launchConfetti(count = 40) {
       const colors = ['#facc15', '#fb7185', '#34d399', '#38bdf8', '#c084fc', '#fb923c'];
@@ -877,16 +1044,13 @@
     function showScreen(screenId) {
       ['screen-home', 'screen-quiz', 'screen-result'].forEach(id => {
         const el = document.getElementById(id);
-        if (id === screenId) {
-          el.classList.remove('hidden');
-        } else {
-          el.classList.add('hidden');
-        }
+        if (id === screenId) el.classList.remove('hidden');
+        else el.classList.add('hidden');
       });
     }
 
     /*************************************************************************
-     * GESTION DES DÉFIS (BANNIÈRE & URL)
+     * DÉFIS & RENDU
      *************************************************************************/
     function applyChallengeBanner(challenge) {
       const banner = document.getElementById('challenge-banner');
@@ -922,9 +1086,6 @@
       return `${baseUrl}?d=${encoded}`;
     }
 
-    /*************************************************************************
-     * RENDU DE L'ÉCRAN D'ACCUEIL & THÈMES
-     *************************************************************************/
     function renderThemes() {
       const container = document.getElementById('themes-list');
       container.innerHTML = '';
@@ -954,9 +1115,7 @@
         `;
         btn.addEventListener('click', () => {
           state.selectedThemeId = theme.id;
-          if (state.incomingChallenge) {
-            clearIncomingChallenge();
-          }
+          if (state.incomingChallenge) clearIncomingChallenge();
           renderThemes();
         });
         container.appendChild(btn);
@@ -964,7 +1123,7 @@
     }
 
     /*************************************************************************
-     * LOGIQUE DU QUIZ & CHRONO
+     * QUIZ & CHRONO
      *************************************************************************/
     function stopTimer() {
       if (state.timerInterval) {
@@ -993,16 +1152,19 @@
         text.classList.add('text-rose-600');
         label.textContent = '🚨 VITE !';
         card.classList.add('stress-shake', 'stress-glow');
+        AudioEngine.setMusicUrgent(true);
       } else if (state.timeLeft <= 6.0) {
         bar.classList.add('bg-amber-400');
         text.classList.add('text-amber-600');
         label.textContent = '⚠️ Chrono';
         card.classList.remove('stress-shake', 'stress-glow');
+        AudioEngine.setMusicUrgent(false);
       } else {
         bar.classList.add('bg-emerald-500');
         text.classList.add('text-emerald-600');
         label.textContent = '⏱️ Chrono';
         card.classList.remove('stress-shake', 'stress-glow');
+        AudioEngine.setMusicUrgent(false);
       }
     }
 
@@ -1011,6 +1173,7 @@
       state.timeLeft = QUESTION_DURATION;
       state.lastTickSecond = QUESTION_DURATION;
       updateTimerUI();
+      AudioEngine.startMusic(false);
 
       state.timerInterval = setInterval(() => {
         state.timeLeft = Math.max(0, state.timeLeft - 0.1);
@@ -1046,10 +1209,8 @@
         pool = await loadThemeQuestions(theme);
       } catch (err) {
         console.error(err);
-        showToast(`Erreur : fichier ${theme.file} introuvable`);
-        startBtn.disabled = false;
-        startBtn.textContent = originalBtnText;
-        return;
+        pool = FALLBACK_QUESTIONS;
+        showToast('JSON partiellement invalide : questions de secours activées');
       } finally {
         startBtn.disabled = false;
         startBtn.textContent = originalBtnText;
@@ -1057,7 +1218,6 @@
 
       trackEvent('game', theme.id);
 
-      // Si défi reçu, rejouer exactement les mêmes questions ; sinon tirage aléatoire de 10 questions
       if (state.incomingChallenge && state.incomingChallenge.t === theme.id && Array.isArray(state.incomingChallenge.q)) {
         state.activeQuestionIndices = state.incomingChallenge.q
           .filter(idx => idx >= 0 && idx < pool.length)
@@ -1171,13 +1331,14 @@
         if (state.currentIndex < state.activeQuestions.length) {
           renderQuestion();
         } else {
+          AudioEngine.stopMusic();
           showResults();
         }
       }, 1150);
     }
 
     /*************************************************************************
-     * ÉCRAN DE RÉSULTAT / VERDICT
+     * RÉSULTATS & PARTAGE
      *************************************************************************/
     function showResults() {
       const theme = getThemeById(state.selectedThemeId);
@@ -1196,7 +1357,6 @@
       const duelActions = document.getElementById('result-actions-duel');
 
       if (state.incomingChallenge) {
-        // Mode duel reçu
         soloHeader.classList.add('hidden');
         soloActions.classList.add('hidden');
         duelHeader.classList.remove('hidden');
@@ -1244,7 +1404,6 @@
         document.getElementById('btn-revenge-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
         state.currentShareMessage = waMsg;
       } else {
-        // Mode nouvelle partie (prêt à défier un proche)
         duelHeader.classList.add('hidden');
         duelActions.classList.add('hidden');
         soloHeader.classList.remove('hidden');
@@ -1298,13 +1457,12 @@
 
       const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
       if (isMobile) {
-        // Deep link Messenger mobile + repli web
         window.location.href = `fb-messenger://share?link=${encodeURIComponent(state.currentChallengeUrl)}`;
         setTimeout(() => {
-          window.open(`https://www.messenger.com/`, '_blank', 'noopener,noreferrer');
+          window.open('https://www.messenger.com/', '_blank', 'noopener,noreferrer');
         }, 700);
       } else {
-        window.open(`https://www.messenger.com/`, '_blank', 'noopener,noreferrer');
+        window.open('https://www.messenger.com/', '_blank', 'noopener,noreferrer');
         showToast('Message copié ! Colle-le dans Messenger.');
       }
     }
@@ -1340,14 +1498,13 @@
     }
 
     /*************************************************************************
-     * INITIALISATION & ÉCOUTEURS D'ÉVÉNEMENTS
+     * INITIALISATION
      *************************************************************************/
     function init() {
       trackEvent('visit');
       renderThemes();
       checkUrlForChallenge();
 
-      // Modale Statistiques
       const statsModal = document.getElementById('stats-modal');
       const openStats = () => {
         renderStatsModal();
@@ -1370,24 +1527,26 @@
         if (e.target === statsModal) closeStats();
       });
 
-      // Toggle Son ON / OFF
       document.getElementById('btn-sound-toggle').addEventListener('click', () => {
         AudioEngine.init();
         AudioEngine.enabled = !AudioEngine.enabled;
         document.getElementById('sound-icon').textContent = AudioEngine.enabled ? '🔊' : '🔇';
         document.getElementById('sound-label').textContent = AudioEngine.enabled ? 'Son ON' : 'Son OFF';
+        if (AudioEngine.enabled && !document.getElementById('screen-quiz').classList.contains('hidden')) {
+          AudioEngine.startMusic(state.timeLeft <= 3.0);
+        } else if (!AudioEngine.enabled) {
+          AudioEngine.stopMusic();
+        }
       });
 
-      // Logo retour accueil
       document.getElementById('btn-home-logo').addEventListener('click', () => {
         stopTimer();
+        AudioEngine.stopMusic();
         showScreen('screen-home');
       });
 
-      // Bouton principal Lancer un duel
       document.getElementById('btn-start').addEventListener('click', startQuiz);
 
-      // Bouton Essayer un défi d'un ami
       document.getElementById('btn-simulate').addEventListener('click', () => {
         const theme = QUIZ_DATA[0];
         const fakeChallenge = {
@@ -1401,7 +1560,6 @@
         showToast('Défi de Julien chargé !');
       });
 
-      // Retour à l'accueil depuis l'écran de fin
       document.getElementById('btn-replay-home').addEventListener('click', () => {
         clearIncomingChallenge();
         showScreen('screen-home');
@@ -1411,7 +1569,6 @@
         showScreen('screen-home');
       });
 
-      // Copier les liens de défi / revanche + tracking de partage
       document.getElementById('btn-copy-link').addEventListener('click', () => {
         trackEvent('share');
         copyTextToClipboard(state.currentChallengeUrl);
