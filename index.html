@@ -83,6 +83,14 @@
     .btn-ig-3d:active:not(:disabled) {
       box-shadow: 0 2px 0 #701a75;
     }
+    .btn-snap-3d {
+    background: linear-gradient(180deg, #fde047 0%, #facc15 100%);
+    color: #1e1b4b;
+    box-shadow: 0 6px 0 #ca8a04, 0 12px 24px rgba(250, 204, 21, 0.35);
+    }
+    .btn-snap-3d:active:not(:disabled) {
+    box-shadow: 0 2px 0 #ca8a04;
+    }
     .btn-soft-3d {
       background: #f1f5f9;
       color: #334155;
@@ -405,11 +413,11 @@
               Défier sur WhatsApp
             </a>
 
-            <div class="grid grid-cols-2 gap-2.5">
+            <div class="grid grid-cols-3 gap-2">
               <button
                 type="button"
                 id="btn-messenger"
-                class="btn-3d btn-msg-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+                class="btn-3d btn-msg-3d flex w-full items-center justify-center gap-1 rounded-2xl px-2 py-3.5 text-xs font-extrabold text-white sm:text-sm"
               >
                 <span>💬</span>
                 <span>Messenger</span>
@@ -418,12 +426,22 @@
               <button
                 type="button"
                 id="btn-instagram"
-                class="btn-3d btn-ig-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+                class="btn-3d btn-ig-3d flex w-full items-center justify-center gap-1 rounded-2xl px-2 py-3.5 text-xs font-extrabold text-white sm:text-sm"
               >
                 <span>📸</span>
                 <span>Instagram</span>
               </button>
+
+              <button
+                type="button"
+                id="btn-snapchat"
+                class="btn-3d btn-snap-3d flex w-full items-center justify-center gap-1 rounded-2xl px-2 py-3.5 text-xs font-extrabold sm:text-sm"
+              >
+                <span>👻</span>
+                <span>Snapchat</span>
+              </button>
             </div>
+          </div>
 
             <button
               type="button"
@@ -1497,6 +1515,35 @@
       }
     }
 
+    function shareToSnapchat() {
+      trackEvent('share');
+      const msg = state.currentShareMessage || state.currentChallengeUrl;
+
+      if (navigator.share) {
+        navigator.share({
+          title: 'DuelQuiz',
+          text: msg,
+          url: state.currentChallengeUrl
+        }).catch(() => {
+          copyTextToClipboard(msg);
+          window.open('https://www.snapchat.com/', '_blank', 'noopener,noreferrer');
+          showToast('Défi copié ! Colle-le dans Snapchat.');
+        });
+        return;
+      }
+
+      copyTextToClipboard(msg);
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile) {
+        window.location.href = 'snapchat://';
+        setTimeout(() => {
+          window.open('https://www.snapchat.com/', '_blank', 'noopener,noreferrer');
+        }, 700);
+      } else {
+        window.open('https://www.snapchat.com/', '_blank', 'noopener,noreferrer');
+      }
+      showToast('Défi copié ! Colle-le dans Snapchat.');
+    }
     /*************************************************************************
      * INITIALISATION
      *************************************************************************/
@@ -1581,7 +1628,8 @@
       document.getElementById('btn-revenge-whatsapp').addEventListener('click', () => trackEvent('share'));
       document.getElementById('btn-messenger').addEventListener('click', shareToMessenger);
       document.getElementById('btn-revenge-messenger').addEventListener('click', shareToMessenger);
-      document.getElementById('btn-instagram').addEventListener('click', shareToInstagram);
+      ddocument.getElementById('btn-snapchat').addEventListener('click', shareToSnapchat);
+      document.getElementById('btn-revenge-snapchat').addEventListener('click', shareToSnapchat);
       document.getElementById('btn-revenge-instagram').addEventListener('click', shareToInstagram);
     }
 
