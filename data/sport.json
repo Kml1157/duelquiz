@@ -898,7 +898,7 @@
 "options": ["81 points", "100 points", "71 points", "92 points"],
 "correct": 1,
 "note": "Wilt Chamberlain en 1962."
-}
+},
 {
 "text": "Quel est le record de points marqués dans un seul match NBA ?",
 "options": ["81 points", "100 points", "71 points", "92 points"],
@@ -1498,7 +1498,7 @@
 "options": ["Suède", "Brésil", "France", "Allemagne de l'Ouest"],
 "correct": 1,
 "note": "Révélation de Pelé à 17 ans."
-}
+},
 {
 "text": "Combien de joueurs composent une équipe de baseball sur le terrain ?",
 "options": ["7", "8", "9", "10"],
@@ -2098,7 +2098,7 @@
 "options": ["Rafael Nadal", "Carlos Alcaraz", "David Ferrer", "Tommy Robredo"],
 "correct": 1,
 "note": "Le « Channel Slam » en 2024."
-}
+},
 {
 "text": "Quel pays a remporté la toute première Coupe du monde de football en 1930 ?",
 "options": ["Argentine", "Uruguay", "Brésil", "États-Unis"],
@@ -2692,8 +2692,7 @@
 "options": ["Suède", "Brésil", "France", "Allemagne de l'Ouest"],
 "correct": 1,
 "note": "Premier titre mondial du Brésil."
-}
-
+},
 {
 "text": "Quel club a remporté le titre de champion de France de Ligue 1 en 2001-2002, lançant une série de sept sacres consécutifs ?",
 "options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "RC Lens"],
@@ -2951,7 +2950,7 @@
 "options": ["Girondins de Bordeaux", "Olympique Lyonnais", "Olympique de Marseille", "AS Nancy-Lorraine"],
 "correct": 1,
 "note": "Septième sacre consécutif de l'OL sous Alain Perrin."
-}
+},
 {
 "text": "Quel club a remporté le titre de champion de France de Ligue 1 en 2001-2002, lançant une série de sept sacres consécutifs ?",
 "options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "RC Lens"],
@@ -3557,7 +3556,7 @@
 "options": ["Valenciennes FC", "RC Lens", "Lille OSC", "USL Dunkerque"],
 "correct": 0,
 "note": "Champion de Ligue 2 en 2006."
-}
+},
 {
 "text": "Quelle franchise a remporté le premier « three-peat » des années 90 (1991, 1992, 1993) ?",
 "options": ["Los Angeles Lakers", "Chicago Bulls", "Detroit Pistons", "Houston Rockets"],
@@ -4157,7 +4156,7 @@
 "options": ["Bilal Coulibaly", "Victor Wembanyama", "Zaccharie Risacher", "Alex Sarr"],
 "correct": 1,
 "note": "Un phénomène générationnel à San Antonio."
-}
+},
 {
 "text": "Quel pilote a remporté le titre mondial de Formule 1 en 1990 avec McLaren-Honda ?",
 "options": ["Alain Prost", "Ayrton Senna", "Nigel Mansell", "Gerhard Berger"],
