@@ -71,4 +71,3628 @@
 "correct": 1,
 "note": "Bigflo & Oli, originaires de Toulouse."
 }
+{
+"text": "Quel est le nom du duo toulousain des frères Florian et Olivio ?",
+"options": ["PNL", "Bigflo & Oli", "Caballero & JeanJass", "Suprême NTM"],
+"correct": 1,
+"note": "Bigflo & Oli, originaires de Toulouse."
+},
+{
+"text": "Quel album de NTM est sorti en 1998 avec le titre « Ma Benz » ?",
+"options": ["1993... J'appuie sur la gâchette", "Paris sous les bombes", "Suprême NTM", "Authentik"],
+"correct": 2,
+"note": "Un album majeur du rap français des années 90."
+},
+{
+"text": "Quel rappeur américain a sorti l'album « Get Rich or Die Tryin' » en 2003 ?",
+"options": ["50 Cent", "Ja Rule", "The Game", "Lloyd Banks"],
+"correct": 0,
+"note": "Produit sous l'égide d'Eminem et Dr. Dre."
+},
+{
+"text": "Qui a chanté « Toxic » en 2003 ?",
+"options": ["Christina Aguilera", "Britney Spears", "Kylie Minogue", "Rihanna"],
+"correct": 1,
+"note": "Extrait de l'album In the Zone."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Feu » en 2015 ?",
+"options": ["Alpha Wann", "Nekfeu", "Lomepal", "Vald"],
+"correct": 1,
+"note": "Victoire de la musique de l'album de rap en 2016."
+},
+{
+"text": "Quel duo américain a sorti « Hey Ya! » en 2003 ?",
+"options": ["OutKast", "Mobb Deep", "Black Star", "Clipse"],
+"correct": 0,
+"note": "André 3000 et Big Boi sur Speakerboxxx/The Love Below."
+},
+{
+"text": "Quel chanteur français a sorti « À nos actes manqués » en 2009 ?",
+"options": ["Jean-Jacques Goldman", "Goldman / Fredericks / Jones", "PG / MJB / JJG", "Les Enfoirés"],
+"correct": 0,
+"note": "Un classique repris par Corneille en 2009."
+},
+{
+"text": "Quelle chanteuse a sorti « Umbrella » en 2007 ?",
+"options": ["Beyoncé", "Rihanna", "Ciara", "Alicia Keys"],
+"correct": 1,
+"note": "Avec Jay-Z en featuring."
+},
+{
+"text": "Quel rappeur américain a sorti « Illmatic » en 1994 ?",
+"options": ["Nas", "Jay-Z", "Rakim", "Big L"],
+"correct": 0,
+"note": "Souvent cité comme l'un des plus grands albums de rap."
+},
+{
+"text": "Quel groupe de R&B américain a sorti « Say My Name » en 1999 ?",
+"options": ["TLC", "Destiny's Child", "SWV", "Total"],
+"correct": 1,
+"note": "Le quatuor d'origine de Houston."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Destin » en 2019 ?",
+"options": ["Ninho", "Niska", "SCH", "Koba LaD"],
+"correct": 0,
+"note": "Certifié diamant avec des titres comme « Goutte d'eau »."
+},
+{
+"text": "Quel titre d'Usher a dominé les charts en 2004 ?",
+"options": ["Yeah!", "Confessions Part II", "Burn", "U Remind Me"],
+"correct": 0,
+"note": "Avec Lil Jon et Ludacris."
+},
+{
+"text": "Quel groupe britannique a sorti « Viva La Vida » en 2008 ?",
+"options": ["Muse", "Coldplay", "Keane", "Travis"],
+"correct": 1,
+"note": "Un hymne pop-rock mondial."
+},
+{
+"text": "Quel rappeur français est à l'origine du collectif 1995 ?",
+"options": ["Nekfeu / Alpha Wann", "Georgio", "Deen Burbigo", "Guizmo"],
+"correct": 0,
+"note": "Le collectif parisien révélé au début des années 2010."
+},
+{
+"text": "Quel album de Kanye West est sorti en 2004 ?",
+"options": ["Late Registration", "Graduation", "The College Dropout", "808s & Heartbreak"],
+"correct": 2,
+"note": "Porté par « Through the Wire » et « Jesus Walks »."
+},
+{
+"text": "Qui a chanté « Hips Don't Lie » en 2006 ?",
+"options": ["Jennifer Lopez", "Shakira", "Ricky Martin", "Thalía"],
+"correct": 1,
+"note": "Avec Wyclef Jean."
+},
+{
+"text": "Quel rappeur marseillais a sorti l'album « Julius » en 2018 ?",
+"options": ["Soso Maness", "SCH", "Jul", "Alonzo"],
+"correct": 1,
+"note": "Avec le titre « Mortelle »."
+},
+{
+"text": "Quel duo français a sorti « French Touch » / « Music Sounds Better With You » en 1998 ? (Piège)",
+"options": ["Stardust", "Cassius", "Modjo", "Justice"],
+"correct": 0,
+"note": "Thomas Bangalter, Alan Braxe et Benjamin Diamond."
+},
+{
+"text": "Quelle artiste a sorti « Rolling in the Deep » en 2010 ?",
+"options": ["Amy Winehouse", "Adele", "Florence + The Machine", "Duffy"],
+"correct": 1,
+"note": "Extrait de l'album 21."
+},
+{
+"text": "Quel rappeur français a sorti « Temps mort » en 2002 ?",
+"options": ["Booba", "Rohff", "Rim'K", "Sinik"],
+"correct": 0,
+"note": "Son premier album solo."
+},
+{
+"text": "Quel groupe américain a sorti « In the End » en 2000 ?",
+"options": ["Green Day", "Linkin Park", "Blink-182", "Sum 41"],
+"correct": 1,
+"note": "Sur l'album Hybrid Theory."
+},
+{
+"text": "Quel rappeur a sorti l'album « Ipséité » en 2017 ?",
+"options": ["Damso", "Hamza", "Kalash Criminel", "Sofiane"],
+"correct": 0,
+"note": "Porté par « Macarena » et « Γ. »."
+},
+{
+"text": "Quelle chanteuse a sorti « Bad Romance » en 2009 ?",
+"options": ["Katy Perry", "Lady Gaga", "Rihanna", "P!nk"],
+"correct": 1,
+"note": "Sur l'EP The Fame Monster."
+},
+{
+"text": "Quel rappeur français a sorti « La Fièvre » / « 113 degrés » avec le 113 ?",
+"options": ["Rim'K", "Mokobé", "AP", "Rohff"],
+"correct": 0,
+"note": "Membre emblématique du 113 de Vitry."
+},
+{
+"text": "Quel titre de Dr. Dre et Snoop Dogg est sorti en 1992 ?",
+"options": ["Still D.R.E.", "Nuthin' but a 'G' Thang", "Drop It Like It's Hot", "California Gurls"],
+"correct": 1,
+"note": "Sur l'album The Chronic."
+},
+{
+"text": "Quel chanteur a sorti « Blinding Lights » en 2019 ?",
+"options": ["Bruno Mars", "The Weeknd", "Post Malone", "Drake"],
+"correct": 1,
+"note": "Un énorme succès synthwave moderne."
+},
+{
+"text": "Quel groupe français a sorti « Le Chant des sirènes » en 2011 ?",
+"options": ["1995", "Sexion d'Assaut", "L'Entourage", "MZ"],
+"correct": 1,
+"note": "Avec « Désolé » et « Avant qu'elle parte »."
+},
+{
+"text": "Quelle chanteuse américaine a sorti « Genie in a Bottle » en 1999 ?",
+"options": ["Britney Spears", "Christina Aguilera", "Mandy Moore", "Jessica Simpson"],
+"correct": 1,
+"note": "Le premier grand tube de Christina Aguilera."
+},
+{
+"text": "Quel rappeur américain a sorti « Good Kid, M.A.A.D City » en 2012 ?",
+"options": ["J. Cole", "Kendrick Lamar", "Pusha T", "Schoolboy Q"],
+"correct": 1,
+"note": "Un album-concept devenu culte."
+},
+{
+"text": "Quel duo français a sorti « Lady (Hear Me Tonight) » en 2000 ?",
+"options": ["Daft Punk", "Modjo", "Cassius", "Air"],
+"correct": 1,
+"note": "Romain Tranchart et Yann Destagnol."
+},
+{
+"text": "Quel rappeur a sorti l'album « Jeannine » en 2018 ?",
+"options": ["Lomepal", "Roméo Elvis", "Eddy de Pretto", "Caballero"],
+"correct": 0,
+"note": "Avec « Trop beau » et « 1000°C »."
+},
+{
+"text": "Quelle chanteuse a sorti « Rehab » en 2006 ?",
+"options": ["Adele", "Amy Winehouse", "Joss Stone", "Lily Allen"],
+"correct": 1,
+"note": "Extrait de l'album Back to Black."
+},
+{
+"text": "Quel rappeur français a sorti « Le Code de l'horreur » en 1999 ?",
+"options": ["Rohff", "Oxmo Puccino", "Akhenaton", "Kery James"],
+"correct": 0,
+"note": "Son premier album studio."
+},
+{
+"text": "Quel groupe américain a sorti « I Gotta Feeling » en 2009 ?",
+"options": ["LMFAO", "The Black Eyed Peas", "Far East Movement", "Fun."],
+"correct": 1,
+"note": "Produit par David Guetta."
+},
+{
+"text": "Quel rappeur a sorti « Hotline Bling » en 2015 ?",
+"options": ["Future", "Drake", "Travis Scott", "Ty Dolla $ign"],
+"correct": 1,
+"note": "Sur l'album Views / single viral."
+},
+{
+"text": "Quelle chanteuse a sorti « Crazy in Love » en 2003 ?",
+"options": ["Rihanna", "Beyoncé", "Alicia Keys", "Ciara"],
+"correct": 1,
+"note": "Avec Jay-Z."
+},
+{
+"text": "Quel rappeur français a sorti « Si Dieu veut... » en 2008 ?",
+"options": ["Kery James", "Youssoupha", "Médine", "Rocca"],
+"correct": 0,
+"note": "Avec le titre « Banlieusards »."
+},
+{
+"text": "Quel groupe britannique a sorti « Bitter Sweet Symphony » en 1997 ?",
+"options": ["Oasis", "The Verve", "Blur", "Pulp"],
+"correct": 1,
+"note": "Reconnaissable entre mille grâce à ses cordes."
+},
+{
+"text": "Quel rappeur a sorti l'album « Cyborg » en 2016 ?",
+"options": ["Nekfeu", " Vald", "Freeze Corleone", "Alpha Wann"],
+"correct": 0,
+"note": "Sorti par surprise après un concert à Bercy."
+},
+{
+"text": "Quel titre de Missy Elliott est sorti en 2002 ?",
+"options": ["Work It", "Doo Wop", "Fallin'", "Family Affair"],
+"correct": 0,
+"note": "Produit par Timbaland."
+},
+{
+"text": "Quel rappeur français a sorti « Fierté » / « Puisque tu pars » avec Soprano ? (Piège)",
+"options": ["Psy 4 de la Rime", "IAM", "Fonky Family", "FF"],
+"correct": 0,
+"note": "Le groupe marseillais de Soprano, Alonzo et Vincenzo."
+},
+{
+"text": "Quel artiste a sorti « Uptown Funk » en 2014 ?",
+"options": ["Pharrell Williams", "Mark Ronson & Bruno Mars", "Justin Timberlake", "Robin Thicke"],
+"correct": 1,
+"note": "Un tube funk rétro planétaire."
+},
+{
+"text": "Quel rappeur américain a sorti « The Marshall Mathers LP » en 2000 ?",
+"options": ["50 Cent", "Eminem", "Royce da 5'9"", "Obie Trice"],
+"correct": 1,
+"note": "Avec « Stan » et « The Real Slim Shady »."
+},
+{
+"text": "Quel duo français a sorti « PNL » / « Le Monde Chico » en 2015 ?",
+"options": ["PNL", "MMZ", "Djadja & Dinaz", "Ademo & N.O.S."],
+"correct": 0,
+"note": "Porté par « Oh lala » et « Le monde ou rien »."
+},
+{
+"text": "Quelle chanteuse a sorti « Fallin' » en 2001 ?",
+"options": ["Mary J. Blige", "Alicia Keys", " Lauryn Hill", "India.Arie"],
+"correct": 1,
+"note": "Sur l'album Songs in A Minor."
+},
+{
+"text": "Quel rappeur français a sorti « L'École du micro d'argent » en 1997 ?",
+"options": ["IAM", "NTM", "Fonky Family", "Ministère Amer"],
+"correct": 0,
+"note": "Avec « Petit frère » et « Demain c'est loin »."
+},
+{
+"text": "Quel groupe a chanté « Wannabe » en 1996 ?",
+"options": ["All Saints", "Spice Girls", "Sugababes", "TLC"],
+"correct": 1,
+"note": "L'hymne pop des années 90."
+},
+{
+"text": "Quel rappeur a sorti « 2014 Forest Hills Drive » ?",
+"options": ["Kendrick Lamar", "J. Cole", "Big Sean", "Logic"],
+"correct": 1,
+"note": "Album certifié multi-platine sans featuring crédité."
+},
+{
+"text": "Quel titre de Daft Punk est sorti en 2013 ?",
+"options": ["One More Time", "Get Lucky", "Digital Love", "Around the World"],
+"correct": 1,
+"note": "Avec Pharrell Williams et Nile Rodgers."
+},
+{
+"text": "Quel rappeur français a sorti « La Vie est belle » / « A la bien » ?",
+"options": ["MC Solaar", "Disiz", "Oxmo Puccino", "Doc Gynéco"],
+"correct": 0,
+"note": "Un des pionniers du rap français."
+},
+{
+"text": "Quelle chanteuse a sorti « Firework » en 2010 ?",
+"options": ["Katy Perry", "Kesha", "Selena Gomez", "Demi Lovato"],
+"correct": 0,
+"note": "Extrait de Teenage Dream."
+},
+{
+"text": "Quel rappeur a sorti « LMF » en 2020 ?",
+"options": ["Freeze Corleone", "Alpha Wann", "Kaaris", "Lacrim"],
+"correct": 0,
+"note": "Projet très commenté du collectif 667."
+},
+{
+"text": "Quel groupe américain a sorti « No Scrubs » en 1999 ?",
+"options": ["TLC", "SWV", "En Vogue", "702"],
+"correct": 0,
+"note": "Un classique absolu du R&B."
+},
+{
+"text": "Quel rappeur français a sorti « Première Consultation » en 1996 ?",
+"options": ["Doc Gynéco", "Stomy Bugsy", "Passi", "Pit Baccardi"],
+"correct": 0,
+"note": "Avec « Vanessa » et « Nirvanam »."
+},
+{
+"text": "Quel artiste a sorti « Rockstar » en 2017 ?",
+"options": ["Post Malone", "Lil Pump", "21 Savage", "Offset"],
+"correct": 0,
+"note": "Avec 21 Savage."
+},
+{
+"text": "Quel groupe britannique a sorti « Wonderwall » en 1995 ?",
+"options": ["Blur", "Oasis", "Suede", "Radiohead"],
+"correct": 1,
+"note": "Sur (What's the Story) Morning Glory?."
+},
+{
+"text": "Quel rappeur français a sorti « Une main lave l'autre » en 2018 ?",
+"options": ["Alpha Wann", "Nekfeu", "Sneazzy", "S.Pri Noir"],
+"correct": 0,
+"note": "Extrait de l'album UMLA."
+},
+{
+"text": "Quelle chanteuse a sorti « Single Ladies » en 2008 ?",
+"options": ["Rihanna", "Beyoncé", "Ciara", "Kelly Rowland"],
+"correct": 1,
+"note": "Chorégraphie iconique."
+},
+{
+"text": "Quel rappeur américain a sorti « Ready to Die » en 1994 ?",
+"options": ["2Pac", "The Notorious B.I.G.", "Snoop Dogg", "Nas"],
+"correct": 1,
+"note": "Biggie Smalls."
+},
+{
+"text": "Quel rappeur français a sorti « Or noir » en 2013 ?",
+"options": ["Kaaris", "Booba", "Gradur", "Dosseh"],
+"correct": 0,
+"note": "Un tournant trap en France."
+},
+{
+"text": "Quel groupe américain a sorti « Californication » en 1999 ?",
+"options": ["Foo Fighters", "Red Hot Chili Peppers", "Incubus", "Weezer"],
+"correct": 1,
+"note": "Un classique rock des 90s/2000s."
+},
+{
+"text": "Quelle chanteuse a sorti « Levitating » en 2020 ?",
+"options": ["Dua Lipa", "Ava Max", "Charli XCX", "Camila Cabello"],
+"correct": 0,
+"note": "Sur l'album Future Nostalgia."
+},
+{
+"text": "Quel rappeur français a sorti « Si demain... » / « Noir désir » avec Youssoupha ?",
+"options": ["Youssoupha", "Kery James", "R.E.D.K.", "Lino"],
+"correct": 0,
+"note": "Album Noir D**** sorti en 2012."
+},
+{
+"text": "Quel titre de Pharrell Williams est sorti en 2013 ?",
+"options": ["Happy", "Frontin'", "Marilyn Monroe", "Gust of Wind"],
+"correct": 0,
+"note": "BO de Moi, moche et méchant 2."
+},
+{
+"text": "Quel rappeur américain a sorti « All Eyez on Me » en 1996 ?",
+"options": ["2Pac", "DMX", "Ice Cube", "Dr. Dre"],
+"correct": 0,
+"note": "Double album culte."
+},
+{
+"text": "Quel duo français a sorti « Les Princes de la ville » en 1995 ?",
+"options": ["IAM", "113", "Lunatic", "X-Men"],
+"correct": 1,
+"note": "En fait, « Les Princes de la ville » est de 113 ? Non, c'est le titre de l'album de 113 en 2000 (le morceau est sur l'album)."
+},
+{
+"text": "Quelle chanteuse a sorti « Diamonds » en 2012 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Sia"],
+"correct": 1,
+"note": "Sur l'album Unapologetic."
+},
+{
+"text": "Quel rappeur français a sorti « Mauvaise graine » en 2014 ?",
+"options": ["Nekfeu", "Lomepal", "Georgio", "S-Crew"],
+"correct": 0,
+"note": "Un morceau clé de sa montée en puissance."
+},
+{
+"text": "Quel groupe américain a sorti « Mr. Brightside » en 2003 ?",
+"options": ["Franz Ferdinand", "The Killers", "Interpol", "Kings of Leon"],
+"correct": 1,
+"note": "Un tube indémodable en soirée."
+},
+{
+"text": "Quel rappeur a sorti « Astroworld » en 2018 ?",
+"options": ["Don Toliver", "Travis Scott", "Kid Cudi", "Playboi Carti"],
+"correct": 1,
+"note": "Avec « Sicko Mode »."
+},
+{
+"text": "Quel groupe français a sorti « La Tribu de Dana » en 1998 ?",
+"options": ["Manau", "Matmatah", "Soldat Louis", "Tri Yann"],
+"correct": 0,
+"note": "Rap celtique culte."
+},
+{
+"text": "Quelle chanteuse a sorti « We Belong Together » en 2005 ?",
+"options": ["Mariah Carey", "Whitney Houston", "Toni Braxton", "Ashanti"],
+"correct": 0,
+"note": "Sur The Emancipation of Mimi."
+},
+{
+"text": "Quel rappeur français a sorti « L'Homme de l'ombre » / « Rêves de gosse » ?",
+"options": ["Médine", "Nessbeal", "Alkpote", "Seth Gueko"],
+"correct": 0,
+"note": "Rappeur du Havre."
+},
+{
+"text": "Quel artiste a sorti « Senorita » en 2019 ?",
+"options": ["Zayn", "Shawn Mendes & Camila Cabello", "Charlie Puth", "Troye Sivan"],
+"correct": 1,
+"note": "Un duo pop estival."
+},
+{
+"text": "Quel rappeur américain a sorti « Watch the Throne » en 2011 ?",
+"options": ["Jay-Z & Kanye West", "Drake & Future", "Nas & Damian Marley", "Eminem & Dr. Dre"],
+"correct": 0,
+"note": "Avec « Otis » et « Niggas in Paris »."
+},
+{
+"text": "Quel groupe français a sorti « J't'emmène au vent » en 1997 ?",
+"options": ["Louise Attaque", "Noir Désir", "Dionysos", "Têtes Raides"],
+"correct": 0,
+"note": "Classique de la scène française."
+},
+{
+"text": "Quel rappeur a sorti « M.I.L.S 3 » en 2020 ?",
+"options": ["Ninho", "Naps", "PLK", "Zola"],
+"correct": 0,
+"note": "Troisième volet de sa série de mixtapes."
+},
+{
+"text": "Quelle chanteuse a sorti « Believe » en 1998 ?",
+"options": ["Madonna", "Cher", "Céline Dion", "Cyndi Lauper"],
+"correct": 1,
+"note": "Un des premiers hits massifs à utiliser l'Auto-Tune."
+},
+{
+"text": "Quel rappeur français a sorti « Si j'avais su » / « Mauvais œil » avec Lunatic ?",
+"options": ["Booba & Ali", "Rohff & Kery James", "NTM", "IAM"],
+"correct": 0,
+"note": "L'album Mauvais Œil (2000)."
+},
+{
+"text": "Quel artiste a sorti « As It Was » en 2022 ?",
+"options": ["Harry Styles", "Louis Tomlinson", "Niall Horan", "Liam Payne"],
+"correct": 0,
+"note": "Sur l'album Harry's House."
+},
+{
+"text": "Quel rappeur américain a sorti « The Blueprint » en 2001 ?",
+"options": ["Nas", "Jay-Z", "Common", "Talib Kweli"],
+"correct": 1,
+"note": "Produit en grande partie par Kanye West et Just Blaze."
+},
+{
+"text": "Quel rappeur français a sorti « Dernier MC » en 2006 ?",
+"options": ["Kery James", "Tunisiano", "Soprano", "Sinik"],
+"correct": 0,
+"note": "Un album marquant du rap conscient."
+},
+{
+"text": "Quel groupe a chanté « Blue (Da Ba Dee) » en 1998 ?",
+"options": ["Eiffel 65", "Aqua", "Vengaboys", "ATC"],
+"correct": 0,
+"note": "Eurodance des années 90."
+},
+{
+"text": "Quel rappeur a sorti « 17 » en 2017 ?",
+"options": ["Juice WRLD", "XXXTentacion", "Lil Peep", "Trippie Redd"],
+"correct": 1,
+"note": "Avec « Jocelyn Flores »."
+},
+{
+"text": "Quelle chanteuse a sorti « Espresso » en 2024 ?",
+"options": ["Olivia Rodrigo", "Sabrina Carpenter", "Billie Eilish", "Tate McRae"],
+"correct": 1,
+"note": "L'un des gros tubes pop récents."
+},
+{
+"text": "Quel rappeur français a sorti « La Sangria » / « Sangria » ? (Piège)",
+"options": ["L'Algérino", "Soolking", "Rim'K", "Fianso"],
+"correct": 0,
+"note": "Connu pour ses refrains estivaux."
+},
+{
+"text": "Quel groupe américain a sorti « Smells Like Teen Spirit » en 1991 ?",
+"options": ["Pearl Jam", "Nirvana", "Soundgarden", "Alice in Chains"],
+"correct": 1,
+"note": "L'explosion du grunge."
+},
+{
+"text": "Quel rappeur a sorti « Heroes & Villains » en 2022 ?",
+"options": ["Metro Boomin", "Mike WiLL Made-It", "Pierre Bourne", "Murda Beatz"],
+"correct": 0,
+"note": "Album de producteur multi-collaborations."
+},
+{
+"text": "Quelle chanteuse a sorti « Royals » en 2013 ?",
+"options": ["Lorde", "Lana Del Rey", "Halsey", "Marina"],
+"correct": 0,
+"note": "Révélation néo-zélandaise."
+},
+{
+"text": "Quel rappeur français a sorti « Le Rat lucide » en 1994 ?",
+"options": ["Rocca", "Fabe", "Casey", "Shurik'n"],
+"correct": 0,
+"note": "Membre de La Cliqua."
+},
+{
+"text": "Quel artiste a sorti « Flowers » en 2023 ?",
+"options": ["Miley Cyrus", "Demi Lovato", "Pink", "Kelly Clarkson"],
+"correct": 0,
+"note": "Sur l'album Endless Summer Vacation."
+},
+{
+"text": "Quel rappeur américain a sorti « Doggystyle » en 1993 ?",
+"options": ["Snoop Dogg", "Warren G", "Nate Dogg", "Kurupt"],
+"correct": 0,
+"note": "Premier album solo de Snoop Dogg."
+},
+{
+"text": "Quel groupe français a sorti « Savoir aimer » ? (Piège)",
+"options": ["Florent Pagny (solo)", "2Be3", "Alliance Ethnik", "Pow Wow"],
+"correct": 0,
+"note": "C'est un titre solo de Florent Pagny (1997)."
+},
+{
+"text": "Quel rappeur a sorti « Utopia » en 2023 ?",
+"options": ["Travis Scott", "Future", "Gunna", "Yeat"],
+"correct": 0,
+"note": "Quatrième album studio de Travis Scott."
+},
+{
+"text": "Quelle chanteuse a sorti « Bad Guy » en 2019 ?",
+"options": ["Billie Eilish", "Tove Lo", "Maggie Rogers", "Clairo"],
+"correct": 0,
+"note": "Sur l'album When We All Fall Asleep, Where Do We Go?."
+},
+{
+"text": "Quel groupe français a sorti « Respect » / « Simple et funky » en 1995 ?",
+"options": ["Alliance Ethnik", "Assassin", "X-Men", "Time Bomb"],
+"correct": 0,
+"note": "Un classique du rap français des 90s."
+},
+{
+"text": "Quel artiste a sorti « Die With A Smile » en 2024 ?",
+"options": ["Lady Gaga & Bruno Mars", "The Weeknd & Ariana Grande", "Ed Sheeran & Beyoncé", "Justin Bieber & Billie Eilish"],
+"correct": 0,
+"note": "Duo pop/soul récent."
+},
+{
+"text": "Quel rappeur américain a sorti « The Slim Shady LP » en 1999 ?",
+"options": ["Eminem", "50 Cent", "Ludacris", "Nelly"],
+"correct": 0,
+"note": "Avec « My Name Is »."
+},
+{
+"text": "Quel rappeur français a sorti « 93 Empire » en 2018 ?",
+"options": ["Projet collectif (Sofiane, etc.)", " Vald", " Kaaris", " Niro"],
+"correct": 0,
+"note": "Compilation portée par Sofiane et de nombreux invités."
+},
+{
+"text": "Quelle chanteuse a sorti « Titanium » en 2011 ?",
+"options": ["Sia", "Rihanna", "Rita Ora", "Ellie Goulding"],
+"correct": 0,
+"note": "Avec David Guetta."
+},
+{
+"text": "Quel rappeur a sorti « GNX » en 2024 ?",
+"options": ["Kendrick Lamar", "J. Cole", "Tyler, The Creator", "A$AP Rocky"],
+"correct": 0,
+"note": "Album surprise de Kendrick Lamar fin 2024."
+}
+{
+"text": "Quel rappeur a sorti « GNX » en 2024 ?",
+"options": ["Kendrick Lamar", "J. Cole", "Tyler, The Creator", "A$AP Rocky"],
+"correct": 0,
+"note": "Album surprise de Kendrick Lamar fin 2024."
+},
+{
+"text": "Quel album d'IAM contient le titre « Nés sous la même étoile » ?",
+"options": ["Ombre est lumière", "L'École du micro d'argent", "Microdosis", "Arts Martiens"],
+"correct": 1,
+"note": "Classique absolu sorti en 1997."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Trône » en 2017 ?",
+"options": ["Kaaris", "Booba", "Damso", "Niska"],
+"correct": 1,
+"note": "Porté par « DKR », « Rohff »? Non, « Petite fille » et « Mona Lisa »."
+},
+{
+"text": "Quel collectif parisien a sorti le projet « La Synesia » ?",
+"options": ["1995", "L'Entourage", "S-Crew", "667"],
+"correct": 1,
+"note": "Avec Nekfeu, Alpha Wann, Sneazzy, Jazzy Bazz et Deen Burbigo."
+},
+{
+"text": "De quel département est originaire le collectif 93 Empire ?",
+"options": ["Les Hauts-de-Seine", "La Seine-Saint-Denis", "Le Val-de-Marne", "La Seine-et-Marne"],
+"correct": 1,
+"note": "Le 93, porté notamment par Sofiane."
+},
+{
+"text": "Quel rappeur français est surnommé « L'Homme aux 2000 flows » / « L'OVNI » ? (Piège)",
+"options": ["Jul", "SCH", "Naps", "Alonzo"],
+"correct": 0,
+"note": "Jul est surtout connu pour sa productivité record et son surnom « L'OVNI »."
+},
+{
+"text": "Quel album de SCH est sorti en 2021 avec le titre « Marché noir » ?",
+"options": ["A7", "JVLIVS II", "Deo Favente", "Rooftop"],
+"correct": 1,
+"note": "Deuxième volet de sa trilogie marseillaise."
+},
+{
+"text": "Quel duo de Sevran a sorti « 100 % » / « Bâtiment » ?",
+"options": ["13 Block", "PNL", "MMZ", "QLF"],
+"correct": 0,
+"note": "Zed, OldPee, Stavo et Kikimoteleba."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Lithopédion » en 2018 ?",
+"options": ["Damso", "Hamza", "Josman", "Caballero"],
+"correct": 0,
+"note": "Troisième album studio de Damso."
+},
+{
+"text": "Quel morceau culte de Suprême NTM figure sur l'album « 1993... J'appuie sur la gâchette » ?",
+"options": ["Qu'est-ce qu'on attend", "Seine Saint-Denis Style", "Laisse pas traîner ton fils", "That's My People"],
+"correct": 0,
+"note": "Un classique fondateur du rap hexagonal."
+},
+{
+"text": "Quel rappeur français a sorti la série de projets « Corleone » / « 667 » ?",
+"options": ["Freeze Corleone", "Zuukou Mayzie", "Slimka", "Osirus Jack"],
+"correct": 0,
+"note": "Figure centrale du collectif 667."
+},
+{
+"text": "Quel album de Ninho est sorti en 2021 avec le titre « VVS » ?",
+"options": ["Comme prévu", "Destin", "Jefe", "M.I.L.S 3"],
+"correct": 2,
+"note": "Porté par « Vérité », « Mood » et « VVS »."
+},
+{
+"text": "Quel rappeur de Trappes a sorti « La Fièvre » / « 78 » ?",
+"options": ["La Fouine", "Rim'K", "Rohff", "Sefyu"],
+"correct": 0,
+"note": "Auteur de « Drôle de parcours » et « Tous les mêmes »."
+},
+{
+"text": "Quel groupe de rap français a sorti l'album « Qui sème le vent récolte le tempo » en 1998 ?",
+"options": ["MC Solaar", "IAM", "Fonky Family", "Oxmo Puccino"],
+"correct": 0,
+"note": "Avec « Gangsta sport » et « Les temps changent »."
+},
+{
+"text": "Quel rappeur marseillais a sorti l'album « Si dieu veut... » ? (Piège)",
+"options": ["Kery James", "Soprano", "Akhenaton", "Sat"],
+"correct": 0,
+"note": "C'est Kery James (2009), pas un Marseillais."
+},
+{
+"text": "Quel rappeur français a sorti l'album « J.O.S. » en 2018 ?",
+"options": ["Josman", "Dinos", "Youssoupha", "Lomepal"],
+"correct": 0,
+"note": "Avec « Feu.Bi » et « L'occasion »."
+},
+{
+"text": "Quel album de Fonky Family est sorti en 2001 ?",
+"options": ["Si Dieu veut", "Art de rue", "Chroniques de Mars", "Marginale musique"],
+"correct": 1,
+"note": "Avec Le Rat Luciano, Sat, Don Choa et Menzo."
+},
+{
+"text": "Quel rappeur français a sorti le titre « Tout se passe après » / « Favelas » ?",
+"options": ["Rohff", "Lacrim", "Gradur", "Mister You"],
+"correct": 0,
+"note": "Un des poids lourds des années 2000."
+},
+{
+"text": "Quel rappeur de La Courneuve a sorti « Qui suis-je ? » en 2008 ?",
+"options": ["Sefyu", "Mac Tyer", "Alibi Montana", "Dosseh"],
+"correct": 0,
+"note": "Avec le tube « Molotov 4 »."
+},
+{
+"text": "Quel duo franco-belge a sorti « Paradise » en 2020 ?",
+"options": ["Caballero & JeanJass", "Bigflo & Oli", "PNL", "4Keus"],
+"correct": 0,
+"note": "La série « High & Fines Herbes »."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Taciturne » en 2019 ?",
+"options": ["Dinos", "Nekfeu", "Vald", "Georgio"],
+"correct": 0,
+"note": "Avec « Les garçons ne pleurent pas » et « N'importe quoi »."
+},
+{
+"text": "Quel rappeur a sorti « La Mélodie des briques » en 2012 ?",
+"options": ["Imposs", "Lacrim", "Niro", "Despo Rutti"],
+"correct": 1,
+"note": "Le projet qui a installé Lacrim dans le paysage."
+},
+{
+"text": "Quel rappeur français a sorti « Opéra Puccino » en 1998 ?",
+"options": ["Oxmo Puccino", "Pit Baccardi", "Passi", "Rocca"],
+"correct": 0,
+"note": "Un premier album très salué par la critique."
+},
+{
+"text": "Quel rappeur a sorti l'album « Xeu » en 2018 ?",
+"options": ["Vald", "Lorenzo", "Alkpote", "Gringe"],
+"correct": 0,
+"note": "Avec « Désaccord » et « Rituel »."
+},
+{
+"text": "Quel groupe de rap français a sorti « Le Bilan » ? (Piège)",
+"options": ["Nèg' Marrons", "Ministère Amer", "Ärsenik", "Ideal J"],
+"correct": 0,
+"note": "Jacky et Ben-J avec « Le bilan » (2000)."
+},
+{
+"text": "Quel rappeur français a sorti « Quelques jours » / « Enfant de la balle » ?",
+"options": ["Sinik", "Diam's", "Tunisiano", "Soprano"],
+"correct": 0,
+"note": "Figure du rap des années 2000 aux Ulis."
+},
+{
+"text": "Quel rappeur a sorti l'album « Sincèrement » en 2023 ?",
+"options": ["Hamza", "Tiakola", "Gazo", "SDM"],
+"correct": 0,
+"note": "Porté par « Ré assignable » et « NTS »."
+},
+{
+"text": "Quel album de Diam's contient « La Boulette » et « Jeune demoiselle » ?",
+"options": ["Brut de femme", "Dans ma bulle", "Premier mandat", "SOS"],
+"correct": 1,
+"note": "Sorti en 2006."
+},
+{
+"text": "Quel duo de Villiers-le-Bel a sorti « Quelques gouttes suffisent » en 1998 ?",
+"options": ["Ärsenik", "Lunatic", "X-Men", "2Bal 2Neg"],
+"correct": 0,
+"note": "Calbo et Lino, avec « Boxe avec les mots »."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Mélancolie » en 2023 ?",
+"options": ["Tiakola", "Werenoi", "Zola", "Koba LaD"],
+"correct": 0,
+"note": "Projet solo après la 4Keus Gang."
+},
+{
+"text": "Quel rappeur a sorti « Carré rouge » en 2023 ?",
+"options": ["Werenoi", "Maes", "RK", "Franglish"],
+"correct": 0,
+"note": "L'un des plus gros succès commerciaux de 2023 en France."
+},
+{
+"text": "Quel rappeur de Sevran a sorti « Rêves de gosse » ? (Piège)",
+"options": ["Kaaris", "13 Block", "Maes", "Sofiane"],
+"correct": 0,
+"note": "Kaaris a sorti « 2.7 Zero » (2020) ; « Rêves de gosse » est un album de Médine."
+},
+{
+"text": "Quel rappeur français a sorti l'album « KMT » en 2022 ?",
+"options": ["Gazo", "SDM", "Ninho", "Freeze Corleone"],
+"correct": 0,
+"note": "Avec « DIE » et « Céline 3x »."
+},
+{
+"text": "Quel rappeur de Clamart a sorti « Liens du 100 » en 2022 ?",
+"options": ["SDM", "Green Montana", "Laylow", "PLK"],
+"correct": 0,
+"note": "Signé sur le label 92i."
+},
+{
+"text": "Quel rappeur français a sorti « Trinity » en 2019 ?",
+"options": ["Laylow", "Alpha Wann", "Luidji", "Nemir"],
+"correct": 0,
+"note": "Un album concept très remarqué."
+},
+{
+"text": "Quel rappeur de Montreuil a sorti « Foufoune Palace » en 2019 ?",
+"options": ["Luidji", "Georgio", "S-Pri Noir", "H JeuneCrack"],
+"correct": 0,
+"note": "Avec « Gisèle » et « Miskine »."
+},
+{
+"text": "Quel rappeur a sorti l'album « Enna » en 2021 ?",
+"options": ["PLK", "Zola", "Naps", "Heuss L'Enfoiré"],
+"correct": 0,
+"note": "Avec « Pilote » et « Euro »."
+},
+{
+"text": "Quel groupe de rap français a sorti « Combat de rue » / « L'art de la guerre » ?",
+"options": ["Assassin", "Time Bomb", "ATK", "Hocus Pocus"],
+"correct": 0,
+"note": "Rockin' Squat et la scène rap engagée des 90s."
+},
+{
+"text": "Quel rappeur marseillais a sorti l'album « La Carré » / « Les côtes de Provence » ?",
+"options": ["Naps", "Soso Maness", "Elams", "Veust"],
+"correct": 0,
+"note": "Connu pour « La kiffance »."
+},
+{
+"text": "Quel rappeur de Trappes a sorti « Avec le sourire » en 2020 ?",
+"options": ["RK", "Leto", "Ninho", "Dabs"],
+"correct": 0,
+"note": "Avec « Bae » et « Soirée »."
+},
+{
+"text": "Quel duo parisien a sorti « 100 % » / « Double V » ? (Piège)",
+"options": ["S-Crew", "Bigflo & Oli", "PNL", "Dosseh"],
+"correct": 0,
+"note": "S-Crew est un groupe (Nekfeu, Mékra, 2zer, Framal)."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Pure » en 2018 ?",
+"options": ["Maes", "Niska", "Gradur", "Booba"],
+"correct": 0,
+"note": "Avec « Madrina » en featuring avec Booba."
+},
+{
+"text": "Quel rappeur a sorti l'album « Commando » en 2017 ?",
+"options": ["Niska", "Ninho", "Kalash Criminel", "Sofiane"],
+"correct": 0,
+"note": "Porté par « Réseaux »."
+},
+{
+"text": "Quel rappeur d'Évry a sorti « Commando » ? Non, « R.A.F. » / « Oyé » ?",
+"options": ["Kalash Criminel", "Alkpote", "Sadek", "GLK"],
+"correct": 0,
+"note": "Connu pour ses cagoules et ses projets « Oyé »."
+},
+{
+"text": "Quel rappeur français a sorti « L'Affranchi » en 2018 ?",
+"options": ["Sofiane", "Lacrim", "Dosseh", "Mac Tyer"],
+"correct": 0,
+"note": "Avec « Tout l'monde s'en fout »."
+},
+{
+"text": "Quel rappeur a sorti « ShegueyVara » en 2015 ?",
+"options": ["Gradur", "MHD", "Kaaris", "Niska"],
+"correct": 0,
+"note": "L'album de la série « Sheguey »."
+},
+{
+"text": "Quel artiste a popularisé l'Afro Trap en France au milieu des années 2010 ?",
+"options": ["MHD", "Dadju", "Tayc", "Vegedream"],
+"correct": 0,
+"note": "Avec « Champions League »."
+},
+{
+"text": "Quel rappeur d'Épinay-sur-Seine a sorti « Nique le casino » / « Johnny de Janeiro » ?",
+"options": ["Sadek", "Zed", "Koba LaD", "Youssoupha"],
+"correct": 0,
+"note": "Auteur de « Vulgaire » et « Petit prince »."
+},
+{
+"text": "Quel rappeur français a sorti l'album « VII » en 2019 ?",
+"options": ["Koba LaD", "Zola", "Rsko", "Landy"],
+"correct": 0,
+"note": "Avec « Train de vie » et « RR 9.1 »."
+},
+{
+"text": "Quel rappeur d'Évry a sorti « Survie » en 2019 ?",
+"options": ["Zola", "Koba LaD", "Green Montana", "Kerchak"],
+"correct": 0,
+"note": "Avec « Bro Bro » et « Amber »."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Favelas » ? (Piège)",
+"options": ["Fianso / Sofiane", "Rohff", "Rim'K", "Bosh"],
+"correct": 0,
+"note": "« Favelas » est un morceau de Rohff (2015), pas un album de Sofiane."
+},
+{
+"text": "Quel rappeur a sorti « D.U.C » en 2015 ?",
+"options": ["Booba", "Rohff", "La Fouine", "Kaaris"],
+"correct": 0,
+"note": "Avec « OKLM » et « Validée »."
+},
+{
+"text": "Quel rappeur de Vitry a sorti « Monster » en 2016 ?",
+"options": ["Rim'K", "Mokobé", "AP", "Rohff"],
+"correct": 0,
+"note": "Avec « Air Max »."
+},
+{
+"text": "Quel rappeur français a sorti « Le Mal de Paris » en 2011 ?",
+"options": ["Marc Antoine", "Disiz", "Orelsan", "Gringe"],
+"correct": 1,
+"note": "Disiz La Peste."
+},
+{
+"text": "Quel duo d'Orléans a sorti « Casseurs Flowters » ?",
+"options": ["Orelsan & Gringe", "Bigflo & Oli", "PNL", "Caballero & JeanJass"],
+"correct": 0,
+"note": "Avec l'album « Orelsan et Gringe sont les Casseurs Flowters »."
+},
+{
+"text": "Quel rappeur français a sorti « La Vie est belle » / « Le Chant des sirènes » ? (Piège)",
+"options": ["Sexion d'Assaut", "MC Solaar", "IAM", "1995"],
+"correct": 0,
+"note": "« Le Chant des sirènes » est bien de Sexion d'Assaut (2011)."
+},
+{
+"text": "Quel rappeur de Meaux a sorti « A7 » en 2015 ?",
+"options": ["SCH", "Jul", "Soso Maness", "Alonzo"],
+"correct": 0,
+"note": "La mixtape qui l'a révélé au grand public."
+},
+{
+"text": "Quel rappeur de Marseille a sorti « Capitole » / « Reggae Gaet's » ?",
+"options": ["Alonzo", "Soprano", "Vincenzo", "Le Rat Luciano"],
+"correct": 0,
+"note": "Membre des Psy 4 de la Rime."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Puisqu'il faut vivre » en 2007 ?",
+"options": ["Soprano", "Médine", "Youssoupha", "Kery James"],
+"correct": 0,
+"note": "Avec « Halla » et « Ferme les yeux et regarde »."
+},
+{
+"text": "Quel rappeur de Sevran a sorti « Or noir Part 2 » en 2014 ?",
+"options": ["Kaaris", "Booba", "Gradur", "Dosseh"],
+"correct": 0,
+"note": "Avec « Chargé » et « Sombre »."
+},
+{
+"text": "Quel rappeur d'Orléans a sorti « Vidéo Club » / « Yuri » ?",
+"options": ["Dosseh", " Vald", " Nekfeu", " Alpha Wann"],
+"correct": 0,
+"note": "Auteur de « Habitué »."
+},
+{
+"text": "Quel groupe de rap français a sorti « Le Savoir faire » en 1995 ?",
+"options": ["Psykup", "KDD", "2Bal 2Neg", "X-Men"],
+"correct": 1,
+"note": "Le groupe de Montpellier."
+},
+{
+"text": "Quel rappeur de Sarcelles a sorti « C'est ça la France » / « Sarcelles » ?",
+"options": ["Stomy Bugsy", "Passi", "Doc Gynéco", " Ministère Amer"],
+"correct": 0,
+"note": "Membre du Ministère Amer."
+},
+{
+"text": "Quel rappeur de Marseille a sorti « La Cosca » en 2011 ?",
+"options": ["Akhenaton", "Shurik'n", "Freeman", "Sat"],
+"correct": 0,
+"note": "Sur le label 361 Records."
+},
+{
+"text": "Quel rappeur a sorti « Où je vis » en 1998 ?",
+"options": ["Shurik'n", "Akhenaton", "Oxmo Puccino", "Rocca"],
+"correct": 0,
+"note": "Un album solo culte de la scène marseillaise."
+},
+{
+"text": "Quel rappeur français a sorti « L'École du micro d'argent » ? (Déjà vu ? Piège)",
+"options": ["IAM (1997)", "NTM (1997)", "Fonky Family (1997)", "Lunatic (1997)"],
+"correct": 0,
+"note": "C'est bien l'album mythique d'IAM."
+},
+{
+"text": "Quel rappeur de Grigny a sorti « 27 » / « 100 % » ?",
+"options": ["Zed", "RK", "Franglish", "Leto"],
+"correct": 0,
+"note": "Membre de 13 Block."
+},
+{
+"text": "Quel rappeur français a sorti « Le Monde est méchant » en 2021 ?",
+"options": ["Ninho", "SCH", "Niska", "PLK"],
+"correct": 0,
+"note": "Avec « VVS » et « Tout va bien »."
+},
+{
+"text": "Quel rappeur a sorti « Futur » en 2012 ?",
+"options": ["Booba", "Kaaris", "Rohff", "La Fouine"],
+"correct": 0,
+"note": "Avec « Carabine » et « Tombé pour elle »."
+},
+{
+"text": "Quel rappeur français a sorti « La Vie en rose » / « Mauvais garçon » ?",
+"options": ["Bosh", "Lacrim", "Soolking", "Heuss L'Enfoiré"],
+"correct": 0,
+"note": "Révélé par « Béton armé »."
+},
+{
+"text": "Quel rappeur d'Algérie/France a sorti « Guérilla » en 2018 ?",
+"options": ["Soolking", "L'Algérino", "Rim'K", "Fianso"],
+"correct": 0,
+"note": "Sur l'album « Fruit du démon »."
+},
+{
+"text": "Quel rappeur de Bondy a sorti « La Rue » / « Béné » ? (Piège)",
+"options": ["PNL (Tarterets, Corbeil)", "1995", "Sexion d'Assaut", "IAM"],
+"correct": 0,
+"note": "PNL vient des Tarterets à Corbeil-Essonnes (91)."
+},
+{
+"text": "Quel rappeur français a sorti « Les Mémoires du sous-sol » en 2022 ?",
+"options": ["Youssoupha", "Médine", "Kery James", "R.E.D.K."],
+"correct": 0,
+"note": "Avec « Dieu est grande »."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Nèg' Blanc » / « Rap conscient » ?",
+"options": ["Casey", "Bams", "Fabe", "Rocca"],
+"correct": 2,
+"note": "Fabe, figure du rap conscient des années 90."
+},
+{
+"text": "Quel rappeur français a sorti « Le Rap est mort » / « Rap de rue » ?",
+"options": ["Booba", "Alpha 5.20", "Sinik", "Alibi Montana"],
+"correct": 1,
+"note": "Alpha 5.20, figure underground du 93."
+},
+{
+"text": "Quel rappeur de Lyon a sorti « Au clair de ma rue » / « 69 » ?",
+"options": ["L'Skadrille", "Scred Connexion", "Tiers Monde", "Guizmo"],
+"correct": 0,
+"note": "Collectif marquant de la scène lyonnaise."
+},
+{
+"text": "Quel collectif parisien a sorti « Du mal à s'confier » / « Karcher » ?",
+"options": ["Scred Connexion", "1995", "X-Men", "Time Bomb"],
+"correct": 0,
+"note": "Haroun, Koma, Mokless et Morad."
+},
+{
+"text": "Quel rappeur français a sorti « V » en 2020 ?",
+"options": ["Vald", "Nekfeu", "Lomepal", "Roméo Elvis"],
+"correct": 0,
+"note": "Album surprenant et très référencé."
+},
+{
+"text": "Quel rappeur de Bruxelles a sorti « Morale 2 » en 2019 ?",
+"options": ["Roméo Elvis", "Damso", "Hamza", "Isha"],
+"correct": 0,
+"note": "Avec « Tout le monde » et « Malade »."
+},
+{
+"text": "Quel rappeur de Bruxelles a sorti « La Vie augmente » en 2021 ?",
+"options": ["Isha", "Damso", "Hamza", "Caballero"],
+"correct": 0,
+"note": "Projet très salué de la scène belge."
+},
+{
+"text": "Quel rappeur français a sorti « Étoile noire » en 2023 ?",
+"options": ["Mc Solaar", "Oxmo Puccino", "Disiz", "Youssoupha"],
+"correct": 0,
+"note": "Après de longues années d'absence discographique."
+},
+{
+"text": "Quel rappeur de Marseille a sorti « 100 % » / « Bandolero » ?",
+"options": ["Soso Maness", "Jul", "SCH", "Naps"],
+"correct": 0,
+"note": "Avec l'album « Avec le cœur ou rien »."
+},
+{
+"text": "Quel rappeur de Trappes a sorti « 17 % » / « Tout va bien » ?",
+"options": ["Leto", "Ninho", "RK", "Tiakola"],
+"correct": 0,
+"note": "Membre de PSO Thug."
+},
+{
+"text": "Quel rappeur français a sorti « L'Empire » en 2020 ?",
+"options": ["Heuss L'Enfoiré", "Naps", "Alonzo", "Rim'K"],
+"correct": 0,
+"note": "Avec « Moulaga » en featuring avec Jul."
+},
+{
+"text": "Quel rappeur de Sevran a sorti « 93 % » / « Bendo » ?",
+"options": ["13 Block", "Kaaris", "Maes", "Kalash Criminel"],
+"correct": 0,
+"note": "Esthétique trap sombre et clinquante."
+},
+{
+"text": "Quel rappeur français a sorti « Enfant lune » en 2020 ?",
+"options": ["Gringe", "Orelsan", "Lomepal", "Georgio"],
+"correct": 0,
+"note": "Premier album solo de Gringe."
+},
+{
+"text": "Quel rappeur de Paris a sorti « XX3 » / « Hera » ?",
+"options": ["Georgio", "Népal", "Nemir", "Jazzy Bazz"],
+"correct": 0,
+"note": "Avec « Enfants sauvages »."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Adios Bahamas » en 2020 ?",
+"options": ["Népal", "Alpha Wann", "Nekfeu", "Sneazzy"],
+"correct": 0,
+"note": "Album posthume culte de la 75e Session."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Périphérique » en 2022 ?",
+"options": ["Jazzy Bazz", "Deen Burbigo", "S-Pri Noir", "H JeuneCrack"],
+"correct": 0,
+"note": "Avec « Memoria »."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Cercle Rouge » en 2021 ?",
+"options": ["Deen Burbigo", "Alpha Wann", "Sneazzy", "Nekfeu"],
+"correct": 0,
+"note": "Projet soigné de l'Entourage."
+},
+{
+"text": "Quel rappeur français a sorti « L'Étrange histoire de Mr. Anderson » en 2021 ?",
+"options": ["Laylow", "Freeze Corleone", "Damso", "SCH"],
+"correct": 0,
+"note": "Avec « Special » et « R98 »."
+},
+{
+"text": "Quel rappeur de Marseille a sorti « C'est pas des LOL » en 2020 ?",
+"options": ["Jul", "SCH", "Naps", "Soso Maness"],
+"correct": 0,
+"note": "Sur l'album « La Machine »."
+},
+{
+"text": "Quel rappeur de Lyon a sorti « 69 » / « Le Chant du coq » ?",
+"options": ["Guizmo", "Tiers Monde", "Scred", "Keny Arkana"],
+"correct": 3,
+"note": "Keny Arkana, figure engagée de Marseille (pas de Lyon)."
+},
+{
+"text": "Quel rappeur français a sorti « La Rage » en 2006 ?",
+"options": ["Keny Arkana", "Diam's", "Casey", "Médine"],
+"correct": 0,
+"note": "Avec le titre « La rage »."
+},
+{
+"text": "Quel rappeur de Lille a sorti « Jeune patron » / « 59 » ?",
+"options": ["Zed", "Rsko", "S-Pri Noir", "Dabs"],
+"correct": 1,
+"note": "Rsko est connu pour ses collaborations et « Salé »."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Masque blanc » en 2018 ?",
+"options": ["S-Pri Noir", "Sneazzy", "Luidji", "Nemir"],
+"correct": 0,
+"note": "Avec « 4 caméras »."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Noir fluo » en 2020 ?",
+"options": ["Sneazzy", "Nekfeu", "Alpha Wann", "Jazzy Bazz"],
+"correct": 0,
+"note": "Un projet solo très mélodique."
+},
+{
+"text": "Quel rappeur a sorti « Tout pour le gang » / « 92i » ?",
+"options": ["Booba", "Rohff", "La Fouine", "Sinik"],
+"correct": 0,
+"note": "Le label fondé par Booba."
+},
+{
+"text": "Quel rappeur français a sorti « La Vie est belle » / « C'est une frappe » ?",
+"options": ["Ninho", "Niska", "Booba", "Lacrim"],
+"correct": 0,
+"note": "Avec des centaines de certifications en France."
+},
+{
+"text": "Quel rappeur de Marseille a sorti « Bande organisée » en 2020 ?",
+"options": ["13 Organisé (Jul, SCH, etc.)", "IAM", "Fonky Family", "Psy 4"],
+"correct": 0,
+"note": "Un phénomène historique du rap français."
+},
+{
+"text": "Quel rappeur de Paris a sorti « Dans la légende » ? (Déjà vu ? Piège)",
+"options": ["PNL (2016)", "1995 (2016)", "L'Entourage (2016)", "Sexion (2016)"],
+"correct": 0,
+"note": "Double album certifié diamant."
+},
+{
+"text": "Quel rappeur français a sorti « Les Étoiles vagabondes » en 2019 ?",
+"options": ["Nekfeu", "Orelsan", "Damso", "Vald"],
+"correct": 0,
+"note": "Accompagné du documentaire du même nom."
+}
+{
+"text": "Quel rappeur français a sorti « Les Étoiles vagabondes » en 2019 ?",
+"options": ["Nekfeu", "Orelsan", "Damso", "Vald"],
+"correct": 0,
+"note": "Accompagné du documentaire du même nom."
+},
+{
+"text": "Qui interprète le tube « Blinding Lights » sorti en 2019 ?",
+"options": ["Bruno Mars", "The Weeknd", "Post Malone", "Drake"],
+"correct": 1,
+"note": "Extrait de l'album After Hours."
+},
+{
+"text": "Quel groupe britannique a sorti l'album « A Rush of Blood to the Head » en 2002 ?",
+"options": ["Muse", "Coldplay", "Keane", "Radiohead"],
+"correct": 1,
+"note": "Avec « Clocks », « In My Place » et « The Scientist »."
+},
+{
+"text": "Quelle chanteuse a sorti « Toxic » en 2003 ?",
+"options": ["Christina Aguilera", "Britney Spears", "Rihanna", "Katy Perry"],
+"correct": 1,
+"note": "Sur l'album In the Zone."
+},
+{
+"text": "Quel artiste a chanté « Uptown Funk » avec Bruno Mars en 2014 ?",
+"options": ["Pharrell Williams", "Mark Ronson", "Calvin Harris", "Timbaland"],
+"correct": 1,
+"note": "Un raz-de-marée mondial."
+},
+{
+"text": "Quelle chanteuse britannique a sorti l'album « 21 » en 2011 ?",
+"options": ["Dua Lipa", "Adele", "Amy Winehouse", "Jessie J"],
+"correct": 1,
+"note": "Avec « Rolling in the Deep » et « Someone Like You »."
+},
+{
+"text": "Quel groupe suédois a chanté « Gimme! Gimme! Gimme! » en 1979 ?",
+"options": ["Ace of Base", "ABBA", "Roxette", "Europe"],
+"correct": 1,
+"note": "Très souvent samplé en pop et en électro."
+},
+{
+"text": "Qui interprète « Espresso » sorti en 2024 ?",
+"options": ["Olivia Rodrigo", "Sabrina Carpenter", "Billie Eilish", "Chappell Roan"],
+"correct": 1,
+"note": "L'un des grands hits pop de 2024."
+},
+{
+"text": "Quel duo français a sorti « Get Lucky » avec Pharrell Williams en 2013 ?",
+"options": ["Justice", "Daft Punk", "Cassius", "Air"],
+"correct": 1,
+"note": "Sur l'album Random Access Memories."
+},
+{
+"text": "Quelle chanteuse a sorti « Umbrella » en 2007 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Ciara"],
+"correct": 1,
+"note": "Ella, ella, eh, eh, eh."
+},
+{
+"text": "Quel artiste a sorti « As It Was » en 2022 ?",
+"options": ["Shawn Mendes", "Harry Styles", "Charlie Puth", "Troye Sivan"],
+"correct": 1,
+"note": "Extrait de l'album Harry's House."
+},
+{
+"text": "Quel groupe américain a chanté « Mr. Brightside » en 2003 ?",
+"options": ["Kings of Leon", "The Killers", "Imagine Dragons", "Maroon 5"],
+"correct": 1,
+"note": "Un hymne indéboulonnable des soirées."
+},
+{
+"text": "Quelle chanteuse a sorti « Bad Guy » en 2019 ?",
+"options": ["Lorde", "Billie Eilish", "Halsey", "Camila Cabello"],
+"correct": 1,
+"note": "Sur l'album When We All Fall Asleep, Where Do We Go?."
+},
+{
+"text": "Quel groupe pop français a sorti « Alors regarde » / « Si maman si » ? (Piège)",
+"options": ["France Gall", "Indochine", "Téléphone", "Rita Mitsouko"],
+"correct": 0,
+"note": "France Gall en solo (1980), pas un groupe."
+},
+{
+"text": "Qui a chanté « Poker Face » en 2008 ?",
+"options": ["Katy Perry", "Lady Gaga", "Madonna", "Gwen Stefani"],
+"correct": 1,
+"note": "Sur l'album The Fame."
+},
+{
+"text": "Quel groupe a sorti « Viva La Vida » en 2008 ?",
+"options": ["OneRepublic", "Coldplay", "U2", "Snow Patrol"],
+"correct": 1,
+"note": "Un tube aux cordes épiques."
+},
+{
+"text": "Quelle chanteuse a sorti « Cruel Summer » en 2019 (explosé en 2023) ?",
+"options": ["Ariana Grande", "Taylor Swift", "Selena Gomez", "Miley Cyrus"],
+"correct": 1,
+"note": "Extrait de l'album Lover."
+},
+{
+"text": "Quel chanteur canadien a sorti « Sorry » en 2015 ?",
+"options": ["The Weeknd", "Justin Bieber", "Drake", "Shawn Mendes"],
+"correct": 1,
+"note": "Sur l'album Purpose."
+},
+{
+"text": "Quel groupe américain a chanté « Hey Ya! » en 2003 ?",
+"options": ["Black Eyed Peas", "Outkast", " Maroon 5", "Fun."],
+"correct": 1,
+"note": "André 3000 et Big Boi."
+},
+{
+"text": "Quelle chanteuse britannique a sorti « Levitating » en 2020 ?",
+"options": ["Rita Ora", "Dua Lipa", "Charli XCX", "Ellie Goulding"],
+"correct": 1,
+"note": "Sur l'album Future Nostalgia."
+},
+{
+"text": "Quel artiste a chanté « Billie Jean » en 1982 ?",
+"options": ["Prince", "Michael Jackson", "Stevie Wonder", "Lionel Richie"],
+"correct": 1,
+"note": "Extrait de Thriller."
+},
+{
+"text": "Quelle chanteuse a sorti « Rehab » en 2006 ?",
+"options": ["Lily Allen", "Amy Winehouse", "Duffy", "Adele"],
+"correct": 1,
+"note": "Sur l'album Back to Black."
+},
+{
+"text": "Quel groupe a sorti « Wake Me Up When September Ends » en 2004 ?",
+"options": ["Blink-182", "Green Day", "Sum 41", "Good Charlotte"],
+"correct": 1,
+"note": "Sur l'album American Idiot."
+},
+{
+"text": "Qui interprète « Flowers » sorti en 2023 ?",
+"options": ["Demi Lovato", "Miley Cyrus", "Kelly Clarkson", "Pink"],
+"correct": 1,
+"note": "Récompense aux Grammy Awards."
+},
+{
+"text": "Quel chanteur français a sorti « Dernière danse » en 2013 ?",
+"options": ["Kendji Girac", "Indila", "Stromae", "Vianney"],
+"correct": 1,
+"note": "Un énorme succès international en français."
+},
+{
+"text": "Quel groupe américain a sorti « I Gotta Feeling » en 2009 ?",
+"options": ["LMFAO", "Black Eyed Peas", "Far East Movement", "Flo Rida"],
+"correct": 1,
+"note": "Produit par David Guetta."
+},
+{
+"text": "Quelle chanteuse a sorti « Firework » en 2010 ?",
+"options": ["Rihanna", "Katy Perry", "Lady Gaga", "Kesha"],
+"correct": 1,
+"note": "Sur l'album Teenage Dream."
+},
+{
+"text": "Quel artiste a sorti « Stay With Me » en 2014 ?",
+"options": ["James Arthur", "Sam Smith", "Lewis Capaldi", "Calum Scott"],
+"correct": 1,
+"note": "Ballade soul-pop multi-récompensée."
+},
+{
+"text": "Quel groupe a chanté « Titanium » avec Sia en 2011 ?",
+"options": ["Swedish House Mafia", "David Guetta", "Avicii", "Martin Garrix"],
+"correct": 1,
+"note": "Sur l'album Nothing but the Beat."
+},
+{
+"text": "Quelle chanteuse a sorti « 7 rings » en 2019 ?",
+"options": ["Doja Cat", "Ariana Grande", "Cardi B", "Nicki Minaj"],
+"correct": 1,
+"note": "Extrait de Thank U, Next."
+},
+{
+"text": "Quel duo français a sorti « Midnight City » en 2011 ?",
+"options": ["Phoenix", "M83", "Air", "Justice"],
+"correct": 1,
+"note": "Avec son solo de saxophone culte."
+},
+{
+"text": "Quel groupe irlandais a chanté « With or Without You » en 1987 ?",
+"options": ["The Cranberries", "U2", "Snow Patrol", "Westlife"],
+"correct": 1,
+"note": "Sur l'album The Joshua Tree."
+},
+{
+"text": "Quelle chanteuse a sorti « Hips Don't Lie » en 2006 ?",
+"options": ["Jennifer Lopez", "Shakira", "Ricky Martin", "Gloria Estefan"],
+"correct": 1,
+"note": "Avec Wyclef Jean."
+},
+{
+"text": "Quel DJ suédois a sorti « Levels » en 2011 ?",
+"options": ["Calvin Harris", "Avicii", "Axwell", "Tiësto"],
+"correct": 1,
+"note": "Un monument de l'électro-pop."
+},
+{
+"text": "Quel groupe français a sorti « Lisztomania » en 2009 ?",
+"options": ["Tahiti 80", "Phoenix", "Metronomy", "Two Door Cinema Club"],
+"correct": 1,
+"note": "Sur l'album Wolfgang Amadeus Phoenix."
+},
+{
+"text": "Qui a chanté « Rolling in the Deep » ? (Déjà vu ? Piège)",
+"options": ["Adele (2010)", "Florence + The Machine (2010)", "Emeli Sandé (2010)", "Paloma Faith (2010)"],
+"correct": 0,
+"note": "C'est bien Adele sur l'album 21."
+},
+{
+"text": "Quel artiste a sorti « Locked Out of Heaven » en 2012 ?",
+"options": ["Justin Timberlake", "Bruno Mars", "Jason Derulo", "Ne-Yo"],
+"correct": 1,
+"note": "Sur l'album Unorthodox Jukebox."
+},
+{
+"text": "Quelle chanteuse a sorti « Vogue » en 1990 ?",
+"options": ["Janet Jackson", "Madonna", "Mariah Carey", "Cher"],
+"correct": 1,
+"note": "Un classique absolu de la culture ballroom et pop."
+},
+{
+"text": "Quel groupe a chanté « Counting Stars » en 2013 ?",
+"options": ["Imagine Dragons", "OneRepublic", "Bastille", "Walk the Moon"],
+"correct": 1,
+"note": "Sur l'album Native."
+},
+{
+"text": "Quelle artiste a sorti « Good 4 U » en 2021 ?",
+"options": ["Tate McRae", "Olivia Rodrigo", "Gracie Abrams", "Conan Gray"],
+"correct": 1,
+"note": "Sur l'album SOUR."
+},
+{
+"text": "Quel chanteur a sorti « Senorita » avec Camila Cabello en 2019 ?",
+"options": ["Niall Horan", "Shawn Mendes", "Zayn", "Liam Payne"],
+"correct": 1,
+"note": "Un hit estival mondial."
+},
+{
+"text": "Quel groupe a chanté « Kids » en 2007 ?",
+"options": ["Empire of the Sun", "MGMT", "Foster the People", "Passion Pit"],
+"correct": 1,
+"note": "Sur l'album Oracular Spectacular."
+},
+{
+"text": "Quelle chanteuse a sorti « Halo » en 2008 ?",
+"options": ["Alicia Keys", "Beyoncé", "Rihanna", "Kelly Rowland"],
+"correct": 1,
+"note": "Sur l'album I Am... Sasha Fierce."
+},
+{
+"text": "Quel artiste a sorti « Believer » en 2017 ?",
+"options": ["Fall Out Boy", "Imagine Dragons", "Twenty One Pilots", "Panic! at the Disco"],
+"correct": 1,
+"note": "Sur l'album Evolve."
+},
+{
+"text": "Quelle chanteuse française a sorti « Tout oublier » avec Roméo Elvis en 2018 ?",
+"options": ["Christine and the Queens", "Angèle", "Pomme", "Clara Luciani"],
+"correct": 1,
+"note": "Sur l'album Brol."
+},
+{
+"text": "Quel groupe américain a chanté « Pumped Up Kicks » en 2010 ?",
+"options": ["MGMT", "Foster the People", "Grouplove", "Capital Cities"],
+"correct": 1,
+"note": "Au contraste entre mélodie entraînante et paroles sombres."
+},
+{
+"text": "Qui interprète « Die With a Smile » avec Lady Gaga en 2024 ?",
+"options": ["The Weeknd", "Bruno Mars", "Ed Sheeran", "Post Malone"],
+"correct": 1,
+"note": "Duo rétro-soul massif en 2024."
+},
+{
+"text": "Quel groupe britannique a sorti « Bitter Sweet Symphony » en 1997 ?",
+"options": ["Oasis", "The Verve", "Blur", "Travis"],
+"correct": 1,
+"note": "Sur l'album Urban Hymns."
+},
+{
+"text": "Quelle chanteuse a sorti « Single Ladies » en 2008 ?",
+"options": ["Ciara", "Beyoncé", "Ashanti", "Keyshia Cole"],
+"correct": 1,
+"note": "Chorégraphie iconique."
+},
+{
+"text": "Quel artiste a sorti « Someone You Loved » en 2018 ?",
+"options": ["James Bay", "Lewis Capaldi", "Dean Lewis", "Tom Odell"],
+"correct": 1,
+"note": "Ballade écossaise planétaire."
+},
+{
+"text": "Quel groupe a chanté « Radioactive » en 2012 ?",
+"options": ["Muse", "Imagine Dragons", "Linkin Park", "Thirty Seconds to Mars"],
+"correct": 1,
+"note": "Sur l'album Night Visions."
+},
+{
+"text": "Quelle chanteuse a sorti « Chandelier » en 2014 ?",
+"options": ["Pink", "Sia", "Kelly Clarkson", "Alicia Keys"],
+"correct": 1,
+"note": "Sur l'album 1000 Forms of Fear."
+},
+{
+"text": "Quel artiste a sorti « Shape of My Heart » ? (Piège)",
+"options": ["Sting (1993)", "Backstreet Boys (1999)", "Ed Sheeran (2017)", "Phil Collins (1993)"],
+"correct": 0,
+"note": "Sting en 1993 (les Backstreet Boys ont chanté « Shape of My Heart » en 2000)."
+},
+{
+"text": "Quel groupe a chanté « Everybody (Backstreet's Back) » en 1997 ?",
+"options": ["NSYNC", "Backstreet Boys", "Westlife", "Take That"],
+"correct": 1,
+"note": "Classique absolu des boys bands."
+},
+{
+"text": "Quelle chanteuse a sorti « Royals » en 2013 ?",
+"options": ["Lana Del Rey", "Lorde", "Marina", "Florence Welch"],
+"correct": 1,
+"note": "Révélation néo-zélandaise."
+},
+{
+"text": "Quel artiste a sorti « Feel It Still » en 2017 ?",
+"options": ["Cage the Elephant", "Portugal. The Man", "Beck", "Franz Ferdinand"],
+"correct": 1,
+"note": "Sur l'album Woodstock."
+},
+{
+"text": "Quelle chanteuse a sorti « Call Me Maybe » en 2011 ?",
+"options": ["Katy Perry", "Carly Rae Jepsen", "Robyn", "Fergie"],
+"correct": 1,
+"note": "Un refrain ultra-mémorable."
+},
+{
+"text": "Quel groupe a chanté « Take on Me » en 1985 ?",
+"options": ["Duran Duran", "a-ha", "Spandau Ballet", " Tears for Fears"],
+"correct": 1,
+"note": "Clip iconique en rotoscopie."
+},
+{
+"text": "Qui a sorti « Dancing on My Own » en 2010 ?",
+"options": ["Zara Larsson", "Robyn", "Tove Lo", "Lykkeli"],
+"correct": 1,
+"note": "Icône de la pop scandinave."
+},
+{
+"text": "Quel groupe français a sorti « Sexy Boy » en 1997 ?",
+"options": ["Daft Punk", "Air", "Cassius", "Modjo"],
+"correct": 1,
+"note": "Sur l'album Moon Safari."
+},
+{
+"text": "Quelle chanteuse a sorti « Diamonds » en 2012 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Ciara"],
+"correct": 1,
+"note": "Sur l'album Unapologetic."
+},
+{
+"text": "Quel artiste a sorti « Riptide » en 2013 ?",
+"options": ["George Ezra", "Vance Joy", "Passenger", "Hozier"],
+"correct": 1,
+"note": "Un tube au ukulélé."
+},
+{
+"text": "Quel groupe a chanté « Sweet Dreams (Are Made of This) » en 1983 ?",
+"options": ["Soft Cell", "Eurythmics", "Depeche Mode", "Yaz"],
+"correct": 1,
+"note": "Annie Lennox et Dave Stewart."
+},
+{
+"text": "Quelle chanteuse a sorti « Havana » en 2017 ?",
+"options": ["Becky G", "Camila Cabello", "Rosalía", "Karol G"],
+"correct": 1,
+"note": "Avec Young Thug."
+},
+{
+"text": "Quel DJ a sorti « Summer » en 2014 ?",
+"options": ["David Guetta", "Calvin Harris", "Martin Solveig", "Bob Sinclar"],
+"correct": 1,
+"note": "Sur l'album Motion."
+},
+{
+"text": "Quel groupe a chanté « Seven Nation Army » en 2003 ?",
+"options": ["The Strokes", "The White Stripes", "Franz Ferdinand", "Arctic Monkeys"],
+"correct": 1,
+"note": "Riff reconnaissable dans tous les stades."
+},
+{
+"text": "Quelle chanteuse a sorti « Anti-Hero » en 2022 ?",
+"options": ["Dua Lipa", "Taylor Swift", "Billie Eilish", "Selena Gomez"],
+"correct": 1,
+"note": "Sur l'album Midnights."
+},
+{
+"text": "Quel artiste a sorti « Mirrors » en 2013 ?",
+"options": ["Chris Brown", "Justin Timberlake", "Usher", "Robin Thicke"],
+"correct": 1,
+"note": "Sur l'album The 20/20 Experience."
+},
+{
+"text": "Quel groupe a chanté « Yellow » en 2000 ?",
+"options": ["Travis", "Coldplay", "Radiohead", "Blur"],
+"correct": 1,
+"note": "Premier album Parachutes."
+},
+{
+"text": "Quelle chanteuse a sorti « Wuthering Heights » en 1978 ?",
+"options": ["Siouxsie", "Kate Bush", "Tori Amos", "Björk"],
+"correct": 1,
+"note": "Une œuvre singulière et influente."
+},
+{
+"text": "Quel duo français a sorti « Lady (Hear Me Tonight) » en 2000 ?",
+"options": ["Daft Punk", "Modjo", "Stardust", "Superfunk"],
+"correct": 1,
+"note": "French Touch pur jus."
+},
+{
+"text": "Quel artiste a sorti « Waterfalls » ? (Piège)",
+"options": ["TLC (1994)", "Destiny's Child (1999)", "SWV (1993)", "En Vogue (1992)"],
+"correct": 0,
+"note": "C'est bien TLC sur CrazySexyCool."
+},
+{
+"text": "Quelle chanteuse a sorti « Skyfall » en 2012 ?",
+"options": ["Shirley Bassey", "Adele", "Billie Eilish", "Sam Smith"],
+"correct": 1,
+"note": "Oscar de la meilleure chanson originale."
+},
+{
+"text": "Quel groupe a chanté « Pompeii » en 2013 ?",
+"options": ["Of Monsters and Men", "Bastille", "Mumford & Sons", "Lumineers"],
+"correct": 1,
+"note": "Sur l'album Bad Blood."
+},
+{
+"text": "Qui a chanté « Can't Stop the Feeling! » en 2016 ?",
+"options": ["Pharrell Williams", "Justin Timberlake", "Bruno Mars", "Pitbull"],
+"correct": 1,
+"note": "Bande originale du film Les Trolls."
+},
+{
+"text": "Quelle chanteuse a sorti « Drivers License » en 2021 ?",
+"options": ["Phoebe Bridgers", "Olivia Rodrigo", "Clairo", "Bea Kristi"],
+"correct": 1,
+"note": "Un démarrage record sur les plateformes."
+},
+{
+"text": "Quel groupe a chanté « Time to Pretend » en 2005 ?",
+"options": ["Empire of the Sun", "MGMT", "Phoenix", "M83"],
+"correct": 1,
+"note": "L'EP qui a lancé MGMT."
+},
+{
+"text": "Quel artiste a sorti « Stitches » en 2015 ?",
+"options": ["Charlie Puth", "Shawn Mendes", "Niall Horan", "Troye Sivan"],
+"correct": 1,
+"note": "Sur l'album Handwritten."
+},
+{
+"text": "Quelle chanteuse a sorti « Crazy in Love » en 2003 ?",
+"options": ["Rihanna", "Beyoncé", "Alicia Keys", "Mary J. Blige"],
+"correct": 1,
+"note": "Avec Jay-Z."
+},
+{
+"text": "Quel groupe a chanté « Do I Wanna Know? » en 2013 ?",
+"options": ["The Strokes", "Arctic Monkeys", "Franz Ferdinand", "Queens of the Stone Age"],
+"correct": 1,
+"note": "Sur l'album AM."
+},
+{
+"text": "Quelle chanteuse a sorti « Born to Die » en 2012 ?",
+"options": ["Lorde", "Lana Del Rey", "Florence Welch", "Marina"],
+"correct": 1,
+"note": "Esthétique cinématographique marquante."
+},
+{
+"text": "Quel DJ a sorti « One More Time » avec Daft Punk ? (Piège)",
+"options": ["Daft Punk (2000)", "Cassius (2000)", "Justice (2000)", "Laurent Garnier (2000)"],
+"correct": 0,
+"note": "C'est bien Daft Punk sur Discovery."
+},
+{
+"text": "Quel artiste a sorti « Happier Than Ever » en 2021 ?",
+"options": ["Lord", "Billie Eilish", "Olivia Rodrigo", "Halsey"],
+"correct": 1,
+"note": "Deuxième album studio de Billie Eilish."
+},
+{
+"text": "Quel groupe a chanté « Wonderwall » ? (Déjà vu ? Piège)",
+"options": ["Oasis (1995)", "Blur (1995)", "Pulp (1995)", "Suede (1995)"],
+"correct": 0,
+"note": "Oasis sur (What's the Story) Morning Glory?."
+},
+{
+"text": "Quelle chanteuse a sorti « Levitating » ? (Piège : remix)",
+"options": ["Dua Lipa (avec DaBaby)", "Kylie Minogue", "Ava Max", "Anne-Marie"],
+"correct": 0,
+"note": "Le remix a boosté le titre dans les classements US."
+},
+{
+"text": "Quel artiste a sorti « Counting Stars » ? (Piège : pays)",
+"options": ["OneRepublic (États-Unis)", "Coldplay (Royaume-Uni)", "Keane (Royaume-Uni)", "Arcade Fire (Canada)"],
+"correct": 0,
+"note": "Groupe américain mené par Ryan Tedder."
+},
+{
+"text": "Quelle chanteuse a sorti « Material Girl » en 1984 ?",
+"options": ["Cyndi Lauper", "Madonna", "Debbie Harry", "Pat Benatar"],
+"correct": 1,
+"note": "Sur l'album Like a Virgin."
+},
+{
+"text": "Quel groupe a chanté « Don't Stop Me Now » en 1978 ?",
+"options": ["Elton John", "Queen", "David Bowie", "Fleetwood Mac"],
+"correct": 1,
+"note": "Sur l'album Jazz."
+},
+{
+"text": "Qui a chanté « Diamonds Are a Girl's Best Friend » / homage pop ?",
+"options": ["Marilyn Monroe (original)", "Britney Spears", "Lady Gaga", "Rihanna"],
+"correct": 0,
+"note": "Classique de 1953 souvent réinterprété."
+},
+{
+"text": "Quel groupe a chanté « Use Somebody » en 2008 ?",
+"options": ["The Killers", "Kings of Leon", "Interpol", "Editors"],
+"correct": 1,
+"note": "Sur l'album Only by the Night."
+},
+{
+"text": "Quelle chanteuse a sorti « Say So » en 2019 ?",
+"options": ["Cardi B", "Doja Cat", "Megan Thee Stallion", "Saweetie"],
+"correct": 1,
+"note": "Sur l'album Hot Pink."
+},
+{
+"text": "Quel artiste a sorti « Thinking Out Loud » en 2014 ?",
+"options": ["Sam Smith", "Ed Sheeran", "James Arthur", "John Legend"],
+"correct": 1,
+"note": "Sur l'album x (Multiply)."
+},
+{
+"text": "Quel groupe a chanté « Pursuit of Happiness » en 2009 ?",
+"options": ["Kid Cudi (avec MGMT & Ratatat)", "Daft Punk", "Justice", "LCD Soundsystem"],
+"correct": 0,
+"note": "Très populaire en version remixée par Steve Aoki."
+},
+{
+"text": "Quelle chanteuse a sorti « Break My Heart » en 2020 ?",
+"options": ["Dua Lipa", "Ariana Grande", "Selena Gomez", "Camila Cabello"],
+"correct": 0,
+"note": "Samplant « Need You Tonight » d'INXS."
+},
+{
+"text": "Quel artiste a sorti « Purple Rain » en 1984 ?",
+"options": ["Michael Jackson", "Prince", "Lenny Kravitz", "George Michael"],
+"correct": 1,
+"note": "Album et film cultes."
+},
+{
+"text": "Quel groupe a chanté « Safe and Sound » en 2013 ?",
+"options": ["Walk the Moon", "Capital Cities", "Fitz and the Tantrums", "Saint Motel"],
+"correct": 2,
+"note": "Capital Cities a sorti « Safe and Sound » en 2011/2013."
+},
+{
+"text": "Quelle chanteuse a sorti « 22 » en 2012 ?",
+"options": ["Katy Perry", "Taylor Swift", "Selena Gomez", "Miley Cyrus"],
+"correct": 1,
+"note": "Sur l'album Red."
+},
+{
+"text": "Quel artiste a sorti « Careless Whisper » en 1984 ?",
+"options": ["Wham! / George Michael", "Phil Collins", "Rick Astley", "Bryan Adams"],
+"correct": 0,
+"note": "Saxophone mythique."
+},
+{
+"text": "Quel groupe a chanté « Pompeii » ? (Piège : pays)",
+"options": ["Bastille (Royaume-Uni)", "Coldplay (Royaume-Uni)", "U2 (Irlande)", " Keane (Royaume-Uni)"],
+"correct": 0,
+"note": "Groupe britannique formé à Londres."
+},
+{
+"text": "Quelle chanteuse a sorti « Poker Face » ? (Piège : année)",
+"options": ["2008", "2004", "2012", "2015"],
+"correct": 0,
+"note": "Sorti fin 2008, carton mondial en 2009."
+}
+{
+"text": "Quelle chanteuse a sorti « Poker Face » ? (Piège : année)",
+"options": ["2008", "2004", "2012", "2015"],
+"correct": 0,
+"note": "Sorti fin 2008, carton mondial en 2009."
+},
+{
+"text": "Qui a chanté « ...Baby One More Time » en 1998 ?",
+"options": ["Christina Aguilera", "Britney Spears", "Jessica Simpson", "Mandy Moore"],
+"correct": 1,
+"note": "Le premier single planétaire de Britney Spears."
+},
+{
+"text": "Quel duo français a sorti « Around the World » en 1997 ?",
+"options": ["Justice", "Daft Punk", "Cassius", "Air"],
+"correct": 1,
+"note": "Extrait de l'album Homework."
+},
+{
+"text": "Quelle chanteuse a sorti « Believe » en 1998 ?",
+"options": ["Madonna", "Cher", "Kylie Minogue", "Céline Dion"],
+"correct": 1,
+"note": "Un tournant pop qui a popularisé l'Auto-Tune."
+},
+{
+"text": "Quel groupe américain a chanté « Smooth » avec Rob Thomas en 1999 ?",
+"options": ["Santana", "Eagles", "Bon Jovi", "Foo Fighters"],
+"correct": 0,
+"note": "Un des plus grands hits de la fin des années 90."
+},
+{
+"text": "Qui interprète « Genie in a Bottle » en 1999 ?",
+"options": ["Britney Spears", "Christina Aguilera", "Pink", "Jessica Simpson"],
+"correct": 1,
+"note": "Le premier grand succès de Christina Aguilera."
+},
+{
+"text": "Quel rappeur américain a sorti « My Name Is » en 1999 ?",
+"options": ["50 Cent", "Eminem", "Dr. Dre", "Jay-Z"],
+"correct": 1,
+"note": "Produit par Dr. Dre sur The Slim Shady LP."
+},
+{
+"text": "Quel groupe britannique a chanté « Bittersweet Symphony » ? (Piège : année)",
+"options": ["1997", "1992", "2002", "2006"],
+"correct": 0,
+"note": "The Verve en juin 1997."
+},
+{
+"text": "Quelle chanteuse a sorti « Ray of Light » en 1998 ?",
+"options": ["Madonna", "Björk", "Janet Jackson", "Kylie Minogue"],
+"correct": 0,
+"note": "Album électro-pop salué par la critique."
+},
+{
+"text": "Quel groupe a chanté « Bye Bye Bye » en 2000 ?",
+"options": ["Backstreet Boys", "*NSYNC", "Westlife", "Take That"],
+"correct": 1,
+"note": "Avec sa chorégraphie de marionnette."
+},
+{
+"text": "Qui a chanté « Stan » avec Dido en 2000 ?",
+"options": ["50 Cent", "Eminem", "Nas", "DMX"],
+"correct": 1,
+"note": "Un morceau narratif devenu une expression courante."
+},
+{
+"text": "Quel groupe a sorti « In the End » en 2000 ?",
+"options": ["Slipknot", "Linkin Park", "Korn", "System of a Down"],
+"correct": 1,
+"note": "Sur l'album Hybrid Theory."
+},
+{
+"text": "Quelle chanteuse a sorti « Can't Get You Out of My Head » en 2001 ?",
+"options": ["Sophie Ellis-Bextor", "Kylie Minogue", "Madonna", "Natalie Imbruglia"],
+"correct": 1,
+"note": "Un refrain hypnotique sur l'album Fever."
+},
+{
+"text": "Quel duo a chanté « Murder on the Dancefloor » en 2001 ?",
+"options": ["Sophie Ellis-Bextor", "Goldfrapp", "Moloko", "Róisín Murphy"],
+"correct": 0,
+"note": "A connu une seconde vie massive ces dernières années."
+},
+{
+"text": "Quel rappeur a sorti « In da Club » en 2003 ?",
+"options": ["The Game", "50 Cent", "Lloyd Banks", "Ja Rule"],
+"correct": 1,
+"note": "Produit par Dr. Dre et Mike Elizondo."
+},
+{
+"text": "Quel groupe américain a chanté « Seven Nation Army » ? (Piège : album)",
+"options": ["Elephant", "White Blood Cells", "Get Behind Me Satan", "Icky Thump"],
+"correct": 0,
+"note": "Sur l'album Elephant des White Stripes (2003)."
+},
+{
+"text": "Quelle chanteuse a sorti « Complicated » en 2002 ?",
+"options": ["Kelly Clarkson", "Avril Lavigne", "Vanessa Carlton", "Michelle Branch"],
+"correct": 1,
+"note": "Un hymne pop-punk du début des années 2000."
+},
+{
+"text": "Qui a chanté « Lose Yourself » en 2002 ?",
+"options": ["Eminem", "Jay-Z", "Kanye West", "Ludacris"],
+"correct": 0,
+"note": "Bande originale du film 8 Mile, Oscar de la meilleure chanson."
+},
+{
+"text": "Quel groupe a sorti « Clocks » en 2002 ?",
+"options": ["Keane", "Coldplay", "Travis", "Snow Patrol"],
+"correct": 1,
+"note": "Sur l'album A Rush of Blood to the Head."
+},
+{
+"text": "Quelle chanteuse a sorti « Since U Been Gone » en 2004 ?",
+"options": ["Pink", "Kelly Clarkson", "Ashlee Simpson", "Hilary Duff"],
+"correct": 1,
+"note": "Produit par Max Martin et Dr. Luke."
+},
+{
+"text": "Quel groupe américain a chanté « Boulevards of Broken Dreams » en 2004 ?",
+"options": ["Blink-182", "Green Day", "Sum 41", "My Chemical Romance"],
+"correct": 1,
+"note": "Sur l'album American Idiot."
+},
+{
+"text": "Quel chanteur a sorti « Yeah! » avec Lil Jon et Ludacris en 2004 ?",
+"options": ["Ne-Yo", "Usher", "Chris Brown", "Omarion"],
+"correct": 1,
+"note": "Un monument du crunk & R&B des années 2000."
+},
+{
+"text": "Quelle chanteuse a sorti « Gold Digger » avec Jamie Foxx en 2005 ?",
+"options": ["Mary J. Blige", "Kanye West", "Alicia Keys", "Ciara"],
+"correct": 1,
+"note": "Samplant Ray Charles."
+},
+{
+"text": "Quel groupe a chanté « Feel Good Inc. » en 2005 ?",
+"options": ["Blur", "Gorillaz", "LCD Soundsystem", "Franz Ferdinand"],
+"correct": 1,
+"note": "Avec De La Soul sur l'album Demon Days."
+},
+{
+"text": "Quelle chanteuse a sorti « Hips Don't Lie » ? (Piège : pays d'origine)",
+"options": ["Colombie", "Brésil", "Mexique", "Porto Rico"],
+"correct": 0,
+"note": "Shakira est colombienne."
+},
+{
+"text": "Quel groupe britannique a sorti « Chasing Cars » en 2006 ?",
+"options": ["Keane", "Snow Patrol", "Coldplay", "Editors"],
+"correct": 1,
+"note": "Rendu encore plus célèbre par Grey's Anatomy."
+},
+{
+"text": "Qui a chanté « Crazy » en 2006 ?",
+"options": ["Gnarls Barkley", "Outkast", "CeeLo Green (solo)", "Beck"],
+"correct": 0,
+"note": "Le projet de Danger Mouse et CeeLo Green."
+},
+{
+"text": "Quelle chanteuse a sorti « Bleeding Love » en 2007 ?",
+"options": ["Alexandra Burke", "Leona Lewis", "Joss Stone", "Pixie Lott"],
+"correct": 1,
+"note": "Révélée par The X Factor UK."
+},
+{
+"text": "Quel groupe français a sorti « D.A.N.C.E. » en 2007 ?",
+"options": ["Daft Punk", "Justice", "Kavinsky", " SebastiAn"],
+"correct": 1,
+"note": "Sur l'album Cross."
+},
+{
+"text": "Quel chanteur a sorti « Mercy » en 2008 ?",
+"options": ["Paolo Nutini", "Duffy", "James Morrison", "Jamie Cullum"],
+"correct": 1,
+"note": "Un énorme hit rétro-soul en Europe."
+},
+{
+"text": "Quelle chanteuse a sorti « Single Ladies » ? (Piège : album)",
+"options": ["Lemonade", "I Am... Sasha Fierce", "B'Day", "4"],
+"correct": 1,
+"note": "Sorti en 2008 sur I Am... Sasha Fierce."
+},
+{
+"text": "Quel groupe a chanté « Sex on Fire » en 2008 ?",
+"options": ["The Killers", "Kings of Leon", "Franz Ferdinand", "Razorlight"],
+"correct": 1,
+"note": "Sur l'album Only by the Night."
+},
+{
+"text": "Quel DJ français a sorti « Sexy Bitch » avec Akon en 2009 ?",
+"options": ["Martin Solveig", "David Guetta", "Bob Sinclar", "DJ Snake"],
+"correct": 1,
+"note": "Sur l'album One Love."
+},
+{
+"text": "Quelle chanteuse a sorti « Bad Romance » en 2009 ?",
+"options": ["Katy Perry", "Lady Gaga", "Rihanna", "Kesha"],
+"correct": 1,
+"note": "Sur The Fame Monster."
+},
+{
+"text": "Quel groupe américain a chanté « Tik Tok » en 2009 ? (Piège)",
+"options": ["Kesha (solo)", "Icona Pop", "Karmin", "Dev"],
+"correct": 0,
+"note": "C'est bien Kesha en solo."
+},
+{
+"text": "Quel chanteur a sorti « Fireflies » en 2009 ?",
+"options": ["Owl City", "Postal Service", "Passion Pit", "Fun."],
+"correct": 0,
+"note": "Un hit synth-pop très reconnaissable."
+},
+{
+"text": "Quelle chanteuse a sorti « Teenage Dream » en 2010 ?",
+"options": ["Rihanna", "Katy Perry", "Lady Gaga", "Selena Gomez"],
+"correct": 1,
+"note": "Album aux cinq numéros 1 au Billboard Hot 100."
+},
+{
+"text": "Quel artiste belge a sorti « Teardrops » ? Non, « Papaoutai » en 2013 ?",
+"options": ["Angèle", "Stromae", "Damso", "Roméo Elvis"],
+"correct": 1,
+"note": "Sur l'album Racine carrée."
+},
+{
+"text": "Quel groupe a chanté « We Are Young » avec Janelle Monáe en 2011 ?",
+"options": ["Foster the People", "fun.", "Walk the Moon", "Grouplove"],
+"correct": 1,
+"note": "Un hymne pop-indie du début des années 2010."
+},
+{
+"text": "Qui a chanté « Somebody That I Used to Know » en 2011 ?",
+"options": ["Gotye (feat. Kimbra)", "Foster the People", "M83", "Empire of the Sun"],
+"correct": 0,
+"note": "Un succès mondial inattendu."
+},
+{
+"text": "Quel duo a sorti « Thrift Shop » en 2012 ?",
+"options": ["LMFAO", "Macklemore & Ryan Lewis", "Twenty One Pilots", "Rae Sremmurd"],
+"correct": 1,
+"note": "Un titre hip-hop décalé avec Wanz."
+},
+{
+"text": "Quelle chanteuse a sorti « Royals » ? (Piège : pays)",
+"options": ["Australie", "Nouvelle-Zélande", "Canada", "Irlande"],
+"correct": 1,
+"note": "Lorde est néo-zélandaise."
+},
+{
+"text": "Quel groupe a chanté « Happy » en 2013 ? (Piège)",
+"options": ["Pharrell Williams (solo)", "N.E.R.D", "Maroon 5", "Outkast"],
+"correct": 0,
+"note": "Pharrell Williams en solo pour Moi, moche et méchant 2."
+},
+{
+"text": "Quel artiste a sorti « Wake Me Up » en 2013 ?",
+"options": ["Calvin Harris", "Avicii", "Kygo", "Zedd"],
+"correct": 1,
+"note": "Fusion folk-house avec Aloe Blacc."
+},
+{
+"text": "Quelle chanteuse a sorti « Blank Space » en 2014 ?",
+"options": ["Ariana Grande", "Taylor Swift", "Katy Perry", "Demi Lovato"],
+"correct": 1,
+"note": "Sur l'album 1989."
+},
+{
+"text": "Quel groupe a chanté « Lean On » en 2015 ?",
+"options": ["Major Lazer & DJ Snake (feat. MØ)", "Jack Ü", "Disclosure", "Galantis"],
+"correct": 0,
+"note": "L'un des titres les plus streamés de la décennie."
+},
+{
+"text": "Quel artiste a sorti « Hotline Bling » en 2015 ?",
+"options": ["Future", "Drake", "The Weeknd", "Travis Scott"],
+"correct": 1,
+"note": "Devenu aussi un mème mondial."
+},
+{
+"text": "Quelle chanteuse a sorti « Hello » en 2015 ?",
+"options": ["Sia", "Adele", "Florence Welch", "Lana Del Rey"],
+"correct": 1,
+"note": "Premier extrait de l'album 25."
+},
+{
+"text": "Quel groupe a chanté « Stressed Out » en 2015 ?",
+"options": ["Imagine Dragons", "Twenty One Pilots", "Fall Out Boy", "Panic! at the Disco"],
+"correct": 1,
+"note": "Sur l'album Blurryface."
+},
+{
+"text": "Quel duo a sorti « Closer » avec Halsey en 2016 ?",
+"options": ["The Chainsmokers", "ODESZA", "Honne", "Louis The Child"],
+"correct": 0,
+"note": "Un hit pop-électro massif en 2016."
+},
+{
+"text": "Quel artiste a sorti « Despacito » en 2017 ?",
+"options": ["Daddy Yankee", "Luis Fonsi (feat. Daddy Yankee)", "Maluma", "J Balvin"],
+"correct": 1,
+"note": "Le remix avec Justin Bieber a amplifié son impact mondial."
+},
+{
+"text": "Quelle chanteuse a sorti « Havana » ? (Piège : album)",
+"options": ["Camila", "Romance", "Familia", "C,XOXO"],
+"correct": 0,
+"note": "Premier album solo de Camila Cabello (2018)."
+},
+{
+"text": "Quel rappeur a sorti « God's Plan » en 2018 ?",
+"options": ["Kendrick Lamar", "Drake", "J. Cole", "Post Malone"],
+"correct": 1,
+"note": "Sur l'EP Scary Hours / Scorpion."
+},
+{
+"text": "Quelle chanteuse a sorti « Thank U, Next » en 2018 ?",
+"options": ["Selena Gomez", "Ariana Grande", "Camila Cabello", "Doja Cat"],
+"correct": 1,
+"note": "Un titre qui a battu des records dès sa sortie."
+},
+{
+"text": "Quel groupe a chanté « Sunflower » avec Swae Lee en 2018 ?",
+"options": ["Post Malone (solo)", "Post Malone & Swae Lee", "21 Savage", "Juice WRLD"],
+"correct": 1,
+"note": "Pour Spider-Man: New Generation."
+},
+{
+"text": "Quel artiste a sorti « Old Town Road » en 2019 ?",
+"options": ["Lil Nas X", "Post Malone", "Roddy Ricch", "DaBaby"],
+"correct": 0,
+"note": "Avec Billy Ray Cyrus sur le remix officiel."
+},
+{
+"text": "Quelle chanteuse a sorti « Dance Monkey » en 2019 ?",
+"options": ["Tones and I", "Ava Max", "Anne-Marie", "Mabel"],
+"correct": 0,
+"note": "Artiste australienne au succès fulgurant."
+},
+{
+"text": "Quel artiste a sorti « Rockstar » avec 21 Savage en 2017 ?",
+"options": ["Lil Uzi Vert", "Post Malone", "Ty Dolla $ign", "Gunna"],
+"correct": 1,
+"note": "Sur l'album Beerbongs & Bentleys."
+},
+{
+"text": "Quel groupe coréen a sorti « Dynamite » en 2020 ?",
+"options": ["SEVENTEEN", "BTS", "EXO", "Stray Kids"],
+"correct": 1,
+"note": "Premier titre entièrement en anglais du groupe."
+},
+{
+"text": "Quelle chanteuse a sorti « Don't Start Now » en 2019 ?",
+"options": ["Dua Lipa", "Jessie Ware", "Rina Sawayama", "Kylie Minogue"],
+"correct": 0,
+"note": "Le lancement de l'ère Future Nostalgia."
+},
+{
+"text": "Quel artiste a sorti « Watermelon Sugar » en 2019/2020 ?",
+"options": ["Niall Horan", "Harry Styles", "Louis Tomlinson", "Zayn"],
+"correct": 1,
+"note": "Sur l'album Fine Line."
+},
+{
+"text": "Quelle chanteuse a sorti « Savage Love » ? (Piège : duo)",
+"options": ["Jawsh 685 & Jason Derulo", "Clean Bandit & Demi Lovato", "Jax Jones & Mabel", "Joel Corry & MNEK"],
+"correct": 0,
+"note": "Un beat polynésien repris dans le monde entier."
+},
+{
+"text": "Quel rappeur a sorti « Rockstar Made » / « Sky » en 2020 ?",
+"options": ["Playboi Carti", "Ken Carson", "Yeat", "Lancey Foux"],
+"correct": 0,
+"note": "Sur l'album Whole Lotta Red."
+},
+{
+"text": "Quelle chanteuse a sorti « Peaches » avec Daniel Caesar et Giveon en 2021 ?",
+"options": ["Justin Bieber", "Shawn Mendes", "Khalid", "Bruno Mars"],
+"correct": 0,
+"note": "Sur l'album Justice."
+},
+{
+"text": "Quel duo a sorti « Stay » avec The Kid LAROI en 2021 ?",
+"options": ["Justin Bieber", "Marshmello", "Charlie Puth", "Lauv"],
+"correct": 0,
+"note": "Un titre hyper-rapide qui a dominé les charts."
+},
+{
+"text": "Quelle artiste a sorti «abcdefu » en 2021 ?",
+"options": ["GAYLE", "Lauren Spencer-Smith", "Måneskin", "Wet Leg"],
+"correct": 0,
+"note": "Un carton viral sur les réseaux sociaux."
+},
+{
+"text": "Quel groupe italien a remporté l'Eurovision 2021 avec « Zitti e buoni » ?",
+"options": ["Mahmood", "Måneskin", "Il Volo", "Medusa"],
+"correct": 1,
+"note": "Et a aussi percé avec « Beggin' »."
+},
+{
+"text": "Quel artiste a sorti « Running Up That Hill » ? (Piège : retour en 2022)",
+"options": ["Kate Bush", "Florence + The Machine", " Stevie Nicks", "Tori Amos"],
+"correct": 0,
+"note": "Revenu n°1 mondial grâce à Stranger Things."
+},
+{
+"text": "Quelle chanteuse a sorti « Unholy » avec Kim Petras en 2022 ?",
+"options": ["Sam Smith", "Adam Lambert", "Olly Alexander", "Calum Scott"],
+"correct": 0,
+"note": "Grammy Award du meilleur duo pop."
+},
+{
+"text": "Quel rappeur a sorti « First Class » en 2022 ?",
+"options": ["Jack Harlow", "Cordae", "Baby Keem", "Don Toliver"],
+"correct": 0,
+"note": "Samplant « Glamorous » de Fergie."
+},
+{
+"text": "Quel artiste a sorti « Calm Down » ? (Piège : remix)",
+"options": ["Rema (avec Selena Gomez)", "Wizkid", "Burna Boy", "CKay"],
+"correct": 0,
+"note": "Un immense ambassadeur de l'afrobeats."
+},
+{
+"text": "Quelle chanteuse a sorti « Kill Bill » en 2022/2023 ?",
+"options": ["SZA", "Summer Walker", "H.E.R.", "Kehlani"],
+"correct": 0,
+"note": "Sur l'album SOS."
+},
+{
+"text": "Quel artiste a sorti « Flowers » ? (Piège : pays)",
+"options": ["États-Unis", "Royaume-Uni", "Australie", "Canada"],
+"correct": 0,
+"note": "Miley Cyrus est américaine."
+},
+{
+"text": "Quel groupe a chanté « Paint The Town Red » en 2023 ?",
+"options": ["Doja Cat", "Ice Spice", "Latto", "GloRilla"],
+"correct": 0,
+"note": "Sur l'album Scarlet."
+},
+{
+"text": "Quel artiste a sorti « Greedy » en 2023 ?",
+"options": ["Tate McRae", "Madison Beer", "Zara Larsson", "Bebe Rexha"],
+"correct": 0,
+"note": "Un hit R&B-pop de fin 2023."
+},
+{
+"text": "Quel rappeur a sorti « Not Like Us » en 2024 ?",
+"options": ["Drake", "Kendrick Lamar", "Metro Boomin", "Future"],
+"correct": 1,
+"note": "Produit par Mustard, un événement culturel en 2024."
+},
+{
+"text": "Quelle chanteuse a sorti « Fortnight » avec Post Malone en 2024 ?",
+"options": ["Taylor Swift", "Billie Eilish", "Lana Del Rey", "Olivia Rodrigo"],
+"correct": 0,
+"note": "Sur l'album The Tortured Poets Department."
+},
+{
+"text": "Quel artiste a sorti « Birds of a Feather » en 2024 ?",
+"options": ["Billie Eilish", "Lord", "Clairo", "Phoebe Bridgers"],
+"correct": 0,
+"note": "Sur l'album HIT ME HARD AND SOFT."
+},
+{
+"text": "Quelle chanteuse a sorti « Good Luck, Babe! » en 2024 ?",
+"options": ["Chappell Roan", "Sabrina Carpenter", "Charli XCX", "Maisie Peters"],
+"correct": 0,
+"note": "Synth-pop théâtrale devenue un phénomène."
+},
+{
+"text": "Quel artiste a sorti « 360 » en 2024 ?",
+"options": ["Charli XCX", "Caroline Polachek", "Kim Petras", "Addison Rae"],
+"correct": 0,
+"note": "Sur l'album Brat."
+},
+{
+"text": "Quel duo français a sorti « Moi... Lolita » ? (Piège)",
+"options": ["Alizée (solo)", "Lorie", "Leslie", "Sheryfa Luna"],
+"correct": 0,
+"note": "Alizée en solo en 2000 (produit par Mylène Farmer et Laurent Boutonnat)."
+},
+{
+"text": "Quel chanteur français a sorti « Ma philosophie » en 2004 ?",
+"options": ["Amel Bent", "Vitaa", "Najoua Belyzel", "Shy'm"],
+"correct": 0,
+"note": "Un classique absolu de la chanson/R&B français."
+},
+{
+"text": "Quel groupe français a sorti « Tu m'oublieras » ? (Piège : époque)",
+"options": ["Larusso (1998)", "Zaho (2008)", "Kenza Farah (2007)", "Wallen (2004)"],
+"correct": 0,
+"note": "Larusso en 1998, très présent dans les playlists années 90/2000."
+},
+{
+"text": "Quel rappeur français a sorti « Le Coach » avec Soprano en 2010 ?",
+"options": ["Rohff", "Booba", "La Fouine", "Youssoupha"],
+"correct": 0,
+"note": "Sur l'album La Cuenta."
+},
+{
+"text": "Quel groupe français a sorti « La Tribu de Dana » en 1998 ?",
+"options": ["Manau", "Tri Yann", "Matmatah", "Soldat Louis"],
+"correct": 0,
+"note": "Rap celtique culte de la fin des années 90."
+},
+{
+"text": "Quel duo français a sorti « Balance ton quoi » ? (Piège : artiste)",
+"options": ["Angèle (solo)", "Pomme", "Suzane", "Yelle"],
+"correct": 0,
+"note": "Angèle en solo en 2019."
+},
+{
+"text": "Quel rappeur français a sorti « Basique » en 2017 ?",
+"options": ["Nekfeu", "Orelsan", "Vald", "Lomepal"],
+"correct": 1,
+"note": "Sur l'album La fête est finie."
+},
+{
+"text": "Quel artiste français a sorti « Sapés comme jamais » en 2015 ?",
+"options": ["Maître Gims", "Dadju", "Black M", "Soolking"],
+"correct": 0,
+"note": "Victoire de la chanson originale."
+},
+{
+"text": "Quel rappeur français a sorti « Coco » en 2017 ?",
+"options": ["Niska", "Ninho", "MHD", "Kaaris"],
+"correct": 0,
+"note": "Sur l'album Commando."
+},
+{
+"text": "Quel artiste français a sorti « Afro Trap Part. 3 (Champions League) » en 2016 ?",
+"options": ["MHD", "Niska", "Gradur", "Keblack"],
+"correct": 0,
+"note": "Un morceau fondateur de l'afro trap."
+},
+{
+"text": "Quel rappeur français a sorti « Tout pour la money » en 2018 ?",
+"options": ["Jul", "SCH", "Naps", "Soso Maness"],
+"correct": 0,
+"note": "Un des nombreux classiques de Jul."
+},
+{
+"text": "Quel rappeur a sorti « Bande organisée » ? (Piège : label/projet)",
+"options": ["13 Organisé", "93 Empire", "La Force", "Game Over"],
+"correct": 0,
+"note": "Projet marseillais coordonné par Jul."
+},
+{
+"text": "Quelle chanteuse française a sorti « Pookie » en 2019 ?",
+"options": ["Aya Nakamura", "Wejdene", "Ronisia", "Eva"],
+"correct": 0,
+"note": "Extrait de l'album Nakamura."
+},
+{
+"text": "Quel rappeur belge a sorti «  federal » / « Macarena » en 2017 ?",
+"options": ["Damso", "Hamza", "Isha", "Roméo Elvis"],
+"correct": 0,
+"note": "Damso sur Ipséité."
+},
+{
+"text": "Quel rappeur français a sorti « 113 fout la merde » ? (Piège : trio)",
+"options": ["Rim'K, Mokobé et AP", "Rohff, Kery James et Médine", "Booba, Ali et Mala", "JoeyStarr, Kool Shen et Nikkfurie"],
+"correct": 0,
+"note": "Le trio de Vitry-sur-Seine."
+},
+{
+"text": "Quel rappeur français a sorti « L'homme de l'ombre » / « Qu'est-ce qui te fait dire » ? (Piège)",
+"options": ["Rohff (La Fierté des nôtres)", "Sinik", "Alibi Montana", "LIM"],
+"correct": 0,
+"note": "Classique du rap français des années 2000."
+},
+{
+"text": "Quel artiste a sorti « Dernier Métro » / « C'est bientôt la fin » ? (Piège)",
+"options": ["IAM", "Sexion d'Assaut", "1995", "L'Entourage"],
+"correct": 1,
+"note": "Sexion d'Assaut avec « Avant qu'elle parte » / « Désolé »."
+},
+{
+"text": "Quel chanteur français a sorti « Respire » en 2005 ?",
+"options": ["Mickey 3D", "Bénabar", " Cali", "Raphaël"],
+"correct": 0,
+"note": "Titre engagé très marquant des années 2000."
+},
+{
+"text": "Quel rappeur a sorti « Jeune Demoiselle » en 2013 ?",
+"options": ["Lacrim", "Gradur", "Mister You", "Dosseh"],
+"correct": 0,
+"note": "Sur l'album Fauteuil."
+},
+{
+"text": "Quel artiste français a sorti « Le chant des sirènes » en 2011 ?",
+"options": ["Orelsan", "Gringe", "Disiz", "Oxmo Puccino"],
+"correct": 0,
+"note": "Son deuxième album studio."
+}
+{
+"text": "Quel duo de la French Touch a sorti l'album culte « Moon Safari » en 1998 ?",
+"options": ["Daft Punk", "Air", "Justice", "Cassius"],
+"correct": 1,
+"note": "Nicolas Godin et Jean-Benoît Dunckel, avec « Sexy Boy » et « Kelly Watch the Stars »."
+},
+{
+"text": "Quel titre de DJ Mehdi sorti en 2006 est devenu un hymne électro-rap ?",
+"options": ["Signature", "I Am Somebody", "Lucky Boy", "Pocket Piano"],
+"correct": 0,
+"note": "Extrait de l'album Lucky Boy, avec son beat nerveux et sa basse lourde."
+},
+{
+"text": "Quel album de David Guetta a lancé son virage EDM mondial en 2009 ?",
+"options": ["Pop Life", "One Love", "Nothing but the Beat", "Listen"],
+"correct": 1,
+"note": "Porté par « Sexy Bitch », « Memories » et « When Love Takes Over »."
+},
+{
+"text": "Quel morceau de Daft Punk repose sur un sample de « Cola Bottle Baby » d'Edwin Birdsong ?",
+"options": ["Da Funk", "Harder, Better, Faster, Stronger", "One More Time", "Around the World"],
+"correct": 1,
+"note": "Un travail de découpe rythmique devenu culte sur Discovery (2001)."
+},
+{
+"text": "Quel label fondé par Pedro Winter a incarné la seconde vague French Touch ?",
+"options": ["Crydamoure", "Roulé", "Ed Banger Records", " Kitsuné"],
+"correct": 2,
+"note": "Maison de Justice, SebastiAn, Mr. Oizo, Cassius et DJ Mehdi."
+},
+{
+"text": "Quel titre de Cassius (Philippe Zdar & Boombass) sample « You Showed Me » ?",
+"options": ["Feeling for You", "1999", "I <3 U So", "Tooptoop"],
+"correct": 0,
+"note": "Un classique house filtré de 1999."
+},
+{
+"text": "Avec quel chanteur David Guetta a-t-il signé « Titanium » en 2011 ?",
+"options": ["Akon", "Sia", "Chris Willis", " Usher"],
+"correct": 1,
+"note": "Initialement prévu pour Mary J. Blige, c'est la démo de Sia qui a été gardée."
+},
+{
+"text": "Quel duo a produit « Signatune » (Thomas Bangalter remix) pour DJ Mehdi ?",
+"options": ["Justice", "Daft Punk", "Cassius", "Birdy Nam Nam"],
+"correct": 1,
+"note": "Un croisement mémorable entre le groove de DJ Mehdi et l'esthétique Roulé."
+},
+{
+"text": "Quel morceau de Justice a relancé le rock-électro saturé en 2007 ?",
+"options": ["Stress", "D.A.N.C.E.", "Genesis", "Phantom Pt. II"],
+"correct": 2,
+"note": "Ouverture explosive de l'album Cross."
+},
+{
+"text": "Quel tube de David Guetta en 2005 sample « Love Is Gone » ? (Piège : chanteur)",
+"options": ["Chris Willis", "Kid Cudi", "Ne-Yo", "Sam Martin"],
+"correct": 0,
+"note": "Chris Willis a posé sa voix sur de nombreux hits de Guetta des années 2000."
+},
+{
+"text": "Quel morceau de Modjo a dominé les charts européens en 2000 ?",
+"options": ["Music Sounds Better with You", "Lady (Hear Me Tonight)", "Call on Me", "So Much to Say"],
+"correct": 1,
+"note": "Romain Tranchart et Yann Destagnol, sur un sample de Chic."
+},
+{
+"text": "Quel projet commun ont formé DJ Mehdi et Riton ?",
+"options": ["Carte Blanche", "Club Cheval", "Bromance", "Pony Pony Run Run"],
+"correct": 0,
+"note": "Un EP aux rythmiques UK garage, house et R&B."
+},
+{
+"text": "Quel titre de Bob Sinclar s'appuie sur le sample de « Gypsy Woman » ?",
+"options": ["World, Hold On", "Love Generation", "Rock This Party", "Gym Tonic"],
+"correct": 0,
+"note": "Un des hymnes house les plus diffusés au monde."
+},
+{
+"text": "Quel morceau de Mr. Oizo (Quentin Dupieux) a fait danser une peluche jaune en 1999 ?",
+"options": ["Positif", "Flat Beat", "Analog Worms Attack", "Ham"],
+"correct": 1,
+"note": "Une rythmique minimale et saccadée devenue iconique."
+},
+{
+"text": "Quel titre de David Guetta et Kelly Rowland a marqué l'été 2009 ?",
+"options": ["When Love Takes Over", "Gettin' Over You", "Commander", "Acapella"],
+"correct": 0,
+"note": "Un pont piano-house ultra-efficace."
+},
+{
+"text": "Quel label de Thomas Bangalter a sorti « Music Sounds Better with You » de Stardust ?",
+"options": ["Ed Banger", "Roulé", "Virgin", "F Communications"],
+"correct": 1,
+"note": "Stardust réunissait Thomas Bangalter, Alan Braxe et Benjamin Diamond."
+},
+{
+"text": "Quel morceau d'Alan Braxe et Fred Falke incarne la French Touch filtrée ?",
+"options": ["Intro", "Music Sounds Better with You", "Aerodynamic", "Waters of Nazareth"],
+"correct": 0,
+"note": "Sorti en 2000 sur Vulture."
+},
+{
+"text": "Quel titre de DJ Mehdi est un hommage au rap américain des années 90-2000 ?",
+"options": ["I Am Somebody", "D.A.N.C.E.", "One More Time", "Titanium"],
+"correct": 0,
+"note": "Une production boom-bap/électro très représentative de son éclectisme."
+},
+{
+"text": "Quel groupe de Versailles a fait rayonner l'indie-pop/French Touch avec « 1901 » ?",
+"options": ["Phoenix", "Tahiti 80", "M83", "Télépopmusik"],
+"correct": 0,
+"note": "Sur l'album Wolfgang Amadeus Phoenix (2009)."
+},
+{
+"text": "Quel titre de Martin Solveig joue avec le rythme disco-house en 2010 ?",
+"options": ["Hello", "Rejection", "Rocking Music", "C'est la vie"],
+"correct": 0,
+"note": "Avec Dragonette, un classique des clubs et radios."
+},
+{
+"text": "Quel titre de Daft Punk a une rythmique breakbeat/funk très marquée sur Homework ?",
+"options": ["Rollin' & Scratchin'", "Revolution 909", "Da Funk", "High Life"],
+"correct": 2,
+"note": "Un synthé acid-funk culte de 1995."
+},
+{
+"text": "Avec quel rappeur David Guetta a-t-il sorti « Hey Mama » en 2015 ?",
+"options": ["Nicki Minaj & Afrojack", "Pitbull", "Flo Rida", "50 Cent"],
+"correct": 0,
+"note": "Un mélange dancehall, trap et électro-pop."
+},
+{
+"text": "Quel duo de DJs français a fait danser avec « Breathe » en 2001 ?",
+"options": ["Télépopmusik", "Justice", "Daft Punk", "Kavinsky"],
+"correct": 0,
+"note": "Une ambiance downtempo/trip-hop très présente en France."
+},
+{
+"text": "Quel artiste a signé « Nightcall », rendu célèbre par le film Drive ?",
+"options": ["Kavinsky", "SebastiAn", "Breakbot", "Gesaffelstein"],
+"correct": 0,
+"note": "Synthwave française produite avec Guy-Manuel de Homem-Christo."
+},
+{
+"text": "Quel morceau de Breakbot incarne le revival nu-disco / funk français ?",
+"options": ["Baby I'm Yours", "Stress", "Pursuit", "Midnight City"],
+"correct": 0,
+"note": "Avec Irfane, un groove souple et solaire."
+},
+{
+"text": "Quel producteur français est célèbre pour sa techno sombre et métallique ?",
+"options": ["Gesaffelstein", "Bob Sinclar", "Dimitri from Paris", " Etienne de Crécy"],
+"correct": 0,
+"note": "Aussi collaborateur de Kanye West et The Weeknd."
+},
+{
+"text": "Quel DJ français a sorti l'album « Pansoul » en 2000 ?",
+"options": ["Motorbass", "Cassius", "Alex Gopher", "Laurent Garnier"],
+"correct": 0,
+"note": "Philippe Zdar et Étienne de Crécy, pierre angulaire de la French Touch."
+},
+{
+"text": "Quel morceau de David Guetta en 2010 repose sur un vocal de Kid Cudi ?",
+"options": ["Memories", "She Wolf", "Play Hard", "Bad"],
+"correct": 0,
+"note": "Un hit électro-pop aux accents hip-hop."
+},
+{
+"text": "Quel titre de DJ Snake a marqué la scène trap/bass française en 2013 ?",
+"options": ["Turn Down for What", "Get Low", "Lean On", "Taki Taki"],
+"correct": 0,
+"note": "Avec Lil Jon, un choc rythmique mondial."
+},
+{
+"text": "Quel album de Daft Punk en 2013 a mis en avant de vrais musiciens (Nile Rodgers, Omar Hakim) ?",
+"options": ["Human After All", "Discovery", "Random Access Memories", "Homework"],
+"correct": 2,
+"note": "Porté par « Get Lucky » et « Instant Crush »."
+},
+{
+"text": "Quel titre de Justice en 2016 change de tempo vers un groove disco-funk ?",
+"options": ["Safe and Sound", "DVNO", "Waters of Nazareth", "Civilization"],
+"correct": 0,
+"note": "Premier extrait de l'album Woman."
+},
+{
+"text": "Quel DJ pionnier français est surnommé le « parrain » de la scène électro ?",
+"options": ["Laurent Garnier", "David Guetta", "Martin Solveig", "DJ Mehdi"],
+"correct": 0,
+"note": "Auteur du classique « Crispy Bacon »."
+},
+{
+"text": "Quel titre de David Guetta et Usher en 2012 a dominé les clubs ?",
+"options": ["Without You", "Titanium", "Play Hard", "Turn Me On"],
+"correct": 0,
+"note": "Sur l'album Nothing but the Beat."
+},
+{
+"text": "Quel morceau de SebastiAn est connu pour son montage ultra-haché et agressif ?",
+"options": ["Ross Ross Ross", "Embody", "Walkman", "Love in Motion"],
+"correct": 2,
+"note": "Figure majeure de l'écurie Ed Banger."
+},
+{
+"text": "Quel titre d'Étienne de Crécy symbolise la French Touch visuelle et house ?",
+"options": ["Prix Choc", "Discovery", "Music Sounds Better with You", "Love Generation"],
+"correct": 0,
+"note": "Sur l'album Tempovision (2000)."
+},
+{
+"text": "Avec quel rappeur français DJ Mehdi a-t-il particulièrement collaboré dans les années 90-2000 ?",
+"options": ["113 / Rohff / Kery James", "PNL", "Jul", "Damso"],
+"correct": 0,
+"note": "Il a produit de nombreux titres majeurs du rap hexagonal (dont le 113)."
+},
+{
+"text": "Quel morceau de Cassius en 2016 réunit Mike D et Philippe Zdar ?",
+"options": ["Action", "I <3 U So", "Feeling for You", "Go Up"],
+"correct": 3,
+"note": "Avec Cat Power et Pharrell Williams sur l'album Ibeyi/Ibiza? Non, Ibeyi est sur l'album."
+},
+{
+"text": "Quel titre de David Guetta en 2020 a relancé l'eurodance années 90 en club ?",
+"options": ["Titanium", "I'm Good (Blue)", "Memories", "Sexy Bitch"],
+"correct": 1,
+"note": "Avec Bebe Rexha (2022), reprenant « Blue (Da Ba Dee) »."
+},
+{
+"text": "Quel morceau de Daft Punk repose sur une boucle de batterie très sèche de 1997 ?",
+"options": ["Revolution 909", "Veridis Quo", "Something About Us", "Face to Face"],
+"correct": 0,
+"note": "Un clin d'œil direct à la boîte à rythmes Roland TR-909."
+},
+{
+"text": "Quel label cofondé par Guy-Manuel de Homem-Christo et Éric Chédeville a sorti « Music Sounds Better with You » ?",
+"options": ["Roulé", "Ed Banger", "Because", "Elektra"],
+"correct": 0,
+"note": "Le label de Guy-Manuel de Homem-Christo."
+},
+{
+"text": "Quel morceau de M83 a marqué l'électro-pop française en 2011 ?",
+"options": ["Midnight City", "D.A.N.C.E.", "Maniac", "Uprising"],
+"correct": 0,
+"note": "Anthony Gonzalez, avec son solo de saxophone final."
+},
+{
+"text": "Quel titre de David Guetta en 2002 a lancé ses soirées « F*** Me I'm Famous » ?",
+"options": ["Just a Little More Love", "Love Don't Let Me Go", "The World Is Mine", "Love Is Gone"],
+"correct": 1,
+"note": "Un classique house vocal du début des années 2000."
+},
+{
+"text": "Quel DJ français a sorti « Lady » avec Modjo ? (Piège : duo)",
+"options": ["Romain Tranchart & Yann Destagnol", "Thomas & Guy-Manuel", "Xavier & Gaspard", "Mehdi & Riton"],
+"correct": 0,
+"note": "Modjo était un duo."
+},
+{
+"text": "Quel morceau de DJ Mehdi est célèbre pour son clip tourné en plan-séquence / énergie brute ?",
+"options": ["Signature", "Around the World", "One More Time", "Titanium"],
+"correct": 0,
+"note": "Un emblème des soirées électro-rap parisiennes."
+},
+{
+"text": "Quel style rythmique caractérise le mieux « D.A.N.C.E. » de Justice ?",
+"options": ["Electro-pop / disco bondissant", "Dubstep lent", "Ambient planant", "Hardcore 200 BPM"],
+"correct": 0,
+"note": "Un hommage assumé à la pop et au disco."
+},
+{
+"text": "Quel morceau de David Guetta et Akon a été un hit mondial en 2009 ?",
+"options": ["Sexy Bitch", "Turn Me On", "Play Hard", "Lovers on the Sun"],
+"correct": 0,
+"note": "Numéro 1 dans de nombreux pays."
+},
+{
+"text": "Quel titre de Dimitri from Paris illustre la French Touch orientée disco/lounge ?",
+"options": ["Sacrebleu", "Stress", "Pursuit", "Get Low"],
+"correct": 0,
+"note": "Un incontournable des compilations chics des années 90."
+},
+{
+"text": "Quel morceau de Daft Punk est un hommage direct au R&B lent et aux synthés analogiques ?",
+"options": ["Something About Us", "Rollin' & Scratchin'", "Indo Silver Club", "Teachers"],
+"correct": 0,
+"note": "Extrait de Discovery."
+},
+{
+"text": "Quel titre de Justice en 2024 a marqué leur retour avec Tame Impala ?",
+"options": ["Neverender", "Genesis", "DVNO", "Audio, Video, Disco"],
+"correct": 0,
+"note": "Un mélange psychédélique et électro sur l'album Hyperdrama."
+},
+{
+"text": "Quel morceau de David Guetta en 2007 sample « Simple Minds » ?",
+"options": ["Love Is Gone", "Baby When the Light", "Delirious", "Tomorrow Can Wait"],
+"correct": 0,
+"note": "Version club et radio très jouées."
+},
+{
+"text": "Quel artiste a produit « Tonton du Bled » pour le 113 ?",
+"options": ["DJ Mehdi", "David Guetta", "Martin Solveig", "Bob Sinclar"],
+"correct": 0,
+"note": "Un classique absolu du rap français (1999) au groove imparable."
+},
+{
+"text": "Quel titre de Fred Falke & Alan Braxe est un classique de la French Touch ?",
+"options": ["Intro", "Titanium", "Levels", "Animals"],
+"correct": 0,
+"note": "Boucles filtrées et basse ronde."
+},
+{
+"text": "Quel morceau de David Guetta et Sia en 2014 a eu un clip très viral avec Maddie Ziegler ?",
+"options": ["She Wolf", "Bang My Head", "Titanium", "Flames"],
+"correct": 2,
+"note": "« Chandelier » est de Sia seule, « Titanium » est avec Guetta (clip différent)."
+},
+{
+"text": "Quel titre de Riton & Kah-Lo illustre l'héritage club/garage proche de l'univers de DJ Mehdi ?",
+"options": ["Rinse & Repeat", "One More Time", "Reload", "Levels"],
+"correct": 0,
+"note": "Rythmique saccadée et refrains percutants."
+},
+{
+"text": "Quel duo français a sorti « We Are Your Friends » avec Justice ?",
+"options": ["Simian", "Air", "Phoenix", "Daft Punk"],
+"correct": 0,
+"note": "Le remix de Justice a propulsé le morceau dans le monde entier."
+},
+{
+"text": "Quel morceau de David Guetta en 2011 est un hymne festivalier avec Ne-Yo et Akon ?",
+"options": ["Play Hard", "Without You", "Turn Me On", "Where Them Girls At"],
+"correct": 3,
+"note": "Avec Nicki Minaj et Flo Rida."
+},
+{
+"text": "Quel album live de Daft Punk en 2007 a redéfini les shows électro ?",
+"options": ["Alive 2007", "Alive 1997", "Musique Vol. 1", "Daft Club"],
+"correct": 0,
+"note": "Mashups millimétrés dans une pyramide lumineuse."
+},
+{
+"text": "Quel morceau de Kavinsky a été coproduit avec SebastiAn ?",
+"options": ["Testarossa Autodrive", "Nightcall", "Odd Look", "Roadgame"],
+"correct": 0,
+"note": "Un des premiers titres phares de l'esthétique rétro-électro."
+},
+{
+"text": "Quel morceau de Bob Sinclar en 2005 s'appuie sur un sample de « Chérie d'Amour » ?",
+"options": ["Love Generation", "World, Hold On", "Sound of Freedom", "Together"],
+"correct": 0,
+"note": "Avec Gary Pine."
+},
+{
+"text": "Quel DJ français a sorti « Music Sounds Better with You » avec Thomas Bangalter et Alan Braxe ?",
+"options": ["Benjamin Diamond", "Cassius", "Mr. Oizo", "Breakbot"],
+"correct": 0,
+"note": "Au chant sur ce titre de Stardust."
+},
+{
+"text": "Quel titre de David Guetta en 2018 a marqué un virage future-rave ?",
+"options": ["Say My Name", "Flames", "Titanium", "Sexy Bitch"],
+"correct": 0,
+"note": "Avec Bebe Rexha et J Balvin."
+},
+{
+"text": "Quel morceau de DJ Mehdi sur « Lucky Boy » met en avant l'énergie hip-hop ?",
+"options": ["I Am Somebody", "Aerodynamic", "Strobe", "Scary Monsters"],
+"correct": 0,
+"note": "Un pont naturel entre les clubs et le rap."
+},
+{
+"text": "Quel groupe de French Touch a sorti « Digital Love » en 2001 ?",
+"options": ["Daft Punk", "Air", "Justice", "Cassius"],
+"correct": 0,
+"note": "Sur l'album Discovery."
+},
+{
+"text": "Quel titre de Martin Solveig en 2008 a été un hit club français ?",
+"options": ["C'est la vie", "Hello", "Intoxicated", "All Stars"],
+"correct": 0,
+"note": "Un groove house très accessible."
+},
+{
+"text": "Quel morceau de David Guetta et Emeli Sandé en 2012 a marqué les esprits ?",
+"options": ["What I Did for Love", "Titanium", "She Wolf", "Bad"],
+"correct": 0,
+"note": "Sur l'album Listen (2014) en réalité."
+},
+{
+"text": "Quel titre de Justice est célèbre pour son clip très controversé en 2008 ?",
+"options": ["Stress", "D.A.N.C.E.", "DVNO", "On'n'On"],
+"correct": 0,
+"note": "Réalisé par Romain Gavras."
+},
+{
+"text": "Quel morceau de Mr. Oizo en 2012 associe rythme minimal et humour ?",
+"options": ["Stade 2", "Flat Beat", "Positif", "Machins choses"],
+"correct": 0,
+"note": "Avec Gaspard Augé."
+},
+{
+"text": "Quel titre de David Guetta en 2010 a été un énorme succès avec Nicki Minaj ?",
+"options": ["Turn Me On", "Titanium", "Hey Mama", "Where Them Girls At"],
+"correct": 0,
+"note": "Sur Nothing but the Beat."
+},
+{
+"text": "Quel artiste de la French Touch a sorti « Cherry Blossom Girl » en 2004 ?",
+"options": ["Air", "Daft Punk", "Phoenix", "Cassius"],
+"correct": 0,
+"note": "Extrait de Talkie Walkie."
+},
+{
+"text": "Quel morceau de DJ Snake & Dillon Francis a fait vibrer les festivals en 2014 ?",
+"options": ["Get Low", "Turn Down for What", "Magenta Riddim", "Propaganda"],
+"correct": 0,
+"note": "Moombahton / trap ultra-dansant."
+},
+{
+"text": "Quel morceau de Daft Punk en 1997 est construit autour d'une répétition hypnotique ?",
+"options": ["Around the World", "Da Funk", "Fresh", "Burnin'"],
+"correct": 0,
+"note": "144 répétitions du titre."
+},
+{
+"text": "Quel morceau de David Guetta en 2006 est un duo avec Chris Willis ?",
+"options": ["Love Don't Let Me Go (Walking Away)", "Memories", "Titanium", "Flames"],
+"correct": 0,
+"note": "Mashup avec Tocadisco devenu culte."
+},
+{
+"text": "Quel label a sorti le premier EP de Justice en 2003 ?",
+"options": ["Viking / Ed Banger", "Roulé", "Defected", "Spinnin'"],
+"correct": 0,
+"note": "Leur remix de « Simian - We Are Your Friends » a tout déclenché."
+},
+{
+"text": "Quel morceau de Cassius en 2006 a marqué la house française ?",
+"options": ["Tooptoop", "Feeling for You", "1999", "Action"],
+"correct": 0,
+"note": "Extrait de 15 Again."
+},
+{
+"text": "Quel morceau de David Guetta en 2015 a été un hit avec Robin Schulz ?",
+"options": ["Shed a Light", "Titanium", "Bad", "Sun Goes Down"],
+"correct": 0,
+"note": "Mélodie pop-house très efficace."
+},
+{
+"text": "Quel morceau de DJ Mehdi est associé à l'énergie du label Ed Banger ?",
+"options": ["Pocket Piano", "Signature", "Strobe", "Levels"],
+"correct": 1,
+"note": "« Signature » reste l'un de ses titres les plus emblématiques."
+},
+{
+"text": "Quel morceau de Daft Punk en 2001 utilise un vocoder sur une ballade électro ?",
+"options": ["Something About Us", "Harder, Better, Faster, Stronger", "Crescendolls", "High Life"],
+"correct": 0,
+"note": "Un final doux sur Discovery."
+},
+{
+"text": "Quel morceau de David Guetta et Morten a lancé le mouvement Future Rave ?",
+"options": ["Never Be Alone", "Titanium", "Memories", "Love Is Gone"],
+"correct": 0,
+"note": "Une techno mélodique taillée pour les grandes scènes."
+},
+{
+"text": "Quel groupe français a sorti « Lisztomania » en 2009 ?",
+"options": ["Phoenix", "Air", "Justice", "M83"],
+"correct": 0,
+"note": "Un des refrains indie-pop les plus reconnaissables des années 2000."
+},
+{
+"text": "Quel morceau de Breakbot en 2012 a consolidé son identité funk/électro ?",
+"options": ["By Your Side", "Stress", "One More Time", "Titanium"],
+"correct": 0,
+"note": "Extrait de l'album By Your Side."
+},
+{
+"text": "Quel titre de David Guetta en 2004 a été un succès avec JD Davis ?",
+"options": ["The World Is Mine", "Titanium", "Play Hard", "Hey Mama"],
+"correct": 0,
+"note": "Un classique house des années 2000."
+},
+{
+"text": "Quel morceau de Daft Punk en 2005 est un titre rock-électro minimaliste ?",
+"options": ["Robot Rock", "One More Time", "Da Funk", "Get Lucky"],
+"correct": 0,
+"note": "Basé sur un sample de Breakwater."
+},
+{
+"text": "Quel morceau de Justice en 2011 donne son nom à leur deuxième album ?",
+"options": ["Audio, Video, Disco", "Cross", "Woman", "Hyperdrama"],
+"correct": 0,
+"note": "Un son plus rock 70s et cuivré."
+},
+{
+"text": "Quel morceau de DJ Snake en 2016 a cartonné avec Justin Bieber ?",
+"options": ["Let Me Love You", "Turn Down for What", "Magenta Riddim", "Disco Maghreb"],
+"correct": 0,
+"note": "Un succès planétaire aux tempos pop-électro."
+},
+{
+"text": "Quel titre de David Guetta en 2014 a été un hit avec Showtek ?",
+"options": ["Bad", "Titanium", "Memories", "Sexy Bitch"],
+"correct": 0,
+"note": "Avec Vassy au chant."
+},
+{
+"text": "Quel morceau de Bob Sinclar en 2006 est un duo avec Cutee B ?",
+"options": ["Rock This Party", "Love Generation", "World, Hold On", "I Feel for You"],
+"correct": 0,
+"note": "Avec Dollarman et Big Ali."
+},
+{
+"text": "Quel morceau de Laurent Garnier est un classique absolu de la techno française ?",
+"options": ["The Man with the Red Face", "Music Sounds Better with You", "Love Generation", "D.A.N.C.E."],
+"correct": 0,
+"note": "Célèbre pour son final au saxophone."
+},
+{
+"text": "Quel morceau de Daft Punk en 2013 réunit Pharrell Williams et Nile Rodgers ?",
+"options": ["Get Lucky", "Lose Yourself to Dance", "Giorgio by Moroder", "Doin' it Right"],
+"correct": 0,
+"note": "Un groove disco-funk intemporel."
+},
+{
+"text": "Quel morceau de David Guetta en 2012 a été un titre avec Sia sur « Nothing but the Beat » ?",
+"options": ["She Wolf (Falling to Pieces)", "Titanium", "Flames", "Bang My Head"],
+"correct": 0,
+"note": "Une montée en puissance très marquée."
+},
+{
+"text": "Quel titre de Cassius en 1999 est un hommage à la fin du millénaire ?",
+"options": ["1999", "Feeling for You", "I <3 U So", "Action"],
+"correct": 0,
+"note": "Sur l'album 1999."
+},
+{
+"text": "Quel morceau de Gesaffelstein en 2013 incarne l'électro sombre française ?",
+"options": ["Pursuit", "Baby I'm Yours", "Love Generation", "Hello"],
+"correct": 0,
+"note": "Sur l'album Aleph."
+},
+{
+"text": "Quel morceau de David Guetta en 2008 a été un hit avec Tara McDonald ?",
+"options": ["Delirious", "Titanium", "Memories", "Play Hard"],
+"correct": 0,
+"note": "Un titre house vocal très joué en club."
+},
+{
+"text": "Quel morceau de DJ Mehdi est souvent cité pour son pont entre rap FR et électro ?",
+"options": ["Signature", "Around the World", "One More Time", "Titanium"],
+"correct": 0,
+"note": "Un classique de la culture club française."
+},
+{
+"text": "Quel morceau de Daft Punk en 2000 est un hymne euphorique à la fête ?",
+"options": ["One More Time", "Technologic", "Human After All", "Teachers"],
+"correct": 0,
+"note": "Avec Romanthony au chant."
+},
+{
+"text": "Quel morceau de David Guetta en 2018 est un duo avec Sia ?",
+"options": ["Flames", "Titanium", "She Wolf", "Bad"],
+"correct": 0,
+"note": "Une production pop-électro lumineuse."
+},
+{
+"text": "Quel morceau de Justice en 2007 a une rythmique très martiale sur Cross ?",
+"options": ["Phantom", "D.A.N.C.E.", "DVNO", "Valentine"],
+"correct": 0,
+"note": "Décliné en plusieurs parties sur l'album."
+},
+{
+"text": "Quel morceau de Martin Solveig en 2015 a été un hit avec GTA ?",
+"options": ["Intoxicated", "Hello", "Rejection", "Rocking Music"],
+"correct": 0,
+"note": "Une basse house très rebondissante."
+},
+{
+"text": "Quel morceau de David Guetta en 2011 a été un hit avec Chris Brown et Lil Wayne ?",
+"options": ["I Can Only Imagine", "Titanium", "Without You", "Memories"],
+"correct": 0,
+"note": "Sur l'album Nothing but the Beat."
+},
+{
+"text": "Quel morceau de Breakbot est connu pour son clip animé coloré ?",
+"options": ["Baby I'm Yours", "Stress", "Pursuit", "Midnight City"],
+"correct": 0,
+"note": "Réalisé par Irina Dakeva."
+},
+{
+"text": "Quel morceau de Daft Punk en 1997 est construit autour d'un sample de Barry Manilow ?",
+"options": ["Superheroes", "High Fidelity", "Indo Silver Club", "Rollin' & Scratchin'"],
+"correct": 2,
+"note": "« Indo Silver Club » sample « Hot Shot » de Karen Young."
+},
+{
+"text": "Quel morceau de David Guetta en 2023 a été un hit avec Anne-Marie et Coi Leray ?",
+"options": ["Baby Don't Hurt Me", "Titanium", "Memories", "Sexy Bitch"],
+"correct": 0,
+"note": "Un clin d'œil dance à « What Is Love »."
+}
+{
+"text": "Quel artiste a sorti l'album « Confessions » en 2004 ?",
+"options": ["Usher", "Ne-Yo", "Chris Brown", "T-Pain"],
+"correct": 0,
+"note": "Un monument du R&B avec « Yeah! » et « Burn »."
+},
+{
+"text": "Qui chante « Umbrella » en duo avec Jay-Z en 2007 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Ciara"],
+"correct": 1,
+"note": "Extrait de l'album Good Girl Gone Bad."
+},
+{
+"text": "Quel rappeur français a sorti l'album « Nèg' Marron » avec Jacky ?",
+"options": ["Rohff", "113", "Sefyu", "Mokobé"],
+"correct": 1,
+"note": "Un classique du rap hexagonal des années 2000."
+},
+{
+"text": "Quel morceau de Timbaland et Nelly Furtado a dominé 2006 ?",
+"options": ["Promiscuous", "Maneater", "Say It Right", "All Good Things"],
+"correct": 0,
+"note": "Un duo R&B/pop ultra-efficace."
+},
+{
+"text": "Quel artiste a sorti « So Sick » en 2006 ?",
+"options": ["Mario", "Ne-Yo", "Omarion", "Tank"],
+"correct": 1,
+"note": "Un des titres emblématiques du R&B mélodique."
+},
+{
+"text": "Quel groupe américain a sorti « Crazy in Love » en 2003 ? (Piège)",
+"options": ["Destiny's Child", "Beyoncé feat. Jay-Z", "TLC", "En Vogue"],
+"correct": 1,
+"note": "Premier single solo de Beyoncé sur Dangerously in Love."
+},
+{
+"text": "Quel rappeur de Chicago a sorti « Graduation » en 2007 ?",
+"options": ["Common", "Kanye West", "Lupe Fiasco", "Chance the Rapper"],
+"correct": 1,
+"note": "Avec « Stronger » et « Flashing Lights »."
+},
+{
+"text": "Quelle chanteuse française a sorti « Je veux te voir » en 2006 ?",
+"options": ["Vitaa", "Sheryfa Luna", "Amel Bent", "Leslie"],
+"correct": 0,
+"note": "Avec Pascal Obispo sur l'album À fleur de toi."
+},
+{
+"text": "Quel morceau de Chris Brown en 2005 a lancé sa carrière ?",
+"options": ["Forever", "Run It!", "With You", "Kiss Kiss"],
+"correct": 1,
+"note": "Produit par Scott Storch."
+},
+{
+"text": "Quel duo R&B/hip-hop a chanté « Dilemma » en 2002 ?",
+"options": ["Nelly & Kelly Rowland", "Ja Rule & Ashanti", "Fat Joe & Remy Ma", "50 Cent & Olivia"],
+"correct": 0,
+"note": "Numéro 1 mondial de l'été 2002."
+},
+{
+"text": "Quel rappeur a sorti « Get Rich or Die Tryin' » en 2003 ?",
+"options": ["The Game", "50 Cent", "Lloyd Banks", "Ja Rule"],
+"correct": 1,
+"note": "Porté par « In da Club » et « 21 Questions »."
+},
+{
+"text": "Quelle chanteuse a sorti « Fallin' » en 2001 ?",
+"options": ["Mary J. Blige", "Alicia Keys", "Keyshia Cole", "India.Arie"],
+"correct": 1,
+"note": "Premier album Songs in A Minor."
+},
+{
+"text": "Quel rappeur français est à l'origine du classique « La Fièvre » (2004) ?",
+"options": ["Rohff", "Sinik", "Booba", "Kery James"],
+"correct": 0,
+"note": "Extrait de La Fierté des nôtres."
+},
+{
+"text": "Quel morceau de Justin Timberlake en 2006 a été produit par Timbaland ?",
+"options": ["Cry Me a River", "SexyBack", "Mirrors", "Suit & Tie"],
+"correct": 1,
+"note": "Sur l'album FutureSex/LoveSounds."
+},
+{
+"text": "Quel artiste a sorti « No One » en 2007 ?",
+"options": ["Alicia Keys", "Rihanna", "Beyoncé", "Leona Lewis"],
+"correct": 0,
+"note": "Extrait de As I Am."
+},
+{
+"text": "Quel rappeur américain a sorti « Take Care » en 2011 ?",
+"options": ["J. Cole", "Drake", "Kendrick Lamar", "Future"],
+"correct": 1,
+"note": "Un album pivot entre rap et R&B alternatif."
+},
+{
+"text": "Quel duo français a sorti « À l'envers à l'endroit » ? (Piège : titre de rap FR)",
+"options": ["Nessbeal", "Kool Shen", "Rohff", "Sniper"],
+"correct": 0,
+"note": "Sur l'album NE2S."
+},
+{
+"text": "Quelle chanteuse a sorti « Halo » en 2008 ?",
+"options": ["Rihanna", "Beyoncé", "Adele", "Katy Perry"],
+"correct": 1,
+"note": "Sur l'album I Am... Sasha Fierce."
+},
+{
+"text": "Quel rappeur a sorti « good kid, m.A.A.d city » en 2012 ?",
+"options": ["Kendrick Lamar", "Schoolboy Q", "Joey Bada$$", "A$AP Rocky"],
+"correct": 0,
+"note": "Un classique moderne du rap de Compton."
+},
+{
+"text": "Quel artiste a sorti « Blinding Lights » en 2019 ?",
+"options": ["Bruno Mars", "The Weeknd", "Post Malone", "Khalid"],
+"correct": 1,
+"note": "Inspiré des synthés des années 80, record de longévité."
+},
+{
+"text": "Quel rappeur français a sorti l'album « IP block » / « Futur » en 2012 ?",
+"options": ["La Fouine", "Booba", "Kaaris", "Dosseh"],
+"correct": 1,
+"note": "Futur (2012) a marqué un tournant sonore en France."
+},
+{
+"text": "Quel duo a sorti « Uptown Funk » en 2014 ?",
+"options": ["Mark Ronson & Bruno Mars", "Calvin Harris & Pharrell", "Daft Punk & Kanye", "Robin Schulz & Lilly"],
+"correct": 0,
+"note": "Hommage funk/soul aux années 80."
+},
+{
+"text": "Quelle chanteuse R&B a sorti « Ctrl » en 2017 ?",
+"options": ["H.E.R.", "SZA", "Jhené Aiko", "Summer Walker"],
+"correct": 1,
+"note": "Avec « The Weekend » et « Love Galore »."
+},
+{
+"text": "Quel rappeur américain a sorti « Astroworld » en 2018 ?",
+"options": ["Travis Scott", "Playboi Carti", "Don Toliver", "Lil Uzi Vert"],
+"correct": 0,
+"note": "Porté par « SICKO MODE »."
+},
+{
+"text": "Quel artiste français a sorti « Tout oublier » avec Angèle en 2018 ?",
+"options": ["Stromae", "Orelsan", "Nekfeu", "Lomepal"],
+"correct": 0,
+"note": "Sur l'album Racine carrée (2013) pour Stromae, clip en 2018."
+},
+{
+"text": "Quelle chanteuse a sorti « Bad Guy » en 2019 ?",
+"options": ["Dua Lipa", "Billie Eilish", "Olivia Rodrigo", "Ariana Grande"],
+"correct": 1,
+"note": "Produit par Finneas."
+},
+{
+"text": "Quel rappeur a sorti « 2014 Forest Hills Drive » ?",
+"options": ["J. Cole", "Big Sean", "Ty Dolla $ign", "YG"],
+"correct": 0,
+"note": "Un album sans aucun featuring."
+},
+{
+"text": "Quel artiste a sorti « Leave the Door Open » avec Silk Sonic en 2021 ?",
+"options": ["Bruno Mars & Anderson .Paak", "The Weeknd & Metro Boomin", "Frank Ocean & Tyler", "Daniel Caesar & Giveon"],
+"correct": 0,
+"note": "Un retour soul/R&B 70s salué aux Grammy Awards."
+},
+{
+"text": "Quel rappeur français a sorti « Feu » en 2015 ?",
+"options": ["Nekfeu", "Alpha Wann", " Vald", "Freeze Corleone"],
+"correct": 0,
+"note": "Victoire de la musique de l'album de musiques urbaines."
+},
+{
+"text": "Quelle chanteuse a sorti « thank u, next » en 2019 ?",
+"options": ["Ariana Grande", "Selena Gomez", "Camila Cabello", "Doja Cat"],
+"correct": 0,
+"note": "Un hit pop/R&B qui a battu des records de streaming."
+},
+{
+"text": "Quel artiste a sorti « Channel Orange » en 2012 ?",
+"options": ["Frank Ocean", "Miguel", "Blood Orange", "Steve Lacy"],
+"correct": 0,
+"note": "Avec « Thinkin Bout You » et « Pyramids »."
+},
+{
+"text": "Quel rappeur français est connu pour la série « Destin » / « M.A.N » ?",
+"options": ["Ninho", "Niska", "SCH", "Koba LaD"],
+"correct": 0,
+"note": "Record de certifications en France."
+},
+{
+"text": "Quelle chanteuse britannique a sorti « Levitating » en 2020 ?",
+"options": ["Jessie Ware", "Dua Lipa", "Charli XCX", "Raye"],
+"correct": 1,
+"note": "Sur l'album Future Nostalgia."
+},
+{
+"text": "Quel rappeur d'Atlanta a sorti « DS2 » en 2015 ?",
+"options": ["Future", "Young Thug", "Gunna", "21 Savage"],
+"correct": 0,
+"note": "Dirty Sprite 2, pierre angulaire de la trap moderne."
+},
+{
+"text": "Quelle artiste a sorti « Say So » en 2020 ?",
+"options": ["Doja Cat", "Megan Thee Stallion", "Cardi B", "Lizzo"],
+"correct": 0,
+"note": "Sur l'album Hot Pink."
+},
+{
+"text": "Quel rappeur marseillais a sorti « A7 » en 2015 ?",
+"options": ["SCH", "Jul", "Soso Maness", "Alonzo"],
+"correct": 0,
+"note": "Porté par « Champs-Élysées » et « Gomorra »."
+},
+{
+"text": "Quel artiste a sorti « As It Was » en 2022 ?",
+"options": ["Harry Styles", "Shawn Mendes", "Troye Sivan", "Niall Horan"],
+"correct": 0,
+"note": "Extrait de Harry's House."
+},
+{
+"text": "Quel rappeur américain a sorti « Flower Boy » en 2017 ?",
+"options": ["Tyler, The Creator", "Earl Sweatshirt", "Vince Staples", "Kid Cudi"],
+"correct": 0,
+"note": "Un virage néo-soul / jazz-rap."
+},
+{
+"text": "Quelle chanteuse a sorti « Espresso » en 2024 ?",
+"options": ["Sabrina Carpenter", "Chappell Roan", "Tate McRae", "Addison Rae"],
+"correct": 0,
+"note": "Un des tubes pop majeurs de 2024."
+},
+{
+"text": "Quel rappeur français a sorti « Ipséité » en 2017 ?",
+"options": ["Damso", "Hamza", "Kalash Criminel", "Sofiane"],
+"correct": 0,
+"note": "Porté par « Θ. Μosaïque Solitaire » et « Macarena »."
+},
+{
+"text": "Quel duo a sorti « Royals » en 2013 ?",
+"options": ["Lorde", "Florence + The Machine", "Banks", " Lana Del Rey"],
+"correct": 0,
+"note": "Révélation pop alternative à 16 ans."
+},
+{
+"text": "Quel rappeur a sorti « Call Me If You Get Lost » en 2021 ?",
+"options": ["Tyler, The Creator", "A$AP Rocky", "Pusha T", "Freddie Gibbs"],
+"correct": 0,
+"note": "Grammy du meilleur album rap."
+},
+{
+"text": "Quelle artiste a sorti « Drivers License » en 2021 ?",
+"options": ["Olivia Rodrigo", "Clairo", "Phoebe Bridgers", " Gracie Abrams"],
+"correct": 0,
+"note": "Premier single de l'album SOUR."
+},
+{
+"text": "Quel rappeur belge a sorti « 1994 » / « Sincèrement » ?",
+"options": ["Hamza", "Isha", "Caballero", "Roméo Elvis"],
+"correct": 0,
+"note": "Figure majeure du rap/R&B francophone."
+},
+{
+"text": "Quel artiste a sorti « Watermelon Sugar » en 2019 ?",
+"options": ["Harry Styles", "Charlie Puth", "Zayn", "Liam Payne"],
+"correct": 0,
+"note": "Grammy de la meilleure prestation pop solo."
+},
+{
+"text": "Quel rappeur américain a sorti « Savage Mode II » avec 21 Savage en 2020 ?",
+"options": ["Metro Boomin", "Mike WiLL Made-It", "Pierre Bourne", "Tay Keith"],
+"correct": 0,
+"note": "Production sombre et percutante."
+},
+{
+"text": "Quelle chanteuse a sorti « Formation » en 2016 ?",
+"options": ["Beyoncé", "Solange", "Janelle Monáe", "Kehlani"],
+"correct": 0,
+"note": "Sur l'album Lemonade."
+},
+{
+"text": "Quel rappeur français a sorti « Les Étoiles vagabondes » en 2019 ?",
+"options": ["Nekfeu", "Alpha Wann", "Médine", " Youssoupha"],
+"correct": 0,
+"note": "Double album avec expansion."
+},
+{
+"text": "Quel artiste a sorti « Stay » avec The Kid LAROI en 2021 ?",
+"options": ["Justin Bieber", "Post Malone", "Ed Sheeran", "Lauv"],
+"correct": 0,
+"note": "Un hit pop-rap massif."
+},
+{
+"text": "Quel rappeur a sorti « Heroes & Villains » en 2022 ?",
+"options": ["Metro Boomin", "DJ Khaled", "Mustard", " Murda Beatz"],
+"correct": 0,
+"note": "Album collaboratif bourré de hits."
+},
+{
+"text": "Quelle chanteuse a sorti « We Belong Together » en 2005 ?",
+"options": ["Mariah Carey", "Toni Braxton", "Ashanti", "Monica"],
+"correct": 0,
+"note": "Sur l'album The Emancipation of Mimi."
+},
+{
+"text": "Quel rappeur a sorti « Goldigger » / « Gold Digger » en 2005 ?",
+"options": ["Kanye West", "Jay-Z", "Ludacris", "T.I."],
+"correct": 0,
+"note": "Avec Jamie Foxx, samplant Ray Charles."
+},
+{
+"text": "Quel artiste a sorti « Senorita » en 2019 ?",
+"options": ["Shawn Mendes & Camila Cabello", "Zayn & Taylor Swift", "Justin Bieber & Ariana", "Charlie Puth & Selena"],
+"correct": 0,
+"note": "Duo latino-pop estival."
+},
+{
+"text": "Quel rappeur français a sorti « Commando » en 2017 ?",
+"options": ["Niska", "Ninho", "Gradur", "MHD"],
+"correct": 0,
+"note": "Avec « Réseaux »."
+},
+{
+"text": "Quel groupe britannique a sorti « Viva La Vida » en 2008 ?",
+"options": ["Coldplay", "Keane", "Snow Patrol", "Muse"],
+"correct": 0,
+"note": "Sur l'album Viva la Vida or Death and All His Friends."
+},
+{
+"text": "Quel artiste a sorti « Circles » en 2019 ?",
+"options": ["Post Malone", "Juice WRLD", " Trippie Redd", "Lil Peep"],
+"correct": 0,
+"note": "Sur l'album Hollywood's Bleeding."
+},
+{
+"text": "Quel rappeur a sorti « Damn. » en 2017 ?",
+"options": ["Kendrick Lamar", "Jay Rock", "Ab-Soul", "Earl Sweatshirt"],
+"correct": 0,
+"note": "Prix Pulitzer de la musique."
+},
+{
+"text": "Quelle chanteuse a sorti « Rolling in the Deep » en 2010 ?",
+"options": ["Adele", "Florence Welch", " Duffy", "Paloma Faith"],
+"correct": 0,
+"note": "Sur l'album 21."
+},
+{
+"text": "Quel rappeur français a sorti « JVLIVS » en 2018 ?",
+"options": ["SCH", "Lacrim", " Sofiane", "Rémy"],
+"correct": 0,
+"note": "Trilogie très marquante du rap français."
+},
+{
+"text": "Quel artiste a sorti « Rockstar » en 2017 ?",
+"options": ["Post Malone feat. 21 Savage", "Drake feat. Future", " Travis Scott feat. Quavo", "Lil Baby feat. Gunna"],
+"correct": 0,
+"note": "Numéro 1 dans de nombreux pays."
+},
+{
+"text": "Quelle chanteuse a sorti « Call Me Maybe » en 2012 ?",
+"options": ["Carly Rae Jepsen", "Katy Perry", "Kesha", " Demi Lovato"],
+"correct": 0,
+"note": "Un des refrains pop les plus contagieux des années 2010."
+},
+{
+"text": "Quel rappeur a sorti « My Turn » en 2020 ?",
+"options": ["Lil Baby", "DaBaby", "Rod Wave", "Moneybagg Yo"],
+"correct": 0,
+"note": "Avec « Emotionally Scarred » et « Yes Indeed »."
+},
+{
+"text": "Quel artiste a sorti « Cruel Summer » en 2019 (explosé en 2023) ?",
+"options": ["Taylor Swift", "Katy Perry", "Lorde", "Halsey"],
+"correct": 0,
+"note": "Extrait de Lover."
+},
+{
+"text": "Quel rappeur français a sorti « La Vie est belle » / « C'est la base » ?",
+"options": ["Ninho", "Soolking", "Rim'K", "Soprano"],
+"correct": 0,
+"note": "Album Destin (2019)."
+},
+{
+"text": "Quel groupe a sorti « Radioactive » en 2012 ?",
+"options": ["Imagine Dragons", "OneRepublic", "Bastille", "Twenty One Pilots"],
+"correct": 0,
+"note": "Sur l'album Night Visions."
+},
+{
+"text": "Quel artiste a sorti « Lucid Dreams » en 2018 ?",
+"options": ["Juice WRLD", "XXXTentacion", "Ski Mask", "Lil Skies"],
+"correct": 0,
+"note": "Samplant « Shape of My Heart » de Sting."
+},
+{
+"text": "Quelle chanteuse a sorti « Poker Face » en 2008 ?",
+"options": ["Lady Gaga", "Rihanna", "Kesha", "Gwen Stefani"],
+"correct": 0,
+"note": "Sur l'album The Fame."
+},
+{
+"text": "Quel rappeur a sorti « Utopia » en 2023 ?",
+"options": ["Travis Scott", "Kendrick Lamar", "Drake", "Yeat"],
+"correct": 0,
+"note": "Quatrième album studio."
+},
+{
+"text": "Quel artiste a sorti « Flowers » en 2023 ?",
+"options": ["Miley Cyrus", "Selena Gomez", "Pink", "Kelly Clarkson"],
+"correct": 0,
+"note": "Sur l'album Endless Summer Vacation."
+},
+{
+"text": "Quel rappeur français a sorti « QALF » en 2020 ?",
+"options": ["Damso", "Naps", "Freeze Corleone", "Zola"],
+"correct": 0,
+"note": "Avec « 911 » et « Morose »."
+},
+{
+"text": "Quel artiste a sorti « Happier Than Ever » en 2021 ?",
+"options": ["Billie Eilish", "Lordes", "Mitski", "Clairo"],
+"correct": 0,
+"note": "Deuxième album studio."
+},
+{
+"text": "Quel rappeur a sorti « Mr. Morale & the Big Steppers » en 2022 ?",
+"options": ["Kendrick Lamar", "J. Cole", "Baby Keem", "Nas"],
+"correct": 0,
+"note": "Double album introspectif."
+},
+{
+"text": "Quelle chanteuse a sorti « Good 4 U » en 2021 ?",
+"options": ["Olivia Rodrigo", "Avril Lavigne", "Hayley Williams", "Conan Gray"],
+"correct": 0,
+"note": "Pop-punk moderne."
+},
+{
+"text": "Quel rappeur français a sorti « LMF » en 2020 ?",
+"options": ["Freeze Corleone", "Alpha Wann", "Kaaris", " Lacrim"],
+"correct": 0,
+"note": "La Menace Fantôme."
+},
+{
+"text": "Quel artiste a sorti « Die With A Smile » en 2024 ?",
+"options": ["Lady Gaga & Bruno Mars", "The Weeknd & Ariana", "Dua Lipa & Elton", "Ed Sheeran & Camila"],
+"correct": 0,
+"note": "Duo soul/pop planétaire."
+},
+{
+"text": "Quel rappeur a sorti « For All the Dogs » en 2023 ?",
+"options": ["Drake", "21 Savage", "Offset", "Quavo"],
+"correct": 0,
+"note": "Avec « First Person Shooter »."
+},
+{
+"text": "Quelle chanteuse a sorti « Vampire » en 2023 ?",
+"options": ["Olivia Rodrigo", "Demi Lovato", "Sia", "Kelly Clarkson"],
+"correct": 0,
+"note": "Premier extrait de GUTS."
+},
+{
+"text": "Quel rappeur français a sorti « Don Dada » en 2019 ?",
+"options": ["Alpha Wann", "Nekfeu", "Deen Burbigo", "Sneazzy"],
+"correct": 0,
+"note": "Une Menace Fantôme."
+},
+{
+"text": "Quel artiste a sorti « Anti-Hero » en 2022 ?",
+"options": ["Taylor Swift", "Carly Rae Jepsen", "Kacey Musgraves", " Phoebe Bridgers"],
+"correct": 0,
+"note": "Sur l'album Midnights."
+},
+{
+"text": "Quel rappeur a sorti « Chromakopia » en 2024 ?",
+"options": ["Tyler, The Creator", "Donald Glover", " Vince Staples", "Kendrick Lamar"],
+"correct": 0,
+"note": "Cinquième album majeur sous son nom."
+},
+{
+"text": "Quelle chanteuse a sorti « Houdini » en 2023 ?",
+"options": ["Dua Lipa", "Kate Bush", "Kylie Minogue", "Róisín Murphy"],
+"correct": 0,
+"note": "Extrait de Radical Optimism."
+},
+{
+"text": "Quel rappeur français a sorti « Carré » / « 777 » ?",
+"options": ["Booba", "Gazo", "Tiakola", " SDM"],
+"correct": 0,
+"note": "Gazo a notamment marqué la drill en France."
+},
+{
+"text": "Quel artiste a sorti « Snooze » en 2023 ?",
+"options": ["SZA", "Summer Walker", "Victoria Monét", "Tyla"],
+"correct": 0,
+"note": "Sur l'album SOS."
+},
+{
+"text": "Quel rappeur a sorti « 2093 » en 2024 ?",
+"options": ["Yeat", "Ken Carson", "Destroy Lonely", "Lancey Foux"],
+"correct": 0,
+"note": "Esthétique rage/futuriste."
+},
+{
+"text": "Quelle chanteuse a sorti « Water » en 2023 ?",
+"options": ["Tyla", "Ayra Starr", "Tems", "Amaarae"],
+"correct": 0,
+"note": "Amapiano / R&B sud-africain."
+},
+{
+"text": "Quel artiste a sorti « Mélo » en 2023 ?",
+"options": ["Tiakola", "Franglish", "Tayc", "Dadju"],
+"correct": 0,
+"note": "Référence R&B / afro-urbain en France."
+},
+{
+"text": "Quel rappeur a sorti « GNX » en 2024 ?",
+"options": ["Kendrick Lamar", "Schoolboy Q", "Jay Rock", "Dom Kennedy"],
+"correct": 0,
+"note": "Album West Coast."
+},
+{
+"text": "Quelle chanteuse a sorti « Birds of a Feather » en 2024 ?",
+"options": ["Billie Eilish", "Laufey", "Clairo", "FKA twigs"],
+"correct": 0,
+"note": "Sur HIT ME HARD AND SOFT."
+},
+{
+"text": "Quel rappeur français a sorti « La Melodie » / « KMT » ?",
+"options": ["Gazo", "SDM", "ZKR", "Kerchak"],
+"correct": 0,
+"note": "Avec « KMT » en featuring avec Tiakola."
+},
+{
+"text": "Quel artiste a sorti « APT. » en 2024 ?",
+"options": ["ROSÉ & Bruno Mars", "Jennie & The Weeknd", "Lisa & Rosalía", "Jisoo & Zayn"],
+"correct": 0,
+"note": "Pop mondiale."
+},
+{
+"text": "Quel rappeur a sorti « Liens du 100 » en 2023 ?",
+"options": ["SDM", "Ninho", "PLK", "Koba LaD"],
+"correct": 0,
+"note": "Avec « Bolide allemand »."
+},
+{
+"text": "Quelle chanteuse a sorti « Texas Hold 'Em » en 2024 ?",
+"options": ["Beyoncé", "Kacey Musgraves", "Shania Twain", "Dolly Parton"],
+"correct": 0,
+"note": "Sur Cowboy Carter."
+},
+{
+"text": "Quel rappeur a sorti « 20/20 Experience » en 2013 ? (Piège : pop/R&B)",
+"options": ["Justin Timberlake", "Pharrell", "Usher", "Chris Brown"],
+"correct": 0,
+"note": "Avec « Mirrors » et « Suit & Tie »."
+},
+{
+"text": "Quel artiste a sorti « Latch » en 2013 ?",
+"options": ["Disclosure feat. Sam Smith", "Rudimental", "Clean Bandit", " Gorgon City"],
+"correct": 0,
+"note": "UK garage / pop-soul."
+},
+{
+"text": "Quel rappeur français a sorti « Enfant lune » en 2023 ?",
+"options": ["Gringe", "Orelsan", "Lomepal", "Disiz"],
+"correct": 0,
+"note": "Sur l'album « L'au-delà » / projets solo."
+},
+{
+"text": "Quel artiste a sorti « Starboy » en 2016 ?",
+"options": ["The Weeknd feat. Daft Punk", "Drake", "Future", "Travis Scott"],
+"correct": 0,
+"note": "Collaboration iconique."
+},
+{
+"text": "Quelle chanteuse a sorti « Rehab » en 2006 ?",
+"options": ["Amy Winehouse", "Adele", "Lily Allen", " Joss Stone"],
+"correct": 0,
+"note": "Sur Back to Black."
+},
+{
+"text": "Quel rappeur a sorti « N.I. » / « Ni Dieu ni Maître » ?",
+"options": ["Rohff", "Lacrim", "Sefyu", "Dosseh"],
+"correct": 0,
+"note": "Classique du rap FR."
+},
+{
+"text": "Quel artiste a sorti « Someone Like You » en 2011 ?",
+"options": ["Adele", "Emeli Sandé", "Jessie J", "Birdy"],
+"correct": 0,
+"note": "Ballade piano-voix."
+},
+{
+"text": "Quel rappeur a sorti « Sicko Mode » en 2018 ?",
+"options": ["Travis Scott", "Drake", "Offset", "Lil Uzi Vert"],
+"correct": 0,
+"note": "Changements de beats multiples."
+}
 ]
