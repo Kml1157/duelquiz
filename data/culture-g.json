@@ -34,541 +34,541 @@
 "options": ["Le gallium", "Le mercure", "L’étain", "Le zinc"],
 "correct": 1,
 "note": "Le mercure (Hg), longtemps utilisé dans les thermomètres."
-,
+},
 {
 "text": "Combien de cœurs possède une pieuvre ?",
 "options": ["1", "2", "3", "4"],
 "correct": 2,
 "note": "Deux pour les branchies et un pour le reste du corps."
-,
+},
 {
 "text": "Quelle langue est la plus parlée au monde en nombre de locuteurs natifs ?",
 "options": ["Anglais", "Espagnol", "Mandarin", "Hindi"],
 "correct": 2,
 "note": "Le chinois mandarin arrive largement en tête."
-,
+},
 {
 "text": "En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ?",
 "options": ["1965", "1969", "1971", "1974"],
 "correct": 1,
 "note": "Neil Armstrong, le 21 juillet 1969 (mission Apollo 11)."
-,
+},
 {
 "text": "Quel est l’élément chimique représenté par le symbole « O » ?",
 "options": ["Or", "Oxygène", "Osmium", "Ozone"],
 "correct": 1,
 "note": "L’or, c’est Au !"
-,
+},
 {
 "text": "De quel pays vient la pizza Margherita ?",
 "options": ["France", "États-Unis", "Italie", "Espagne"],
 "correct": 2,
 "note": "Inventée à Naples en 1889."
-,
+},
 {
 "text": "Quel animal est le plus rapide sur terre ?",
 "options": ["Le lion", "Le guépard", "L’antilope", "Le lévrier"],
 "correct": 1,
 "note": "Il peut atteindre environ 110 km/h en pointe."
-,
+},
 {
 "text": "Quel est le nom du plus long os du corps humain ?",
 "options": ["Le tibia", "Le fémur", "L’humérus", "Le radius"],
 "correct": 1,
 "note": "Situé dans la cuisse."
-,
+},
 {
 "text": "Combien de dents possède un adulte en général ?",
 "options": ["28", "30", "32", "36"],
 "correct": 2,
 "note": "En comptant les 4 dents de sagesse."
-,
+},
 {
 "text": "Quel gaz les plantes absorbent-elles principalement pour la photosynthèse ?",
 "options": ["Oxygène", "Azote", "Dioxyde de carbone (CO2)", "Hydrogène"],
 "correct": 2,
 "note": "Et elles rejettent du dioxygène."
-,
+},
 {
 "text": "Quel est le symbole chimique de l’or ?",
 "options": ["Or", "Ag", "Au", "Fe"],
 "correct": 2,
 "note": "Du latin « aurum »."
-,
+},
 {
 "text": "En quelle année a eu lieu la prise de la Bastille ?",
 "options": ["1789", "1792", "1804", "1776"],
 "correct": 0,
 "note": "Le 14 juillet 1789, début de la Révolution française."
-,
+},
 {
 "text": "Qui a écrit « Les Misérables » ?",
 "options": ["Émile Zola", "Victor Hugo", "Alexandre Dumas", "Honoré de Balzac"],
 "correct": 1,
 "note": "Publié en 1862."
-,
+},
 {
 "text": "Quel est l’élément chimique représenté par le symbole « Fe » ?",
 "options": ["Fluor", "Fer", "Francium", "Fermium"],
 "correct": 1,
 "note": "Essentiel pour transporter l’oxygène dans le sang."
-,
+},
 {
 "text": "Combien de secondes y a-t-il dans une heure ?",
 "options": ["600", "1800", "3600", "4200"],
 "correct": 2,
 "note": "60 minutes × 60 secondes = 3600."
-,
+},
 {
 "text": "Quel peintre a coupé une partie de son oreille ?",
 "options": ["Claude Monet", "Pablo Picasso", "Vincent van Gogh", "Salvador Dalí"],
 "correct": 2,
 "note": "En décembre 1888 à Arles."
-,
+},
 {
 "text": "Quelle planète est la plus proche du Soleil ?",
 "options": ["Vénus", "Mercure", "Mars", "Terre"],
 "correct": 1,
 "note": "Mais Vénus est la plus chaude à cause de son effet de serre !"
-,
+},
 {
 "text": "Quel est le nom du satellite naturel de la Terre ?",
 "options": ["Phobos", "Titan", "La Lune", "Europe"],
 "correct": 2,
 "note": "À environ 384 400 km de nous."
-,
+},
 {
 "text": "Qui a formulé la théorie de la relativité ?",
 "options": ["Isaac Newton", "Albert Einstein", "Galilée", "Stephen Hawking"],
 "correct": 1,
 "note": "Et la célèbre formule $E = mc^2$."
-,
+},
 {
 "text": "Quel est le plus petit os du corps humain ?",
 "options": ["Le marteau", "L’enclume", "L’étrier", "Le coccyx"],
 "correct": 2,
 "note": "Situé dans l’oreille interne."
-,
+},
 {
 "text": "Combien de couleurs composent traditionnellement l’arc-en-ciel ?",
 "options": ["5", "6", "7", "8"],
 "correct": 2,
 "note": "Rouge, orange, jaune, vert, bleu, indigo, violet."
-,
+},
 {
 "text": "Quel organe humain pompe le sang dans tout le corps ?",
 "options": ["Les poumons", "Le foie", "Le cœur", "Les reins"],
 "correct": 2,
 "note": "Il bat environ 100 000 fois par jour."
-,
+},
 {
 "text": "En quelle année le mur de Berlin est-il tombé ?",
 "options": ["1987", "1989", "1991", "1993"],
 "correct": 1,
 "note": "Le 9 novembre 1989."
-,
+},
 {
 "text": "Quel écrivain a créé le personnage de Sherlock Holmes ?",
 "options": ["Agatha Christie", "Arthur Conan Doyle", "Jules Verne", "Edgar Allan Poe"],
 "correct": 1,
 "note": "Au 221B Baker Street à Londres."
-,
+},
 {
 "text": "Quelle vitamine est synthétisée par la peau grâce au soleil ?",
 "options": ["Vitamine A", "Vitamine C", "Vitamine D", "Vitamine K"],
 "correct": 2,
 "note": "Essentielle pour la fixation du calcium."
-,
+},
 {
 "text": "Quel animal est le symbole de la paix ?",
 "options": ["L’aigle", "La colombe", "Le cygne", "La cigogne"],
 "correct": 1,
 "note": "Avec un rameau d’olivier dans le bec."
-,
+},
 {
 "text": "Combien de joueurs y a-t-il dans une équipe de basket sur le terrain ?",
 "options": ["4", "5", "6", "7"],
 "correct": 1,
 "note": "5 contre 5 sur le parquet."
-,
+},
 {
 "text": "Quelle est la langue officielle du Brésil ?",
 "options": ["Espagnol", "Portugais", "Brésilien", "Italien"],
 "correct": 1,
 "note": "Piège classique : ce n’est pas l’espagnol !"
-,
+},
 {
 "text": "Qui a inventé le téléphone (officiellement breveté en 1876) ?",
 "options": ["Thomas Edison", "Alexander Graham Bell", "Nikola Tesla", "Guglielmo Marconi"],
 "correct": 1,
 "note": "En 1876."
-,
+},
 {
 "text": "Quel est le plus grand océan du monde ?",
 "options": ["Atlantique", "Indien", "Pacifique", "Arctique"],
 "correct": 2,
 "note": "Il couvre près d’un tiers de la surface terrestre."
-,
+},
 {
 "text": "De quel arbre provient le liège des bouchons de vin ?",
 "options": ["Le sapin", "Le chêne-liège", "Le bouleau", "L’eucalyptus"],
 "correct": 1,
 "note": "Principalement au Portugal et en Espagne."
-,
+},
 {
 "text": "Quel est le point d’ébullition de l’eau au niveau de la mer ?",
 "options": ["90 °C", "100 °C", "110 °C", "120 °C"],
 "correct": 1,
 "note": "En altitude, l’eau bout à une température plus basse."
-,
+},
 {
 "text": "Combien de touches compte un piano classique ?",
 "options": ["76", "82", "88", "96"],
 "correct": 2,
 "note": "52 touches blanches et 36 touches noires."
-,
+},
 {
 "text": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
 "options": ["Royaume-Uni", "France", "Italie", "Espagne"],
 "correct": 1,
 "note": "Inaugurée à New York en 1886."
-,
+},
 {
 "text": "Quel est le nom du dieu grec des mers et des océans ?",
 "options": ["Zeus", "Hadès", "Poséidon", "Apollon"],
 "correct": 2,
 "note": "Son équivalent romain est Neptune."
-,
+},
 {
 "text": "Quelle unité mesure l’intensité du courant électrique ?",
 "options": ["Volt", "Watt", "Ampère", "Ohm"],
 "correct": 2,
 "note": "Le volt mesure la tension, le watt la puissance."
-,
+},
 {
 "text": "Quel animal ne peut pas sauter ?",
 "options": ["Le rhinocéros", "L’éléphant", "L’hippopotame", "La girafe"],
 "correct": 1,
 "note": "C’est le seul mammifère terrestre qui ne peut pas décoller ses 4 pattes."
-,
+},
 {
 "text": "Combien de paires de chromosomes possède l’être humain ?",
 "options": ["21", "22", "23", "24"],
 "correct": 2,
 "note": "Soit 46 chromosomes au total."
-,
+},
 {
 "text": "Quel monument se trouve sur l’Acropole d’Athènes ?",
 "options": ["Le Colisée", "Le Parthénon", "Le Panthéon", "La Tour de Pise"],
 "correct": 1,
 "note": "Dédié à la déesse Athéna."
-,
+},
 {
 "text": "Qui a composé « Les Quatre Saisons » ?",
 "options": ["Mozart", "Beethoven", "Antonio Vivaldi", "Jean-Sébastien Bach"],
 "correct": 2,
 "note": "Un chef-d’œuvre baroque de 1725."
-,
+},
 {
 "text": "Quel est le nom de l’acide présent naturellement dans le citron ?",
 "options": ["Acide acétique", "Acide citrique", "Acide lactique", "Acide sulfurique"],
 "correct": 1,
 "note": "L’acide acétique se trouve dans le vinaigre."
-,
+},
 {
 "text": "Combien de faces possède un cube ?",
 "options": ["4", "6", "8", "12"],
 "correct": 1,
 "note": "8 sommets et 12 arêtes."
-,
+},
 {
 "text": "Quel est le groupe sanguin surnommé « donneur universel » ?",
 "options": ["AB+", "O+", "O-", "A-"],
 "correct": 2,
 "note": "Pour les globules rouges, O négatif peut être donné à tout le monde."
-,
+},
 {
 "text": "En quelle année a coulé le Titanic ?",
 "options": ["1908", "1912", "1915", "1920"],
 "correct": 1,
 "note": "Dans la nuit du 14 au 15 avril 1912."
-,
+},
 {
 "text": "Quel est le plus grand désert chaud du monde ?",
 "options": ["Gobi", "Kalahari", "Sahara", "Arabie"],
 "correct": 2,
 "note": "Piège : le plus grand désert absolu est l’Antarctique (désert froid) !"
-,
+},
 {
 "text": "Quel écrivain a rédigé « Le Petit Prince » ?",
 "options": ["Antoine de Saint-Exupéry", "Albert Camus", "Marcel Pagnol", "Jean de La Fontaine"],
 "correct": 0,
 "note": "Publié en 1943 à New York."
-,
+},
 {
 "text": "Quel métal donne sa couleur rouge au sang humain ?",
 "options": ["Le cuivre", "Le fer", "Le zinc", "Le magnésium"],
 "correct": 1,
 "note": "Présent dans l’hémoglobine."
-,
+},
 {
 "text": "Quelle est la racine carrée de 144 ?",
 "options": ["11", "12", "13", "14"],
 "correct": 1,
 "note": "$12 \times 12 = 144$."
-,
+},
 {
 "text": "Quel est le nom du cri du cerf pendant la période de reproduction ?",
 "options": ["Le mugissement", "Le brame", "Le hennissement", "Le feulement"],
 "correct": 1,
 "note": "On l’entend surtout à l’automne."
-,
+},
 {
 "text": "Combien de côtés a un octogone ?",
 "options": ["6", "7", "8", "9"],
 "correct": 2,
 "note": "Comme les panneaux STOP !"
-,
+},
 {
 "text": "Quelle est la monnaie officielle du Japon ?",
 "options": ["Le yuan", "Le won", "Le yen", "Le baht"],
 "correct": 2,
 "note": "Le yuan est chinois, le won est coréen."
-,
+},
 {
 "text": "Quel scientifique est célèbre pour sa loi sur la gravitation et la légende de la pomme ?",
 "options": ["Galilée", "Isaac Newton", "Blaise Pascal", "Johannes Kepler"],
 "correct": 1,
 "note": "Au XVIIe siècle."
-,
+},
 {
 "text": "Quel est l’ingrédient de base du guacamole ?",
 "options": ["La courgette", "L’avocat", "Le concombre", "Le poivron vert"],
 "correct": 1,
 "note": "Spécialité mexicaine."
-,
+},
 {
 "text": "Combien d’années composent un siècle ?",
 "options": ["10", "50", "100", "1000"],
 "correct": 2,
 "note": "1000 ans = un millénaire."
-,
+},
 {
 "text": "Quel est le nom de la galaxie dans laquelle se trouve notre système solaire ?",
 "options": ["Andromède", "La Voie lactée", "La galaxie du Sombrero", "Orion"],
 "correct": 1,
 "note": "Elle contient plus de 100 milliards d’étoiles."
-,
+},
 {
 "text": "Quel animal produit le lait utilisé pour la vraie mozzarella di bufala ?",
 "options": ["La vache", "La bufflonne", "La chèvre", "La brebis"],
 "correct": 1,
 "note": "Originaire du sud de l’Italie."
-,
+},
 {
 "text": "En quelle année la Seconde Guerre mondiale s’est-elle terminée ?",
 "options": ["1943", "1944", "1945", "1946"],
 "correct": 2,
 "note": "En mai en Europe, en septembre en Asie."
-,
+},
 {
 "text": "Quel peintre espagnol est l’un des fondateurs du cubisme ?",
 "options": ["Salvador Dalí", "Pablo Picasso", "Francisco Goya", "Joan Miró"],
 "correct": 1,
 "note": "Avec Georges Braque."
-,
+},
 {
 "text": "Combien de minutes y a-t-il dans une journée entière ?",
 "options": ["1200", "1440", "1680", "2400"],
 "correct": 1,
 "note": "24 × 60 = 1440 minutes."
-,
+},
 {
 "text": "Quel est le nom de l’étude des insectes ?",
 "options": ["Ornithologie", "Entomologie", "Ichtyologie", "Herpétologie"],
 "correct": 1,
 "note": "L’ornithologie étudie les oiseaux."
-,
+},
 {
 "text": "De quel pays est originaire le célèbre fromage Gouda ?",
 "options": ["Belgique", "Suisse", "Pays-Bas", "Danemark"],
 "correct": 2,
 "note": "Du nom de la ville néerlandaise de Gouda."
-,
+},
 {
 "text": "Quel est le nom du premier homme à avoir voyagé dans l’espace en 1961 ?",
 "options": ["Neil Armstrong", "Youri Gagarine", "Buzz Aldrin", "Alan Shepard"],
 "correct": 1,
 "note": "À bord du vaisseau soviétique Vostok 1."
-,
+},
 {
 "text": "Combien de cases possède un échiquier ?",
 "options": ["32", "48", "64", "81"],
 "correct": 2,
 "note": "8 × 8 = 64 cases."
-,
+},
 {
 "text": "Quelle plante est principalement mangée par le panda géant ?",
 "options": ["L’eucalyptus", "Le bambou", "Le roseau", "La fougère"],
 "correct": 1,
 "note": "Il peut en consommer jusqu’à 15 kg par jour."
-,
+},
 {
 "text": "Quel est le symbole chimique du sodium ?",
 "options": ["So", "Sd", "Na", "Sn"],
 "correct": 2,
 "note": "Du latin « natrium »."
-,
+},
 {
 "text": "Quelle est la langue officielle de l’Égypte ?",
 "options": ["Égyptien", "Arabe", "Français", "Anglais"],
 "correct": 1,
 "note": "L’arabe égyptien est largement parlé."
-,
+},
 {
 "text": "Quel organe humain produit l’insuline ?",
 "options": ["Le foie", "Le pancréas", "La rate", "L’estomac"],
 "correct": 1,
 "note": "Indispensable pour réguler la glycémie."
-,
+},
 {
 "text": "Combien de zéros y a-t-il dans un milliard ?",
 "options": ["6", "9", "12", "15"],
 "correct": 1,
 "note": "1 000 000 000 ($10^9$)."
-,
+},
 {
 "text": "Qui a peint « La Nuit étoilée » ?",
 "options": ["Vincent van Gogh", "Claude Monet", "Edvard Munch", "Gustav Klimt"],
 "correct": 0,
 "note": "Peinte en 1889 à Saint-Rémy-de-Provence."
-,
+},
 {
 "text": "Quel animal dort généralement debout ?",
 "options": ["Le chien", "Le cheval", "Le chat", "Le koala"],
 "correct": 1,
 "note": "Grâce à un système de blocage de ses articulations."
-,
+},
 {
 "text": "Quelle planète possède les anneaux les plus spectaculaires du système solaire ?",
 "options": ["Jupiter", "Saturne", "Uranus", "Neptune"],
 "correct": 1,
 "note": "Composés surtout de glace et de roches."
-,
+},
 {
 "text": "En quelle année l’euro (pièces et billets) a-t-il été mis en circulation ?",
 "options": ["1999", "2000", "2002", "2004"],
 "correct": 2,
 "note": "Le 1er janvier 2002 pour le grand public."
-,
+},
 {
 "text": "Quel est le nom du plus grand volcan actif d’Europe ?",
 "options": ["Le Vésuve", "L’Etna", "Le Stromboli", "Le Puy de Dôme"],
 "correct": 1,
 "note": "Situé en Sicile, en Italie."
-,
+},
 {
 "text": "Combien de côtés a un pentagone ?",
 "options": ["4", "5", "6", "7"],
 "correct": 1,
 "note": "Comme le siège du département de la Défense américaine."
-,
+},
 {
 "text": "Quel gaz compose environ 78 % de l’atmosphère terrestre ?",
 "options": ["Oxygène", "Azote (Diazote)", "Argon", "CO2"],
 "correct": 1,
 "note": "Piège : l’oxygène ne représente qu’environ 21 % !"
-,
+},
 {
 "text": "Qui a écrit « Roméo et Juliette » ?",
 "options": ["Molière", "William Shakespeare", "Dante", "Goethe"],
 "correct": 1,
 "note": "La célèbre tragédie de Vérone."
-,
+},
 {
 "text": "Quelle est la vitesse approximative de la lumière dans le vide ?",
 "options": ["30 000 km/s", "150 000 km/s", "300 000 km/s", "1 000 000 km/s"],
 "correct": 2,
 "note": "Exactement 299 792 458 m/s."
-,
+},
 {
 "text": "Quel est l’oiseau le plus rapide en piqué ?",
 "options": ["L’aigle royal", "Le faucon pèlerin", "Le martinet", "L’hirondelle"],
 "correct": 1,
 "note": "Il peut dépasser les 300 km/h en piqué."
-,
+},
 {
 "text": "De quel fruit est issu le pruneau ?",
 "options": ["Le raisin", "La prune", "La figue", "L’abricot"],
 "correct": 1,
 "note": "C’est une prune séchée."
-,
+},
 {
 "text": "Quel est le nom du dieu romain de la guerre ?",
 "options": ["Jupiter", "Mars", "Mercure", "Vulcain"],
 "correct": 1,
 "note": "Son équivalent grec est Arès."
-,
+},
 {
 "text": "Combien de degrés mesure la somme des angles d’un triangle ?",
 "options": ["90°", "180°", "270°", "360°"],
 "correct": 1,
 "note": "En géométrie euclidienne classique."
-,
+},
 {
 "text": "Quelle est la monnaie du Royaume-Uni ?",
 "options": ["L’euro", "Le dollar", "La livre sterling", "Le franc"],
 "correct": 2,
 "note": "Symbole : £."
-,
+},
 {
 "text": "Quel organe permet aux poissons de respirer sous l’eau ?",
 "options": ["Les poumons", "Les branchies", "Les nageoires", "La vessie natatoire"],
 "correct": 1,
 "note": "Elles extraient l’oxygène dissous dans l’eau."
-,
+},
 {
 "text": "En quelle année la Tour Eiffel a-t-elle été inaugurée ?",
 "options": ["1879", "1889", "1899", "1900"],
 "correct": 1,
 "note": "Pour l’Exposition universelle de 1889."
-,
+},
 {
 "text": "Quel écrivain français a inventé le capitaine Nemo ?",
 "options": ["Victor Hugo", "Jules Verne", "Alexandre Dumas", "Charles Perrault"],
 "correct": 1,
 "note": "Dans « Vingt Mille Lieues sous les mers »."
-,
+},
 {
 "text": "Quelle est la pierre précieuse la plus dure à l’état naturel ?",
 "options": ["Le rubis", "Le saphir", "L’émeraude", "Le diamant"],
 "correct": 3,
 "note": "Niveau 10 sur l’échelle de Mohs."
-,
+},
 {
 "text": "Combien de pattes possède une araignée ?",
 "options": ["6", "8", "10", "12"],
 "correct": 1,
 "note": "Ce n’est pas un insecte (qui en a 6), mais un arachnide."
-,
+},
 {
 "text": "Quel est le nom du continent le plus peuplé ?",
 "options": ["Afrique", "Europe", "Asie", "Amérique"],
 "correct": 2,
 "note": "Avec la Chine et l’Inde en tête."
-,
+},
 {
 "text": "Quelle est la valeur approximative du nombre π (Pi) ?",
 "options": ["2,14", "3,14", "3,41", "4,13"],
 "correct": 1,
 "note": "Rapport entre le périmètre d’un cercle et son diamètre."
-,
+},
 {
 "text": "Quel animal est surnommé le « vaisseau du désert » ?",
 "options": ["Le cheval", "Le dromadaire", "La gazelle", "L’autruche"],
 "correct": 1,
 "note": "Il possède une seule bosse (deux pour le chameau)."
-,
+},
 {
 "text": "Quel instrument de musique possède des touches blanches et noires mais pas de cordes ?",
 "options": ["Le piano", "Le synthétiseur", "Le clavecin", "La harpe"],
