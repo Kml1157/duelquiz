@@ -2716,7 +2716,7 @@
 "options": ["Dune (sorti en 2021)", "Blade Runner 2049 (2017)", "Premier Contact (2016)", "Sicario (2015)"],
 "correct": 0,
 "note": "Dune est bien sorti en 2021 (Partie 1) et 2024 (Partie 2)."
-}
+},
 {
 "text": "Quel film de 1995 de David Fincher se déroule sous une pluie battante avec un tueur en série ?",
 "options": ["Seven", "Zodiac", "Panic Room", "The Game"],
@@ -3316,7 +3316,7 @@
 "options": ["Fight Club", "Seven", "Zodiac", "Gone Girl"],
 "correct": 0,
 "note": "Avec Brad Pitt et Edward Norton."
-}
+},
 {
 "text": "Quel film de 1999 de David Fincher met en scène un club secret ?",
 "options": ["Fight Club", "Seven", "Zodiac", "Gone Girl"],
@@ -3916,8 +3916,7 @@
 "options": ["Fantôme (Ghost)", "Nymeria", "Été", "Broussaille"],
 "correct": 0,
 "note": "Un loup géant albinos silencieux."
-}
-
+},
 {
 "text": "Dans « Mensonges d’État » (2008), quel acteur incarne l’agent de la CIA Roger Ferris sur le terrain ?",
 "options": ["Leonardo DiCaprio", "Matt Damon", "Ben Affleck", "Brad Pitt"],
