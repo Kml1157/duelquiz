@@ -298,5 +298,1745 @@
 "options": ["Daft Punk", "Chemical Brothers", "Fatboy Slim", "Moby"],
 "correct": 0,
 "note": "Répété 144 fois dans le morceau."
+},
+{
+"text": "Quel jouet électronique en forme d’œuf fallait-il nourrir et nettoyer pour qu’il ne meure pas ?",
+"options": ["Tamagotchi", "Furby", "Game Boy", "Polly Pocket"],
+"correct": 0,
+"note": "Sorti au Japon en 1996 et en France en 1997."
+},
+{
+"text": "Quelle série culte des années 90 mettait en scène six amis à New York ?",
+"options": ["Seinfeld", "Friends", "How I Met Your Mother", "Scrubs"],
+"correct": 1,
+"note": "Rachel, Monica, Phoebe, Joey, Chandler et Ross."
+},
+{
+"text": "Quel boys band français a chanté « Partir un jour » en 1996 ?",
+"options": ["Alliage", "2Be3", "G-Squad", "Worlds Apart"],
+"correct": 1,
+"note": "Filip, Adel et Frank."
+},
+{
+"text": "Quel jeu vidéo de combat sorti sur borne d’arcade en 1991 a popularisé le « Hadouken » ?",
+"options": ["Mortal Kombat", "Tekken", "Street Fighter II", "Virtua Fighter"],
+"correct": 2,
+"note": "Ryu et Ken ont marqué toute une génération."
+},
+{
+"text": "Quel film de James Cameron sorti en 1997 a battu tous les records au box-office ?",
+"options": ["Avatar", "Titanic", "Terminator 2", "True Lies"],
+"correct": 1,
+"note": "Avec Leonardo DiCaprio et Kate Winslet."
+},
+{
+"text": "Quel groupe britannique a sorti « Wannabe » en 1996 ?",
+"options": ["All Saints", "Spice Girls", "Atomic Kitten", "Sugababes"],
+"correct": 1,
+"note": "Le phénomène Girl Power mondial."
+},
+{
+"text": "Quel est le nom du téléphone portable quasi indestructible sorti en 2000 ?",
+"options": ["Motorola StarTAC", "Nokia 3310", "Sony Ericsson T68", "Alcatel One Touch"],
+"correct": 1,
+"note": "Célèbre pour son jeu Snake et sa batterie."
+},
+{
+"text": "Quelle série d’animation japonaise mettait en scène Sacha et Pikachu ?",
+"options": ["Digimon", "Pokémon", "Yu-Gi-Oh!", "Beyblade"],
+"correct": 1,
+"note": "Arrivée en France en 1999."
+},
+{
+"text": "Quel rappeur français a sorti « La Tribu de Dana » en 1998 ?",
+"options": ["MC Solaar", "Manau", "Doc Gynéco", "Stomy Bugsy"],
+"correct": 1,
+"note": "Un énorme tube mélangeant rap et musique celtique."
+},
+{
+"text": "Dans quelle émission jeunesse de TF1 regardait-on Dragon Ball Z ?",
+"options": ["Les Minikeums", "Club Dorothée", "KD2A", "Midi les Zouzous"],
+"correct": 1,
+"note": "La grand-messe des dessins animés des années 90."
+},
+{
+"text": "Quel film de 1994 suit les aventures d’un simple d’esprit nommé Forrest ?",
+"options": ["Philadelphia", "Forrest Gump", "Seul au monde", "La Ligne verte"],
+"correct": 1,
+"note": "La vie, c’est comme une boîte de chocolats…"
+},
+{
+"text": "Quelle console de Sony est sortie en 1994 au Japon et en 1995 en Europe ?",
+"options": ["PlayStation 2", "PlayStation (PS1)", "PSP", "PlayStation 3"],
+"correct": 1,
+"note": "Elle a imposé le format CD dans le jeu vidéo."
+},
+{
+"text": "Quel est le nom de la poupée en peluche qui parlait « furbish » en 1998 ?",
+"options": ["Furby", "Cabbage Patch", "Teletubby", "Pikachu parlant"],
+"correct": 0,
+"note": "Un véritable phénomène de Noël en 1998."
+},
+{
+"text": "Quel duo de rappeurs a sorti « Nés sous la même étoile » en 1997 ?",
+"options": ["NTM", "IAM", "Oxmo Puccino", "113"],
+"correct": 1,
+"note": "Extrait de l’album culte « L’École du micro d’argent »."
+},
+{
+"text": "Quel acteur jouait le rôle de Will dans « Le Prince de Bel-Air » ?",
+"options": ["Martin Lawrence", "Eddie Murphy", "Will Smith", "Chris Rock"],
+"correct": 2,
+"note": "Une des sitcoms les plus cultes des années 90."
+},
+{
+"text": "Quel groupe britannique a chanté « Wonderwall » en 1995 ?",
+"options": ["Blur", "Oasis", "Radiohead", "The Verve"],
+"correct": 1,
+"note": "Le classique des frères Gallagher."
+},
+{
+"text": "Quel film de Disney sorti en 1994 se déroule dans la savane africaine ?",
+"options": ["Aladdin", "Le Roi Lion", "Pocahontas", "Le Bossu de Notre-Dame"],
+"correct": 1,
+"note": "Avec la bande originale d’Hans Zimmer et Elton John."
+},
+{
+"text": "Quel logiciel de messagerie instantanée avec des « wizz » a marqué les années 2000 ?",
+"options": ["Skype", "MSN Messenger", "ICQ", "AOL Instant Messenger"],
+"correct": 1,
+"note": "Indissociable des statuts avec paroles de chansons."
+},
+{
+"text": "Quelle série suivait les agents du FBI Mulder et Scully ?",
+"options": ["Lost", "X-Files", "Twin Peaks", "Fringe"],
+"correct": 1,
+"note": "La vérité est ailleurs."
+},
+{
+"text": "Quel jeu vidéo de 1998 sur Nintendo 64 met en scène Link ?",
+"options": ["Majora’s Mask", "Ocarina of Time", "Wind Waker", "A Link to the Past"],
+"correct": 1,
+"note": "Considéré comme l’un des meilleurs jeux de l’histoire."
+},
+{
+"text": "Quelle chanteuse a interprété « My Heart Will Go On » en 1997 ?",
+"options": ["Whitney Houston", "Mariah Carey", "Céline Dion", "Lara Fabian"],
+"correct": 2,
+"note": "La bande originale inoubliable de Titanic."
+},
+{
+"text": "Quel est le nom du baladeur CD anti-choc très populaire à la fin des années 90 ?",
+"options": ["Walkman", "Discman", "iPod", "Minidisc"],
+"correct": 1,
+"note": "Sony a lancé le Discman avant de le renommer CD Walkman."
+},
+{
+"text": "Quel film français de 1995 de Mathieu Kassovitz suit trois jeunes en banlieue ?",
+"options": ["Ma 6-T va crack-er", "La Haine", "Les Misérables", "Banlieue 13"],
+"correct": 1,
+"note": "Jusqu’ici tout va bien…"
+},
+{
+"text": "Quel groupe italien a sorti le tube eurodance « Blue (Da Ba Dee) » en 1998 ?",
+"options": ["Eiffel 65", "Aqua", "Vengaboys", "Gala"],
+"correct": 0,
+"note": "Un refrain impossible à sortir de sa tête."
+},
+{
+"text": "Quel est le prénom du personnage principal dans « Malcolm » ?",
+"options": ["Reese", "Dewey", "Malcolm", "Francis"],
+"correct": 2,
+"note": "La sitcom culte du début des années 2000."
+},
+{
+"text": "Quel jouet de collection miniature tenait dans un boîtier en plastique pastel ?",
+"options": ["Polly Pocket", "Littlest Pet Shop", "Barbie", "Sylvanian Families"],
+"correct": 0,
+"note": "Les célèbres coffrets miniatures des années 90."
+},
+{
+"text": "Quel groupe de rock californien a chanté « Californication » en 1999 ?",
+"options": ["Green Day", "Red Hot Chili Peppers", "Blink-182", "The Offspring"],
+"correct": 1,
+"note": "Un album majeur de la fin de la décennie."
+},
+{
+"text": "Quel film de Quentin Tarantino sorti en 1994 a remporté la Palme d’or à Cannes ?",
+"options": ["Reservoir Dogs", "Pulp Fiction", "Jackie Brown", "Kill Bill"],
+"correct": 1,
+"note": "Avec John Travolta, Samuel L. Jackson et Uma Thurman."
+},
+{
+"text": "Quel programme télévisé de France 3 présentait des marionnettes de chanteurs ?",
+"options": ["Les Guignols de l’info", "Les Minikeums", "Le Bébête Show", "Groland"],
+"correct": 1,
+"note": "Coco, Vaness, Nag, Joce et les autres."
+},
+{
+"text": "Quel groupe pop danois a chanté « Barbie Girl » en 1997 ?",
+"options": ["Ace of Base", "Aqua", "Scatman John", "O-Zone"],
+"correct": 1,
+"note": "I’m a Barbie girl, in the Barbie world…"
+},
+{
+"text": "Quel est le nom du jeu vidéo de simulation de vie sorti sur PC en 2000 ?",
+"options": ["SimCity 3000", "Les Sims", "Animal Crossing", "Second Life"],
+"correct": 1,
+"note": "Créé par Will Wright."
+},
+{
+"text": "Quel film de 1999 met en scène Brad Pitt et Edward Norton dans un club clandestin ?",
+"options": ["Seven", "Fight Club", "Snatch", "American History X"],
+"correct": 1,
+"note": "La première règle est de ne pas en parler."
+},
+{
+"text": "Quelle série japonaise diffusée dans les années 90 mettait en scène des chevaliers en armure ?",
+"options": ["Dragon Ball", "Les Chevaliers du Zodiaque", "Olive et Tom", "Ken le Survivant"],
+"correct": 1,
+"note": "Saint Seiya, avec Seiya et le cosmos."
+},
+{
+"text": "Quel chanteur français a sorti « Tombé pour elle » et « Je danse le Mia » ?",
+"options": ["IAM", "NTM", "MC Solaar", "Booba"],
+"correct": 0,
+"note": "« Je danse le Mia » est sorti en 1994."
+},
+{
+"text": "Quelle chaîne musicale française a lancé la génération clips dans les années 90 ?",
+"options": ["MCM", "MTV", "M6 Music", "Trace"],
+"correct": 0,
+"note": "MCM, la chaîne musicale française lancée en 1989."
+},
+{
+"text": "Quel était le nom du ballon de foot en mousse ou cuir star des cours de récré 90s ?",
+"options": ["Tango", "Jabulani", "Brazuca", "Al Rihla"],
+"correct": 0,
+"note": "Le design Adidas Tango a marqué plusieurs générations."
+},
+{
+"text": "Quel film d’animation Pixar sorti en 1995 est le premier long-métrage entièrement en 3D ?",
+"options": ["1001 Pattes", "Toy Story", "Monstres & Cie", "Shrek"],
+"correct": 1,
+"note": "Woody et Buzz l’Éclair."
+},
+{
+"text": "Quel groupe français de rock a chanté « J’t’emmène au vent » en 1997 ?",
+"options": ["Noir Désir", "Louise Attaque", "Matmatah", "Indochine"],
+"correct": 1,
+"note": "Avec le violon emblématique."
+},
+{
+"text": "Quelle est la couleur de la veste emblématique de Jean-Claude dans « Les Bronzés » ? (Piège 90s)",
+"options": ["Rouge", "Bleue", "Jaune", "Verte"],
+"correct": 0,
+"note": "Son mythique pull de ski rouge dans Les Bronzés font du ski."
+},
+{
+"text": "Quel jeu vidéo de plateforme sur PlayStation avait un dragon violet comme héros ?",
+"options": ["Crash Bandicoot", "Spyro the Dragon", "Rayman", "Croc"],
+"correct": 1,
+"note": "Développé par Insomniac Games en 1998."
+},
+{
+"text": "Quel film de 1993 met en scène des acteurs français voyageant dans le temps depuis le Moyen Âge ?",
+"options": ["Les Trois Frères", "Les Visiteurs", "La Cité de la peur", "Astérix et Obélix"],
+"correct": 1,
+"note": "Godefroy de Montmirail et Jacquouille la Fripouille."
+},
+{
+"text": "Quel duo de comiques a sorti « La Cité de la peur » en 1994 ?",
+"options": ["Les Inconnus", "Les Nuls", "Éric et Ramzy", "Les Robins des Bois"],
+"correct": 1,
+"note": "Alain Chabat, Chantal Lauby et Dominique Farrugia."
+},
+{
+"text": "Quel chanteur français a chanté « Caroline » en 1991 ?",
+"options": ["Doc Gynéco", "MC Solaar", "Passi", "Kery James"],
+"correct": 1,
+"note": "Extrait de l’album « Qui sème le vent récolte le tempo »."
+},
+{
+"text": "Quel dessin animé suivait deux souris de laboratoire, Minus et… ?",
+"options": ["Max", "Cortex", "Goliath", "Zack"],
+"correct": 1,
+"note": "Minus et Cortex, qui voulaient conquérir le monde chaque soir."
+},
+{
+"text": "Quel film de 1997 met en scène des agents en costume noir traquant des extraterrestres ?",
+"options": ["Independence Day", "Men in Black", "Mars Attacks!", "Starship Troopers"],
+"correct": 1,
+"note": "Will Smith et Tommy Lee Jones."
+},
+{
+"text": "Quel groupe britannique a chanté « Torn » en 1997 ?",
+"options": ["Natalie Imbruglia", "Alanis Morissette", "Sheryl Crow", "Dido"],
+"correct": 0,
+"note": "Natalie Imbruglia, une reprise devenue planétaire."
+},
+{
+"text": "Quelle console portable de Nintendo est sortie en 1998 avec un écran couleur ?",
+"options": ["Game Boy", "Game Boy Color", "Game Boy Advance", "Game Gear"],
+"correct": 1,
+"note": "Disponible en plusieurs coloris translucides."
+},
+{
+"text": "Quel est le nom du jeu vidéo de course futuriste ultra-rapide sur PlayStation ?",
+"options": ["F-Zero", "Wipeout", "Gran Turismo", "Ridge Racer"],
+"correct": 1,
+"note": "Célèbre aussi pour sa bande-son électro."
+},
+{
+"text": "Quel film de 1996 avec Michael Jordan mélange prises de vues réelles et Looney Tunes ?",
+"options": ["Qui veut la peau de Roger Rabbit", "Space Jam", "Jumanji", "Hook"],
+"correct": 1,
+"note": "Un classique absolu des cours de récré."
+},
+{
+"text": "Quel jeu de société des années 90 consistait à deviner un personnage en posant des questions ?",
+"options": ["Cluedo", "Qui est-ce ?", "Monopoly", "Trivial Pursuit"],
+"correct": 1,
+"note": "A-t-il des lunettes ? Est-il chauve ?"
+},
+{
+"text": "Quel groupe de pop-rock irlandais a chanté « Zombie » en 1994 ?",
+"options": ["U2", "The Cranberries", "The Corrs", "Sinéad O’Connor"],
+"correct": 1,
+"note": "La voix inoubliable de Dolores O’Riordan."
+},
+{
+"text": "Quel film de 1995 avec Robin Williams fait sortir des animaux d’un jeu de société ?",
+"options": ["Hook", "Jumanji", "Mrs. Doubtfire", "Flubber"],
+"correct": 1,
+"note": "Le bruit du tambour mythique."
+},
+{
+"text": "Quel dessin animé français des années 2000 met en scène trois espionnes adolescentes ?",
+"options": ["Winx Club", "Totally Spies!", "Code Lyoko", "Martin Mystère"],
+"correct": 1,
+"note": "Sam, Clover et Alex."
+},
+{
+"text": "Quel groupe de rock américain a sorti « Dookie » en 1994 ?",
+"options": ["Blink-182", "Green Day", "Sum 41", "Good Charlotte"],
+"correct": 1,
+"note": "Avec « Basket Case »."
+},
+{
+"text": "Quel film français de 1995 met en scène Les Inconnus gagnant au loto ?",
+"options": ["Le Pari", "Les Trois Frères", "Les Rois mages", "Didier"],
+"correct": 1,
+"note": "César du meilleur premier film."
+},
+{
+"text": "Quel était le nom du héros de « Olive et Tom » ?",
+"options": ["Mark Landers", "Olivier Atton", "Thomas Price", "Ben Becker"],
+"correct": 1,
+"note": "Tsubasa Ozora en version originale."
+},
+{
+"text": "Quel rappeur américain a sorti « California Love » avec Dr. Dre en 1995 ?",
+"options": ["Notorious B.I.G.", "2Pac", "Snoop Dogg", "Ice Cube"],
+"correct": 1,
+"note": "Un hymne intemporel du rap West Coast."
+},
+{
+"text": "Quel jeu vidéo de 1996 sur PlayStation met en scène Lara Croft ?",
+"options": ["Resident Evil", "Tomb Raider", "Silent Hill", "Metal Gear Solid"],
+"correct": 1,
+"note": "L’aventurière la plus célèbre du jeu vidéo."
+},
+{
+"text": "Quel film de 1999 avec Bruce Willis est célèbre pour son twist final ?",
+"options": ["L’Armée des 12 singes", "Sixième Sens", "Incassable", "Piège de cristal"],
+"correct": 1,
+"note": "Je vois des gens qui sont morts…"
+},
+{
+"text": "Quel chanteur italien a sorti « Freed from Desire » en 1996 ? (Piège)",
+"options": ["Gala", "Alexia", "Corona", "Snap!"],
+"correct": 0,
+"note": "C’est la chanteuse italienne Gala !"
+},
+{
+"text": "Quel est le nom du site de blogs ultra-populaire en France dans les années 2000 ?",
+"options": ["MySpace", "Skyblog", "OverBlog", "Tumblr"],
+"correct": 1,
+"note": "Lâche tes com’s !"
+},
+{
+"text": "Quel jeu vidéo d’infiltration de 1998 sur PS1 met en scène Solid Snake ?",
+"options": ["Splinter Cell", "Metal Gear Solid", "Hitman", "Syphon Filter"],
+"correct": 1,
+"note": "Réalisé par Hideo Kojima."
+},
+{
+"text": "Quelle série des années 90 suivait une lycéenne tueuse de vampires ?",
+"options": ["Charmed", "Buffy contre les vampires", "Sabrina", "Angel"],
+"correct": 1,
+"note": "Sarah Michelle Gellar dans le rôle-titre."
+},
+{
+"text": "Quel film d’horreur de 1996 a relancé le slasher avec le masque Ghostface ?",
+"options": ["Souviens-toi l’été dernier", "Scream", "Destination finale", "Halloween H20"],
+"correct": 1,
+"note": "Quel est ton film d’horreur préféré ?"
+},
+{
+"text": "Quel chanteur français a sorti « L’Envie d’aimer » en 2000 ?",
+"options": ["Garou", "Daniel Lévi", "Patrick Fiori", "Florent Pagny"],
+"correct": 1,
+"note": "Extrait de la comédie musicale Les Dix Commandements."
+},
+{
+"text": "Quel groupe de rock américain a sorti « Black Hole Sun » en 1994 ?",
+"options": ["Pearl Jam", "Soundgarden", "Alice in Chains", "Nirvana"],
+"correct": 1,
+"note": "Avec un clip surréaliste resté célèbre."
+},
+{
+"text": "Quel jeu de cartes à collectionner de 1993 a lancé le genre ?",
+"options": ["Pokémon", "Magic: The Gathering", "Yu-Gi-Oh!", "Hearthstone"],
+"correct": 1,
+"note": "Créé par Richard Garfield."
+},
+{
+"text": "Quel film de 1991 de James Cameron met en scène le T-1000 en métal liquide ?",
+"options": ["Terminator", "Terminator 2 : Le Jugement dernier", "Aliens", "Abyss"],
+"correct": 1,
+"note": "Hasta la vista, baby !"
+},
+{
+"text": "Quel groupe britannique a sorti « Song 2 » (Woo-hoo!) en 1997 ?",
+"options": ["Oasis", "Blur", "Gorillaz", "Pulp"],
+"correct": 1,
+"note": "Seulement 2 minutes et 2 secondes d’énergie pure."
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène des bébés qui parlent entre eux ?",
+"options": ["Les Razmoket", "Hey Arnold!", "Doug", "La Famille Delajungle"],
+"correct": 0,
+"note": "Casse-Bonbon, La Binocle et Angelica."
+},
+{
+"text": "Quel film de 1998 met en scène Bruce Willis et Ben Affleck forant un astéroïde ?",
+"options": ["Deep Impact", "Armageddon", "Le Cinquième Élément", "Apollo 13"],
+"correct": 1,
+"note": "Avec la chanson « I Don’t Want to Miss a Thing » d’Aerosmith."
+},
+{
+"text": "Quel duo d’humoristes français a joué dans « La Tour Montparnasse infernale » en 2001 ?",
+"options": ["Omar et Fred", "Éric et Ramzy", "Kad et Olivier", "Élie et Dieudonné"],
+"correct": 1,
+"note": "L’un des films comiques les plus cités des années 2000."
+},
+{
+"text": "Quel chanteur français a sorti « Bella » ? (Piège)",
+"options": ["Maître Gims", "Kendji Girac", "Soprano", "Dadju"],
+"correct": 0,
+"note": "Sorti en 2013, bien après les années 90/2000 !"
+},
+{
+"text": "Quel jeu vidéo de survie et d’horreur est sorti en 1996 sur PlayStation ?",
+"options": ["Silent Hill", "Resident Evil", "Dino Crisis", "Parasite Eve"],
+"correct": 1,
+"note": "Le manoir Spencer et ses zombies."
+},
+{
+"text": "Quel film de 1997 de Roberto Benigni se déroule pendant la Seconde Guerre mondiale ?",
+"options": ["La Liste de Schindler", "La vie est belle", "Le Pianiste", "Il faut sauver le soldat Ryan"],
+"correct": 1,
+"note": "Un chef-d’œuvre émouvant récompensé aux Oscars."
+},
+{
+"text": "Quel boys band français a chanté « Baila » en 1996 ?",
+"options": ["2Be3", "Alliage", "G-Squad", "Poetic Lover"],
+"correct": 1,
+"note": "Le grand rival des 2Be3."
+},
+{
+"text": "Quelle chanteuse canadienne a sorti « Jagged Little Pill » en 1995 ?",
+"options": ["Céline Dion", "Alanis Morissette", "Shania Twain", "Avril Lavigne"],
+"correct": 1,
+"note": "Avec « Ironic » et « You Oughta Know »."
+},
+{
+"text": "Quel film de 1994 avec Jim Carrey le transforme en créature au visage vert ?",
+"options": ["Ace Ventura", "The Mask", "Dumb & Dumber", "Batman Forever"],
+"correct": 1,
+"note": "Splendide !"
+},
+{
+"text": "Quel est le nom du lecteur MP3 iconique lancé par Apple en 2001 ?",
+"options": ["iPhone", "iPod", "Walkman", "Zune"],
+"correct": 1,
+"note": "1 000 chansons dans votre poche."
+},
+{
+"text": "Quel groupe de rap français a sorti « Tout n’est pas si facile » en 1995 ?",
+"options": ["IAM", "Suprême NTM", "Sniper", "Assassin"],
+"correct": 1,
+"note": "JoeyStarr et Kool Shen."
+},
+{
+"text": "Quel film d’animation de 1998 raconte l’histoire d’une guerrière chinoise ?",
+"options": ["Pocahontas", "Mulan", "Anastasia", "Tarzan"],
+"correct": 1,
+"note": "Accompagnée du dragon Mushu."
+},
+{
+"text": "Quelle émission de télé-réalité française a lancé Loana en 2001 ?",
+"options": ["Star Academy", "Loft Story", "Secret Story", "Koh-Lanta"],
+"correct": 1,
+"note": "Diffusée sur M6, la première du genre en France."
+},
+{
+"text": "Quel groupe pop-rock français a sorti « L’Aventurier » en 1982 et « J’ai demandé à la lune » en 2002 ?",
+"options": ["Téléphone", "Indochine", "Noir Désir", "Kyo"],
+"correct": 1,
+"note": "Un retour au sommet énorme au début des années 2000."
+},
+{
+"text": "Quel groupe français a chanté « Le Chemin » en 2003 ?",
+"options": ["Superbus", "Kyo", "BB Brunes", "Pleymo"],
+"correct": 1,
+"note": "En duo avec Sita."
+},
+{
+"text": "Quel film de 2001 de Jean-Pierre Jeunet se déroule à Montmartre ?",
+"options": ["Delicatessen", "Le Fabuleux Destin d’Amélie Poulain", "Un long dimanche de fiançailles", "La Cité des enfants perdus"],
+"correct": 1,
+"note": "Avec Audrey Tautou."
+},
+{
+"text": "Quelle série française diffusée sur M6 mettait en scène des voisins dans des sketches courts ?",
+"options": ["Caméra Café", "Un gars, une fille", "Kaamelott", "Scènes de ménages"],
+"correct": 1,
+"note": "Jean Dujardin et Alexandra Lamy (Chouchou et Loulou)."
+},
+{
+"text": "Quel groupe américain a chanté « In the End » en 2000 ?",
+"options": ["Limp Bizkit", "Linkin Park", "Korn", "Evanescence"],
+"correct": 1,
+"note": "Extrait de l’album mythique « Hybrid Theory »."
+},
+{
+"text": "Quel rappeur américain a sorti « Lose Yourself » en 2002 ?",
+"options": ["50 Cent", "Eminem", "Jay-Z", "Nas"],
+"correct": 1,
+"note": "Oscar de la meilleure chanson originale pour le film 8 Mile."
+},
+{
+"text": "Quel jeu vidéo de 2001 sur PS2 se déroule à Liberty City ?",
+"options": ["Driver", "Grand Theft Auto III", "Max Payne", "Mafia"],
+"correct": 1,
+"note": "Le jeu qui a révolutionné les mondes ouverts."
+},
+{
+"text": "Quel film français de 2002 est célèbre pour la réplique « C’est une bonne situation ça, scribe ? » ?",
+"options": ["Les Visiteurs", "Astérix & Obélix : Mission Cléopâtre", "RRRrrrr!!!", "La Tour Montparnasse infernale"],
+"correct": 1,
+"note": "Le monologue d’Otis joué par Édouard Baer."
+}
+  {
+"text": "Quel film français de 2002 est célèbre pour la réplique « C’est une bonne situation ça, scribe ? » ?",
+"options": ["Les Visiteurs", "Astérix & Obélix : Mission Cléopâtre", "RRRrrrr!!!", "La Tour Montparnasse infernale"],
+"correct": 1,
+"note": "Le monologue d’Otis joué par Édouard Baer."
+},
+{
+"text": "Quel jeu vidéo de 1995 sur PlayStation met en scène un héros sans bras ni jambes nommé Rayman ?",
+"options": ["Rayman", "Crash Bandicoot", "Spyro", "Gex"],
+"correct": 0,
+"note": "Créé par Michel Ancel pour Ubisoft."
+},
+{
+"text": "Quel chanteur français a sorti « Jeune Demoiselle » en 2006 ?",
+"options": ["Diam’s", "Vitaa", "Shy’m", "Nâdiya"],
+"correct": 0,
+"note": "Un des plus gros tubes de l’album Dans ma bulle."
+},
+{
+"text": "Quelle série des années 90 suivait une famille dont le voisin s’appelait Steve Urkel ?",
+"options": ["La Vie de famille", "Cosby Show", "Notre belle famille", "Le Prince de Bel-Air"],
+"correct": 0,
+"note": "C’est moi qui ai fait ça ?"
+},
+{
+"text": "Quel groupe de rock américain a chanté « Boulevard of Broken Dreams » en 2004 ?",
+"options": ["Green Day", "Sum 41", "Good Charlotte", "Simple Plan"],
+"correct": 0,
+"note": "Extrait de l’album American Idiot."
+},
+{
+"text": "Quel film de 1997 de Tim Burton met en scène des Martiens ridicules ?",
+"options": ["Mars Attacks!", "Beetlejuice", "Men in Black", "Sleepy Hollow"],
+"correct": 0,
+"note": "Ack ! Ack ! Ack !"
+},
+{
+"text": "Quel jouet des années 90 était un ressort multicolore qui descendait les escaliers ?",
+"options": ["Slinky (Ondamania)", "Balle rebondissante", "Yo-Yo", "Toupie"],
+"correct": 0,
+"note": "L’Ondamania en plastique arc-en-ciel."
+},
+{
+"text": "Quelle chanteuse américaine a sorti « Oops!... I Did It Again » en 2000 ?",
+"options": ["Britney Spears", "Christina Aguilera", "Jessica Simpson", "Mandy Moore"],
+"correct": 0,
+"note": "Avec la combinaison rouge devenue mythique."
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène un chat bleu et une souris grise ?",
+"options": ["Tom et Jerry", "Oggy et les Cafards", "Itchy et Scratchy", "Titi et Grosminet"],
+"correct": 1,
+"note": "Oggy, le chat bleu français créé en 1998."
+},
+{
+"text": "Quel film de 1999 avec Keanu Reeves commence par la découverte de la pilule rouge ?",
+"options": ["Matrix", "Speed", "Point Break", "Johnny Mnemonic"],
+"correct": 0,
+"note": "Réalisé par les Wachowski."
+},
+{
+"text": "Quel groupe français a chanté « La Boulette » en 2006 ?",
+"options": ["Diam’s", "Sniper", "Keny Arkana", "Sefyu"],
+"correct": 0,
+"note": "Un hit énorme dans les cours de récré en 2006."
+},
+{
+"text": "Quelle console de Sega sortie en 1999 avait une carte mémoire à écran (VMU) ?",
+"options": ["Dreamcast", "Saturn", "Mega Drive", "Game Gear"],
+"correct": 0,
+"note": "La dernière console de salon de Sega."
+},
+{
+"text": "Quel film de 2001 met en scène un ogre vert et un âne qui parle ?",
+"options": ["Shrek", "Monstres & Cie", "L’Âge de glace", "Tarzan"],
+"correct": 0,
+"note": "Avec la voix d’Alain Chabat en VF."
+},
+{
+"text": "Quel chanteur français a sorti « À la vie, à la mort » et « Sous le vent » en duo avec Céline Dion ?",
+"options": ["Garou", "Florent Pagny", "Pascal Obispo", "Patrick Bruel"],
+"correct": 0,
+"note": "En 2001, un carton absolu."
+},
+{
+"text": "Quelle série américaine de 2004 suit les rescapés d’un crash d’avion sur une île mystérieuse ?",
+"options": ["Lost", "Prison Break", "24 Heures chrono", "Heroes"],
+"correct": 0,
+"note": "Le vol Oceanic 815."
+},
+{
+"text": "Quel jeu vidéo de 2004 sur PS2 se déroule dans l’État fictif de San Andreas ?",
+"options": ["GTA: San Andreas", "GTA: Vice City", "GTA III", "Bully"],
+"correct": 0,
+"note": "Avec Carl Johnson (CJ) à Grove Street."
+},
+{
+"text": "Quel groupe de rock canadien a chanté « Sk8er Boi » en 2002 ?",
+"options": ["Avril Lavigne", "Sum 41", "Simple Plan", "Nickelback"],
+"correct": 0,
+"note": "L’icône pop-punk du début des années 2000."
+},
+{
+"text": "Quel film français de 2004 raconte l’histoire d’une chorale dans un internat ?",
+"options": ["Les Choristes", "Intouchables", "La Vie en rose", "Le Grand Bleu"],
+"correct": 0,
+"note": "Avec Gérard Jugnot."
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène un garçon avec une tête en forme de ballon de rugby ?",
+"options": ["Hé Arnold !", "Doug", "Les Razmoket", "La Cour de récré"],
+"correct": 0,
+"note": "Arnold et Helga."
+},
+{
+"text": "Quel chanteur américain a sorti « Yeah! » avec Lil Jon et Ludacris en 2004 ?",
+"options": ["Usher", "Chris Brown", "Ne-Yo", "Justin Timberlake"],
+"correct": 0,
+"note": "Un des plus gros tubes club de la décennie."
+},
+{
+"text": "Quel film de 1995 de Disney met en scène une princesse amérindienne ?",
+"options": ["Pocahontas", "Mulan", "Aladdin", "La Belle et la Bête"],
+"correct": 0,
+"note": "Avec L’Air du vent."
+},
+{
+"text": "Quel téléphone portable de Sony Ericsson était célèbre pour sa gamme musicale orange et noire ?",
+"options": ["Walkman (W800/W810)", "Razr", "3310", "BlackBerry Curve"],
+"correct": 0,
+"note": "Le roi de la musique en MP3 avant les smartphones."
+},
+{
+"text": "Quelle série française de 2005 parodie la légende du roi Arthur ?",
+"options": ["Kaamelott", "Caméra Café", "H", "Off Prime"],
+"correct": 0,
+"note": "C’est pas faux !"
+},
+{
+"text": "Quel groupe de rap américain a sorti « Hey Ya! » en 2003 ?",
+"options": ["OutKast", "Black Eyed Peas", "Wu-Tang Clan", "The Roots"],
+"correct": 0,
+"note": "André 3000 et Big Boi."
+},
+{
+"text": "Quel film de 2003 avec Johnny Depp lance la saga des Pirates des Caraïbes ?",
+"options": ["La Malédiction du Black Pearl", "Le Secret du coffre maudit", "Jusqu’au bout du monde", "La Fontaine de jouvence"],
+"correct": 0,
+"note": "Le capitaine Jack Sparrow."
+},
+{
+"text": "Quel bonbon des années 90 crépitait et explosait dans la bouche ?",
+"options": ["Peta Zeta (Frizzy Pazzy)", "Carambar", "Malabar", "Boule Mammouth"],
+"correct": 0,
+"note": "Sensation garantie."
+},
+{
+"text": "Quel groupe pop a chanté « Where Is the Love? » en 2003 ?",
+"options": ["Black Eyed Peas", "Gorillaz", "No Doubt", "Maroon 5"],
+"correct": 0,
+"note": "L’arrivée de Fergie dans le groupe."
+},
+{
+"text": "Quel jeu vidéo de 2001 sur Xbox met en scène le Master Chief ?",
+"options": ["Halo: Combat Evolved", "Gears of War", "Mass Effect", "Doom 3"],
+"correct": 0,
+"note": "Le pilier de la première Xbox."
+},
+{
+"text": "Quel film de 1998 met en scène un groupe de amis qui jouent au football dans un quartier américain ?",
+"options": ["The Faculty", "Mary à tout prix", "American Pie", "Scream 2"],
+"correct": 2,
+"note": "American Pie sort en 1999 (avec la scène de la tarte)."
+},
+{
+"text": "Quelle chanteuse a sorti « Crazy in Love » avec Jay-Z en 2003 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Ciara"],
+"correct": 0,
+"note": "Le premier grand tube solo de Beyoncé."
+},
+{
+"text": "Quel dessin animé des années 90 suivait trois filles dotées de super-pouvoirs créées par le professeur Utonium ?",
+"options": ["Les Supers Nanas", "Totally Spies", "Winx Club", "Kim Possible"],
+"correct": 0,
+"note": "Belle, Bulle et Rebelle."
+},
+{
+"text": "Quel film de 2000 avec Russell Crowe se déroule dans la Rome antique ?",
+"options": ["Gladiator", "Troie", "300", "Braveheart"],
+"correct": 0,
+"note": "Maximus Decimus Meridius."
+},
+{
+"text": "Quel groupe français a sorti « L’Amour à la plage » ? (Piège 80s/90s)",
+"options": ["Niagara", "Indochine", "Rita Mitsouko", "Téléphone"],
+"correct": 0,
+"note": "1986, souvent classé dans les compilations rétro."
+},
+{
+"text": "Quel logiciel de téléchargement peer-to-peer était partout sur les PC dans les années 2000 ?",
+"options": ["eMule / Kazaa", "Spotify", "Steam", "Dropbox"],
+"correct": 0,
+"note": "Les célèbres téléchargements de MP3."
+},
+{
+"text": "Quel film d’animation de 2002 met en scène un mammouth, un paresseux et un tigre à dents de sabre ?",
+"options": ["L’Âge de glace", "Madagascar", "Shrek", "Frère des ours"],
+"correct": 0,
+"note": "Manny, Sid et Diego (et Scrat !)."
+},
+{
+"text": "Quel chanteur français a sorti « Ma philosophie » en 2004 ?",
+"options": ["Amel Bent", "Shy’m", "Zaho", "Vitaa"],
+"correct": 0,
+"note": "Viser la lune, ça me fait pas peur."
+},
+{
+"text": "Quelle série américaine de 2005 suivait un frère qui se fait tatouer les plans d’une prison ?",
+"options": ["Prison Break", "Lost", "Dexter", "The Shield"],
+"correct": 0,
+"note": "Michael Scofield et Lincoln Burrows."
+},
+{
+"text": "Quel jeu vidéo de 2000 sur PC est un classique du jeu de tir multijoueur entre terroristes et antiterroristes ?",
+"options": ["Counter-Strike", "Quake III", "Unreal Tournament", "Half-Life 2"],
+"correct": 0,
+"note": "De_dust2 pour les connaisseurs."
+},
+{
+"text": "Quel groupe britannique a sorti « Feel Good Inc. » en 2005 ?",
+"options": ["Gorillaz", "Blur", "Coldplay", "Muse"],
+"correct": 0,
+"note": "Le groupe virtuel de Damon Albarn."
+},
+{
+"text": "Quel film de 2004 met en scène une famille de super-héros chez Pixar ?",
+"options": ["Les Indestructibles", "Cars", "Ratatouille", "Wall-E"],
+"correct": 0,
+"note": "Monsieur Indestructible, Elastigirl, Violette, Flèche et Jack-Jack."
+},
+{
+"text": "Quel boys band américain a chanté « Bye Bye Bye » en 2000 ?",
+"options": ["*NSYNC", "Backstreet Boys", "Westlife", "O-Town"],
+"correct": 0,
+"note": "Le groupe de Justin Timberlake."
+},
+{
+"text": "Quelle chaîne de location de DVD et VHS dominait le marché avant le streaming ?",
+"options": ["Blockbuster (ou Vidéo Futur en France)", "Netflix", "Fnac Play", "Canalplay"],
+"correct": 0,
+"note": "Les soirées du vendredi soir à choisir son film."
+},
+{
+"text": "Quel rappeur français a sorti « 113 fout la merde » en 2002 ?",
+"options": ["113", "Sniper", "Rohff", "Fonky Family"],
+"correct": 0,
+"note": "Rim’K, AP et Mokobé."
+},
+{
+"text": "Quel film de 1999 de M. Night Shyamalan a traumatisé les spectateurs avec « Je vois des gens qui sont morts » ?",
+"options": ["Sixième Sens", "Signes", "Le Village", "Incassable"],
+"correct": 0,
+"note": "Avec Haley Joel Osment et Bruce Willis."
+},
+{
+"text": "Quel groupe américain a chanté « Numb » en 2003 ?",
+"options": ["Linkin Park", "Evanescence", "Papa Roach", "System of a Down"],
+"correct": 0,
+"note": "Extrait de l’album Meteora."
+},
+{
+"text": "Quel dessin animé des années 2000 suivait un lycéen nommé Ulrich et une fille virtuelle nommée Aelita ?",
+"options": ["Code Lyoko", "Totally Spies", "Martin Mystère", "Galactik Football"],
+"correct": 0,
+"note": "XANA et le supercalculateur."
+},
+{
+"text": "Quel chanteur a sorti « Cry Me a River » en 2002 ?",
+"options": ["Justin Timberlake", "Usher", "Pharrell Williams", "Craig David"],
+"correct": 0,
+"note": "Produit par Timbaland."
+},
+{
+"text": "Quel film de 2001 avec Elijah Wood ouvre la trilogie du Seigneur des Anneaux ?",
+"options": ["La Communauté de l’anneau", "Les Deux Tours", "Le Retour du roi", "Le Hobbit"],
+"correct": 0,
+"note": "Réalisé par Peter Jackson."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Bring Me to Life » en 2003 ?",
+"options": ["Evanescence", "Within Temptation", "Paramore", "No Doubt"],
+"correct": 0,
+"note": "La voix d’Amy Lee."
+},
+{
+"text": "Quel jeu vidéo de 2006 sur Nintendo Wii a rendu le bowling virtuel célèbre dans tous les salons ?",
+"options": ["Wii Sports", "Wii Play", "Mario Party 8", "Just Dance"],
+"correct": 0,
+"note": "Vendu avec la console."
+},
+{
+"text": "Quel chanteur français a sorti « On s’attache » en 2007 ?",
+"options": ["Christophe Maé", "Grégoire", "Calogero", "Bénabar"],
+"correct": 0,
+"note": "Un énorme succès radio."
+},
+{
+"text": "Quelle série humoristique de Canal+ suivait des infirmiers et un médecin dans un hôpital déjanté ?",
+"options": ["H", "Scrubs", "Urgences", "Kaamelott"],
+"correct": 0,
+"note": "Jamel Debbouze, Éric Judor et Ramzy Bedia."
+},
+{
+"text": "Quel groupe pop-rock britannique a chanté « Clocks » et « Yellow » ?",
+"options": ["Coldplay", "Keane", "Travis", "Radiohead"],
+"correct": 0,
+"note": "Le groupe de Chris Martin."
+},
+{
+"text": "Quel film d’animation de 2005 suit des animaux du zoo de New York qui se retrouvent sur une île ?",
+"options": ["Madagascar", "Les Rebelles de la forêt", "Nos voisins, les hommes", "Gang de requins"],
+"correct": 0,
+"note": "Alex, Marty, Melman et Gloria (et les pingouins !)."
+},
+{
+"text": "Quel rappeur américain a sorti « In da Club » en 2003 ?",
+"options": ["50 Cent", "Eminem", "Snoop Dogg", "Dr. Dre"],
+"correct": 0,
+"note": "Extrait de Get Rich or Die Tryin’."
+},
+{
+"text": "Quel accessoire de mode en plastique tressé faisait fureur en France dans les années 90/2000 ?",
+"options": ["Les scoubidous", "Les bracelets brésiliens", "Les bandanas", "Les mitaines"],
+"correct": 0,
+"note": "À accrocher partout sur son sac Eastpak."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Mr. Brightside » en 2003 ?",
+"options": ["The Killers", "Franz Ferdinand", "The Strokes", "Arctic Monkeys"],
+"correct": 0,
+"note": "Un hymne indéboulonnable des soirées."
+},
+{
+"text": "Quel film de 2002 met en scène un rat cuisinier à Paris ? (Piège)",
+"options": ["Ratatouille", "Souris City", "Stuart Little", "Anastasia"],
+"correct": 0,
+"note": "Ratatouille est sorti en 2007 !"
+},
+{
+"text": "Quelle chanteuse de la Barbade a explosé en 2007 avec « Umbrella » ?",
+"options": ["Rihanna", "Beyoncé", "Alicia Keys", "Nelly Furtado"],
+"correct": 0,
+"note": "Avec Jay-Z en featuring."
+},
+{
+"text": "Quel jeu vidéo de 2003 sur GameCube et PS2 mettait en scène le prince de Perse ?",
+"options": ["Prince of Persia : Les Sables du Temps", "God of War", "Devil May Cry", "Ninja Gaiden"],
+"correct": 0,
+"note": "Avec le pouvoir de rembobiner le temps."
+},
+{
+"text": "Quel film français de 2006 met en scène un employé de banque en train de jouer au casino ? (Piège)",
+"options": ["Camping", "Les Bronzés 3", "OSS 117 : Le Caire", "Dikkenek"],
+"correct": 0,
+"note": "Camping (avec Patrick Chirac) est sorti en 2006."
+},
+{
+"text": "Quel groupe a chanté « Seven Nation Army » en 2003 ?",
+"options": ["The White Stripes", "The Black Keys", "Franz Ferdinand", "Muse"],
+"correct": 0,
+"note": "Un des riffs de basse les plus célèbres de l’histoire."
+},
+{
+"text": "Quelle série américaine de 2004 suivait des femmes au foyer à Wisteria Lane ?",
+"options": ["Desperate Housewives", "Sex and the City", "Gossip Girl", "Charmed"],
+"correct": 0,
+"note": "Bree, Susan, Lynette et Gabrielle."
+},
+{
+"text": "Quel chanteur français a sorti « Relax, Take It Easy » en 2006 ?",
+"options": ["Mika", "Bob Sinclar", "David Guetta", "Martin Solveig"],
+"correct": 0,
+"note": "Le tube pop coloré de Mika."
+},
+{
+"text": "Quel film de 2000 avec Tom Hanks le laisse échoué sur une île avec un ballon de volley ?",
+"options": ["Seul au monde", "Forrest Gump", "La Ligne verte", "Il faut sauver le soldat Ryan"],
+"correct": 0,
+"note": "Wilson !"
+},
+{
+"text": "Quel jeu de rythme sur PS2 permettait de jouer de la guitare en plastique ?",
+"options": ["Guitar Hero", "SingStar", "Dance Dance Revolution", "Rock Band"],
+"correct": 0,
+"note": "Les soirées entre potes sur Through the Fire and Flames."
+},
+{
+"text": "Quel DJ français a sorti « Love Generation » en 2005 ?",
+"options": ["Bob Sinclar", "David Guetta", "Martin Solveig", "Laurent Garnier"],
+"correct": 0,
+"note": "Le générique de la Star Academy."
+},
+{
+"text": "Quel film de 2005 avec Christian Bale relance la saga Batman au cinéma ?",
+"options": ["Batman Begins", "The Dark Knight", "Batman Forever", "Batman & Robin"],
+"correct": 0,
+"note": "Réalisé par Christopher Nolan."
+},
+{
+"text": "Quel dessin animé des années 90 suivait deux castors, Norbert et Daggett ?",
+"options": ["Les Castors allumés", "CatDog", "Bob l’éponge", "La Famille Delajungle"],
+"correct": 0,
+"note": "Un classique de Nickelodeon."
+},
+{
+"text": "Quel groupe de rock français a chanté « L’Homme pressé » en 1996 ?",
+"options": ["Noir Désir", "Louise Attaque", "Matmatah", "Téléphone"],
+"correct": 0,
+"note": "Extrait de l’album 666.667 Club."
+},
+{
+"text": "Quel film d’horreur de 2002 met en scène une cassette vidéo maudite qui tue en 7 jours ?",
+"options": ["Le Cercle (The Ring)", "The Grudge", "Destination finale", "Saw"],
+"correct": 0,
+"note": "Samara sort de la télé."
+},
+{
+"text": "Quel chanteur français a sorti « Dernière danse » en 2004 ?",
+"options": ["Kyo", "Indila", "BB Brunes", "Superbus"],
+"correct": 0,
+"note": "Indila sortira sa Dernière danse en 2013 !"
+},
+{
+"text": "Quel réseau social a explosé en 2004 dans les universités américaines avant de conquérir le monde ?",
+"options": ["Facebook", "Twitter", "Instagram", "Snapchat"],
+"correct": 0,
+"note": "Créé par Mark Zuckerberg."
+},
+{
+"text": "Quel jeu vidéo de 2004 sur Nintendo DS et GameCube permettait de vivre dans un village avec des animaux ?",
+"options": ["Animal Crossing", "Harvest Moon", "Nintendogs", "The Sims"],
+"correct": 0,
+"note": "Et rembourser ses dettes à Tom Nook."
+},
+{
+"text": "Quel film français de 2008 a battu tous les records d’entrées dans le Nord ?",
+"options": ["Bienvenue chez les Ch’tis", "Intouchables", "Les Visiteurs", "Astérix"],
+"correct": 0,
+"note": "Avec Dany Boon et Kad Merad."
+},
+{
+"text": "Quelle série d’animation américaine lancée en 1999 se déroule à Bikini Bottom ?",
+"options": ["Bob l’éponge", "Les Simpson", "South Park", "Futurama"],
+"correct": 0,
+"note": "Bob, Patrick et Carlo."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Chop Suey! » en 2001 ?",
+"options": ["System of a Down", "Korn", "Slipknot", "Deftones"],
+"correct": 0,
+"note": "Wake up!"
+},
+{
+"text": "Quel film de 2001 met en scène un groupe de braqueurs de casinos mené par George Clooney ?",
+"options": ["Ocean’s Eleven", "The Italian Job", "Heat", "Usual Suspects"],
+"correct": 0,
+"note": "Avec Brad Pitt et Matt Damon."
+},
+{
+"text": "Quel sac à dos en toile ultra-simple était sur le dos de tous les collégiens dans les années 2000 ?",
+"options": ["Eastpak", "JanSport", "Quiksilver", "Nike"],
+"correct": 0,
+"note": "Le classique Padded Pak’r."
+},
+{
+"text": "Quel chanteur a sorti « SexyBack » en 2006 ?",
+"options": ["Justin Timberlake", "Timbaland", "Pharrell", "Robbie Williams"],
+"correct": 0,
+"note": "Un énorme virage électro-pop."
+},
+{
+"text": "Quel film de 2003 de Quentin Tarantino met en scène La Mariée en combinaison jaune ?",
+"options": ["Kill Bill : Volume 1", "Pulp Fiction", "Jackie Brown", "Sin City"],
+"correct": 0,
+"note": "Avec Uma Thurman."
+},
+{
+"text": "Quel jeu vidéo de 2005 sur PS2 met en scène le dieu de la guerre spartiate Kratos ?",
+"options": ["God of War", "Devil May Cry", "Prince of Persia", "Shadow of the Colossus"],
+"correct": 0,
+"note": "Avec ses lames du Chaos."
+},
+{
+"text": "Quel groupe de rock français a chanté « Butterfly » en 2006 ?",
+"options": ["Superbus", "Kyo", "BB Brunes", "Shaka Ponk"],
+"correct": 0,
+"note": "La voix de Jennifer Ayache."
+},
+{
+"text": "Quel film de 2004 met en scène un tueur au puzzle dans une salle de bain ?",
+"options": ["Saw", "Hostel", "Seven", "Scream"],
+"correct": 0,
+"note": "Je veux jouer à un jeu."
+},
+{
+"text": "Quel rappeur français a sorti « Comme un aimant » ? (Piège)",
+"options": ["Akhenaton", "Booba", "Rohff", "Soprano"],
+"correct": 0,
+"note": "Sorti en 2000 avec le film du même nom."
+},
+{
+"text": "Quelle marque de chaussures à semelles épaisses et style skate dominait les cours de récré 2000 ?",
+"options": ["DC Shoes / Etnies / Osiris", "Vans", "Converse", "Dr. Martens"],
+"correct": 0,
+"note": "Plus la languette était grosse, mieux c’était."
+},
+{
+"text": "Quel film de 2006 met en scène un espion français gaffeur joué par Jean Dujardin ?",
+"options": ["OSS 117 : Le Caire, nid d’espions", "Brice de Nice", "The Artist", "99 Francs"],
+"correct": 0,
+"note": "J’aime me beurrer la biscotte."
+},
+{
+"text": "Quel groupe a chanté « Hips Don’t Lie » en 2006 ?",
+"options": ["Shakira", "Jennifer Lopez", "Ricky Martin", "Nelly Furtado"],
+"correct": 0,
+"note": "Avec Wyclef Jean."
+},
+{
+"text": "Quel jeu vidéo de 2007 a révolutionné le tir à la première personne sur Xbox 360 et PS3 ?",
+"options": ["Call of Duty 4: Modern Warfare", "Halo 3", "Battlefield 2", "Counter-Strike"],
+"correct": 0,
+"note": "Le multijoueur qui a marqué toute une génération."
+},
+{
+"text": "Quel film de 2007 met en scène des robots géants qui se transforment en voitures ?",
+"options": ["Transformers", "Pacific Rim", "Iron Man", "I, Robot"],
+"correct": 0,
+"note": "Optimus Prime et Bumblebee."
+},
+{
+"text": "Quel chanteur français a sorti « Fous ta cagoule » en 2006 ?",
+"options": ["Fatal Bazooka", "Michael Youn", "Les Inconnus", "Éric et Ramzy"],
+"correct": 0,
+"note": "La parodie rap culte de Michaël Youn."
+},
+{
+"text": "Quelle série américaine lancée en 2005 suit les internes en chirurgie de Seattle ?",
+"options": ["Grey’s Anatomy", "Urgences", "Dr House", "Scrubs"],
+"correct": 0,
+"note": "Meredith Grey et le Dr Mamour."
+},
+{
+"text": "Quel téléphone sorti en 2007 par Apple a tout changé dans la téléphonie ?",
+"options": ["iPhone (1re génération)", "iPhone 3G", "iPod Touch", "BlackBerry Storm"],
+"correct": 0,
+"note": "Présenté par Steve Jobs en janvier 2007."
+},
+{
+"text": "Quel groupe de rock français a chanté « Dis-moi » en 2007 ?",
+"options": ["BB Brunes", "Kyo", "Superbus", "Mademoiselle K"],
+"correct": 0,
+"note": "L’hymne des bébés rockeurs."
+},
+{
+"text": "Quel film de 2008 avec Heath Ledger en Joker est considéré comme un chef-d’œuvre ?",
+"options": ["The Dark Knight", "Batman Begins", "Watchmen", "Iron Man"],
+"correct": 0,
+"note": "Why so serious?"
+},
+{
+"text": "Quelle série d’animation pour adultes créée en 1997 suit quatre écoliers dans le Colorado ?",
+"options": ["South Park", "Les Simpson", "Family Guy", "Futurama"],
+"correct": 0,
+"note": "Cartman, Stan, Kyle et Kenny."
+},
+{
+"text": "Quel film de 2005 avec Jean Dujardin parodie un surfeur de Nice ?",
+"options": ["Brice de Nice", "OSS 117", "Les Petits Mouchoirs", "Lucky Luke"],
+"correct": 0,
+"note": "Je t’ai cassé !"
+},
+{
+"text": "Quel groupe de rock britannique a chanté « Time Is Running Out » en 2003 ?",
+"options": ["Muse", "Radiohead", "Coldplay", "Placebo"],
+"correct": 0,
+"note": "Extrait de l’album Absolution."
+},
+{
+"text": "Quel jeu vidéo de 2001 sur PlayStation 2 met en scène un garçon nommé Sora avec une clé géante ?",
+"options": ["Kingdom Hearts", "Final Fantasy X", "Jak and Daxter", "Ratchet & Clank"],
+"correct": 0,
+"note": "Le mélange fou entre Disney et Final Fantasy."
+},
+{
+"text": "Quel film d’animation de 2008 de Pixar met en scène un petit robot nettoyeur sur Terre ?",
+"options": ["WALL-E", "Là-haut", "Ratatouille", "Cars"],
+"correct": 0,
+"note": "WALL-E et EVE."
+}
+{
+"text": "Quel film de 1995 avec Kevin Spacey se termine par le mystère de Keyser Söze ?",
+"options": ["Usual Suspects", "Seven", "L.A. Confidential", "Heat"],
+"correct": 0,
+"note": "Un des plus grands twists du cinéma des années 90."
+},
+{
+"text": "Quelle chanteuse canadienne a sorti « Ironic » en 1995 ?",
+"options": ["Alanis Morissette", "Céline Dion", "Shania Twain", "Avril Lavigne"],
+"correct": 0,
+"note": "Extrait de l’album culte Jagged Little Pill."
+},
+{
+"text": "Quel jeu vidéo de 1998 sur Nintendo 64 met en scène Link avec une ocarina ?",
+"options": ["Zelda: Ocarina of Time", "Majora’s Mask", "A Link to the Past", "Wind Waker"],
+"correct": 0,
+"note": "Considéré comme l’un des meilleurs jeux de tous les temps."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Californication » en 1999 ?",
+"options": ["Red Hot Chili Peppers", "Foo Fighters", "Pearl Jam", "Incubus"],
+"correct": 0,
+"note": "Le grand retour de John Frusciante."
+},
+{
+"text": "Quel film français de 1998 avec Christian Clavier et Jean Reno se passe en Amérique ?",
+"options": ["Les Visiteurs 2 : Les Couloirs du temps", "Les Visiteurs en Amérique", "Les Anges gardiens", "L’Enquête corse"],
+"correct": 0,
+"note": "Les Visiteurs 2 sort en 1998 (en Amérique en 2001)."
+},
+{
+"text": "Quelle émission jeunesse diffusée sur TF1 dès 1987 a marqué toutes les années 90 ?",
+"options": ["Club Dorothée", "Les Minikeums", "KD2A", "TFOU"],
+"correct": 0,
+"note": "Dragon Ball Z, Les Chevaliers du Zodiaque, Hélène et les Garçons..."
+},
+{
+"text": "Quel groupe de hip-hop américain a sorti « Gangsta’s Paradise » en 1995 ?",
+"options": ["Coolio", "2Pac", "Notorious B.I.G.", "Ice Cube"],
+"correct": 0,
+"note": "Bande originale du film Esprits rebelles."
+},
+{
+"text": "Quel jouet électronique de 1998 ressemblait à une petite chouette poilue qui parlait ?",
+"options": ["Furby", "Tamagotchi", "Fidget Spinner", "Robosapien"],
+"correct": 0,
+"note": "Il parlait d’abord en Furbish avant d’apprendre quelques mots."
+},
+{
+"text": "Quel film de 1994 de Quentin Tarantino met en scène Vincent Vega et Jules Winnfield ?",
+"options": ["Pulp Fiction", "Reservoir Dogs", "Jackie Brown", "True Romance"],
+"correct": 0,
+"note": "Palme d’or à Cannes en 1994."
+},
+{
+"text": "Quel chanteur français a sorti « Tombé pour elle » en 1995 ?",
+"options": ["Pascal Obispo", "Florent Pagny", "Patrick Bruel", "Marc Lavoine"],
+"correct": 0,
+"note": "L’île aux oiseaux."
+},
+{
+"text": "Quelle série américaine de 1990 suivait un ado de Philadelphie envoyé chez son oncle à Los Angeles ?",
+"options": ["Le Prince de Bel-Air", "Cosby Show", "Arnold et Willy", "La Vie de famille"],
+"correct": 0,
+"note": "Will Smith en a même chanté le générique."
+},
+{
+"text": "Quel jeu vidéo de combat de 1992 a popularisé les « Fatalities » ?",
+"options": ["Mortal Kombat", "Street Fighter II", "Tekken", "Soulcalibur"],
+"correct": 0,
+"note": "Finish Him !"
+},
+{
+"text": "Quelle chanteuse américaine a chanté « My Heart Will Go On » pour Titanic ?",
+"options": ["Céline Dion", "Whitney Houston", "Mariah Carey", "Toni Braxton"],
+"correct": 0,
+"note": "Sorti en 1997 (Céline Dion est canadienne)."
+},
+{
+"text": "Quel film d’animation Disney de 1994 se déroule dans la savane africaine ?",
+"options": ["Le Roi Lion", "Le Livre de la Jungle", "Tarzan", "Frère des ours"],
+"correct": 0,
+"note": "Hakuna Matata."
+},
+{
+"text": "Quel groupe britannique a chanté « Wonderwall » en 1995 ?",
+"options": ["Oasis", "Blur", "Pulp", "Radiohead"],
+"correct": 0,
+"note": "Les frères Gallagher au sommet de la Britpop."
+},
+{
+"text": "Quel lecteur de musique portable à disquettes ou petits CD carrés faisait fureur vers 2000 ?",
+"options": ["MiniDisc", "iPod", "Walkman cassette", "Zune"],
+"correct": 0,
+"note": "Le format Sony ultra-compact."
+},
+{
+"text": "Quel film de 1997 avec Will Smith et Tommy Lee Jones parle d’agents en costume noir traquant des aliens ?",
+"options": ["Men in Black", "Independence Day", "Wild Wild West", "Matrix"],
+"correct": 0,
+"note": "Et le célèbre flash qui efface la mémoire."
+},
+{
+"text": "Quelle série française des années 90 suivait des étudiants en fac autour d’un groupe de rock ?",
+"options": ["Hélène et les Garçons", "Premiers Baisers", "Les Filles d’à côté", "Sous le soleil"],
+"correct": 0,
+"note": "Dans le célèbre garage."
+},
+{
+"text": "Quel groupe de rap français a sorti « Je danse le Mia » en 1994 ?",
+"options": ["IAM", "Suprême NTM", "MC Solaar", "Sexion d’Assaut"],
+"correct": 0,
+"note": "Un immense tube nostalgique des années 80 signé IAM."
+},
+{
+"text": "Quel jeu vidéo de 1996 sur PlayStation mettait en scène l’archéologue Lara Croft ?",
+"options": ["Tomb Raider", "Uncharted", "Resident Evil", "Dino Crisis"],
+"correct": 0,
+"note": "Les pyramides et les dinosaures en 3D."
+},
+{
+"text": "Quel boys band français a chanté « Partir un jour » en 1996 ?",
+"options": ["2Be3", "Alliage", "G-Squad", "Worlds Apart"],
+"correct": 0,
+"note": "Filip, Adel et Frank."
+},
+{
+"text": "Quel film de 1996 avec Robin Williams met en scène un jeu de société magique qui libère la jungle ?",
+"options": ["Jumanji", "Hook", "Madame Doubtfire", "Flubber"],
+"correct": 0,
+"note": "Attention aux roulements de tambour !"
+},
+{
+"text": "Quel groupe de rock américain a chanté « Zombie » en 1994 ?",
+"options": ["The Cranberries", "No Doubt", "Garbage", "The Cardigans"],
+"correct": 0,
+"note": "Le groupe irlandais mené par Dolores O’Riordan."
+},
+{
+"text": "Quelle console de Nintendo sortie en 1990 en Europe a accueilli Super Mario World ?",
+"options": ["Super Nintendo (SNES)", "NES", "Nintendo 64", "GameCube"],
+"correct": 0,
+"note": "La reine des 16 bits."
+},
+{
+"text": "Quel film de 1994 avec Tom Hanks raconte la vie d’un homme simple qui court à travers l’Amérique ?",
+"options": ["Forrest Gump", "Seul au monde", "La Ligne verte", "Philadelphia"],
+"correct": 0,
+"note": "La vie, c’est comme une boîte de chocolats."
+},
+{
+"text": "Quelle chanteuse a sorti « Wannabe » avec son groupe en 1996 ?",
+"options": ["Spice Girls", "All Saints", "Destiny’s Child", "TLC"],
+"correct": 0,
+"note": "Girl Power !"
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène des bébés en couches, dont Casse-Bonbon ?",
+"options": ["Les Razmoket", "Hé Arnold !", "Doug", "La Cour de récré"],
+"correct": 0,
+"note": "Tommy, Charles-Édouard et Angelica."
+},
+{
+"text": "Quel rappeur français a sorti « Bouge de là » en 1991 ?",
+"options": ["MC Solaar", "IAM", "NTM", "Assassin"],
+"correct": 0,
+"note": "Le premier grand tube du rap français grand public."
+},
+{
+"text": "Quel film de 1995 de Pixar a été le premier long-métrage entièrement en images de synthèse ?",
+"options": ["Toy Story", "1001 Pattes", "Fourmiz", "Shrek"],
+"correct": 0,
+"note": "Vers l’infini et au-delà !"
+},
+{
+"text": "Quel groupe de pop-rock britannique a chanté « Creep » en 1992 ?",
+"options": ["Radiohead", "Blur", "Oasis", "Suede"],
+"correct": 0,
+"note": "L’un des morceaux les plus emblématiques des années 90."
+},
+{
+"text": "Quelle série des années 90 suivait deux agents du FBI, Mulder et Scully ?",
+"options": ["X-Files", "Twin Peaks", "Roswell", "Fringe"],
+"correct": 0,
+"note": "La vérité est ailleurs."
+},
+{
+"text": "Quel jeu vidéo de 1996 sur Game Boy a lancé le phénomène Pikachu ?",
+"options": ["Pokémon Rouge et Bleu", "Digimon", "Tamagotchi", "Dragon Quest Monsters"],
+"correct": 0,
+"note": "Attrapez-les tous !"
+},
+{
+"text": "Quel film de 1999 de David Fincher met en scène Brad Pitt et Edward Norton ?",
+"options": ["Fight Club", "Seven", "The Game", "Zodiac"],
+"correct": 0,
+"note": "La première règle..."
+},
+{
+"text": "Quelle chanteuse américaine a sorti « No Scrubs » avec son groupe en 1999 ?",
+"options": ["TLC", "Destiny’s Child", "En Vogue", "Salt-N-Pepa"],
+"correct": 0,
+"note": "Un classique absolu du R&B des années 90."
+},
+{
+"text": "Quel dessin animé diffusé sur France 3 mettait en scène des marionnettes parodiant des stars ?",
+"options": ["Les Minikeums", "Les Guignols", "Bébête Show", "Ratz"],
+"correct": 0,
+"note": "Coco, Nag, Jo et les autres."
+},
+{
+"text": "Quel groupe américain a chanté « Don’t Speak » en 1996 ?",
+"options": ["No Doubt", "The Cranberries", "Garbage", "Blondie"],
+"correct": 0,
+"note": "La voix de Gwen Stefani."
+},
+{
+"text": "Quel film de 1993 avec Bill Murray le fait revivre indéfiniment la même journée ?",
+"options": ["Un jour sans fin", "S.O.S. Fantômes", "Lost in Translation", "Le Jour de la Marmotte"],
+"correct": 0,
+"note": "Le 2 février à Punxsutawney."
+},
+{
+"text": "Quel jeu vidéo de 1996 sur PlayStation a lancé le genre du « survival horror » ?",
+"options": ["Resident Evil", "Silent Hill", "Alone in the Dark", "Parasite Eve"],
+"correct": 0,
+"note": "Le manoir Spencer et ses zombies."
+},
+{
+"text": "Quel groupe français a sorti « L’Aventurier » ? (Piège 80s)",
+"options": ["Indochine", "Téléphone", "Noir Désir", "Louise Attaque"],
+"correct": 0,
+"note": "1982, mais indémodable dans les soirées 90/2000."
+},
+{
+"text": "Quel film de 1998 avec Matt Damon et Ben Affleck a remporté l’Oscar du meilleur scénario ?",
+"options": ["Will Hunting", "Il faut sauver le soldat Ryan", "Armageddon", "The Truman Show"],
+"correct": 0,
+"note": "Réalisé par Gus Van Sant."
+},
+{
+"text": "Quelle marque de boisson gazeuse à la pomme ou aux fruits a explosé avec des pub déjantées dans les 90s ?",
+"options": ["Orangina", "Fanta", "Sprite", "Bang Bang"],
+"correct": 0,
+"note": "Secouez-moi, secouez-moi !"
+},
+{
+"text": "Quel film d’animation de 1998 met en scène une jeune Chinoise qui prend la place de son père à l’armée ?",
+"options": ["Mulan", "Pocahontas", "Hercule", "Anastasia"],
+"correct": 0,
+"note": "Avec le petit dragon Mushu."
+},
+{
+"text": "Quel groupe de rap américain a sorti « Still D.R.E. » en 1999 ?",
+"options": ["Dr. Dre & Snoop Dogg", "Eminem", "50 Cent", "Nas"],
+"correct": 0,
+"note": "Reconnaissable dès les premières notes de piano."
+},
+{
+"text": "Quelle série des années 90 suivait six amis new-yorkais au Central Perk ?",
+"options": ["Friends", "Seinfeld", "How I Met Your Mother", "Scrubs"],
+"correct": 0,
+"note": "Rachel, Ross, Monica, Chandler, Joey et Phoebe."
+},
+{
+"text": "Quel jeu vidéo de 1998 sur PlayStation mettait en scène l’espion Solid Snake ?",
+"options": ["Metal Gear Solid", "Splinter Cell", "Syphon Filter", "Hitman"],
+"correct": 0,
+"note": "Réalisé par Hideo Kojima."
+},
+{
+"text": "Quel film de 1997 avec Bruce Willis et Milla Jovovich est un chef-d’œuvre de science-fiction de Luc Besson ?",
+"options": ["Le Cinquième Élément", "Léon", "Nikita", "Valérian"],
+"correct": 0,
+"note": "Multipass !"
+},
+{
+"text": "Quel chanteur a sorti « Believe » en 1998 en popularisant l’Auto-Tune ?",
+"options": ["Cher", "Madonna", "Kylie Minogue", "Whitney Houston"],
+"correct": 0,
+"note": "Un effet vocal qui a changé toute la musique pop."
+},
+{
+"text": "Quel bonbon en poudre sucrée mangeait-on en trempant une sucette ou avec une paille ?",
+"options": ["Tang / Poudre acidulée", "Carambar", "Malabar", "Carensac"],
+"correct": 0,
+"note": "Les tubes de poudre acide des cours de récré."
+},
+{
+"text": "Quel film de 1990 avec Macaulay Culkin le laisse seul face à deux cambrioleurs ?",
+"options": ["Maman, j’ai raté l’avion !", "Richie Rich", "My Girl", "Denis la Malice"],
+"correct": 0,
+"note": "Kevin McCallister à Noël."
+},
+{
+"text": "Quel groupe britannique a chanté « Song 2 » (Woo-hoo !) en 1997 ?",
+"options": ["Blur", "Oasis", "Pulp", "Supergrass"],
+"correct": 0,
+"note": "Un tube rock explosif de 2 minutes."
+},
+{
+"text": "Quel dessin animé des années 90 mettait en scène des grenouilles ninjas ? (Piège)",
+"options": ["Tortues Ninja", "Battletoads", "Street Sharks", "Biker Mice"],
+"correct": 0,
+"note": "Ce sont des tortues, pas des grenouilles !"
+},
+{
+"text": "Quel film de 1995 de Martin Scorsese raconte les dessous de Las Vegas avec Robert De Niro ?",
+"options": ["Casino", "Les Affranchis", "Heat", "Pulp Fiction"],
+"correct": 0,
+"note": "Avec Joe Pesci et Sharon Stone."
+},
+{
+"text": "Quel chanteur français a sorti « Savoir aimer » en 1997 ?",
+"options": ["Florent Pagny", "Pascal Obispo", "Patrick Bruel", "Garou"],
+"correct": 0,
+"note": "Un des plus grands succès de sa carrière."
+},
+{
+"text": "Quel jeu vidéo de 1999 sur Dreamcast et PC était un jeu de course de voitures radiocommandées ?",
+"options": ["Re-Volt", "Micro Machines", "Crash Team Racing", "Wipeout"],
+"correct": 0,
+"note": "Dans les quartiers, supermarchés et musées."
+},
+{
+"text": "Quelle chanteuse américaine a sorti « Say My Name » avec les Destiny’s Child en 1999 ?",
+"options": ["Beyoncé", "Rihanna", "Alicia Keys", "Brandy"],
+"correct": 0,
+"note": "Avec Kelly Rowland et Michelle Williams."
+},
+{
+"text": "Quel film de 1991 avec Arnold Schwarzenegger met en scène le robot liquide T-1000 ?",
+"options": ["Terminator 2 : Le Jugement dernier", "Total Recall", "Predator", "True Lies"],
+"correct": 0,
+"note": "Hasta la vista, baby."
+},
+{
+"text": "Quel réseau de messagerie instantanée avant MSN utilisait un numéro UIN et une fleur verte ?",
+"options": ["ICQ", "AIM", "Skype", "Yahoo! Messenger"],
+"correct": 0,
+"note": "Le célèbre son « Uh-oh ! »."
+},
+{
+"text": "Quel film de 1999 avec Tom Hanks se déroule dans le couloir de la mort d’une prison ?",
+"options": ["La Ligne verte", "Les Évadés", "Forrest Gump", "Seul au monde"],
+"correct": 0,
+"note": "Adapté de Stephen King, avec John Coffey."
+},
+{
+"text": "Quel groupe français a sorti « J’t’emmène au vent » en 1997 ?",
+"options": ["Louise Attaque", "Noir Désir", "Matmatah", "Tryo"],
+"correct": 0,
+"note": "Le violon mythique d’Arnaud Samuel."
+},
+{
+"text": "Quel jeu vidéo de 1998 sur PC est un jeu de stratégie culte entre Terrans, Zergs et Protoss ?",
+"options": ["StarCraft", "Warcraft II", "Age of Empires", "Command & Conquer"],
+"correct": 0,
+"note": "La référence de l’e-sport en Corée du Sud."
+},
+{
+"text": "Quel film de 1996 de Wes Craven a relancé les films d’horreur pour ados avec Ghostface ?",
+"options": ["Scream", "Souviens-toi l’été dernier", "Destination finale", "Halloween H20"],
+"correct": 0,
+"note": "Quel est ton film d’horreur préféré ?"
+},
+{
+"text": "Quelle série américaine de 1998 suivait une adolescente qui découvre qu’elle a des pouvoirs le jour de ses 16 ans ?",
+"options": ["Sabrina, l’apprentie sorcière", "Charmed", "Buffy", "Ma sorcière bien-aimée"],
+"correct": 0,
+"note": "Avec le chat Salem qui parle."
+},
+{
+"text": "Quel groupe a chanté « Blue (Da Ba Dee) » en 1998 ?",
+"options": ["Eiffel 65", "Aqua", "Vengaboys", "Scooter"],
+"correct": 0,
+"note": "Le trio italien d’eurodance."
+},
+{
+"text": "Quel film de 1995 avec Bruce Willis et Brad Pitt parle d’un virus mortel et de voyage dans le temps ?",
+"options": ["L’Armée des 12 singes", "Piège de cristal", "Le Cinquième Élément", "Matrix"],
+"correct": 0,
+"note": "Réalisé par Terry Gilliam."
+},
+{
+"text": "Quel accessoire de téléphone des années 2000 clignotait avant même que le SMS n’arrive ?",
+"options": ["L’antenne / le sticker clignotant", "La coque silicone", "Le PopSocket", "La batterie externe"],
+"correct": 0,
+"note": "Collé au dos du Nokia 3310."
+},
+{
+"text": "Quel chanteur français a sorti « Belle » dans la comédie musicale Notre-Dame de Paris (1998) ?",
+"options": ["Garou, Daniel Lavoie et Patrick Fiori", "Florent Pagny et Pascal Obispo", "Jean-Jacques Goldman", "Francis Cabrel"],
+"correct": 0,
+"note": "Un des plus gros succès musicaux en France."
+},
+{
+"text": "Quel jeu vidéo de 1997 sur Nintendo 64 est le mythique FPS tiré d’un James Bond ?",
+"options": ["GoldenEye 007", "Perfect Dark", "Doom 64", "Turok"],
+"correct": 0,
+"note": "Les parties à 4 en écran splitté sur le même canapé !"
+},
+{
+"text": "Quel film de 1998 de Michael Bay met en scène des foreurs envoyés sur un astéroïde ?",
+"options": ["Armageddon", "Deep Impact", "Independence Day", "Godzilla"],
+"correct": 0,
+"note": "Avec la chanson I Don’t Want to Miss a Thing d’Aerosmith."
+},
+{
+"text": "Quel groupe de pop danois a chanté « Barbie Girl » en 1997 ?",
+"options": ["Aqua", "Vengaboys", "Ace of Base", "Eiffel 65"],
+"correct": 0,
+"note": "I’m a Barbie girl, in the Barbie world !"
+},
+{
+"text": "Quel film français de 1995 de Mathieu Kassovitz suit une journée en banlieue après une bavure ?",
+"options": ["La Haine", "Ma 6-T va crack-er", "Assassin(s)", "Le Péril jeune"],
+"correct": 0,
+"note": "Jusqu’ici tout va bien..."
+},
+{
+"text": "Quelle série japonaise diffusée dans les années 90 suivait Olivier Atton sur un terrain de foot interminable ?",
+"options": ["Olive et Tom (Captain Tsubasa)", "L’École des champions", "Supa Strikas", "Inazuma Eleven"],
+"correct": 0,
+"note": "Un terrain si long qu’on voyait la courbure de la Terre."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Black Hole Sun » en 1994 ?",
+"options": ["Soundgarden", "Nirvana", "Alice in Chains", "Pearl Jam"],
+"correct": 0,
+"note": "La voix incroyable de Chris Cornell."
+},
+{
+"text": "Quel film de 1994 avec Jim Carrey parle d’un employé de banque timide qui trouve un masque vert ?",
+"options": ["The Mask", "Ace Ventura", "Dumb & Dumber", "Menteur, menteur"],
+"correct": 0,
+"note": "Sssssssplendide !"
+},
+{
+"text": "Quel logiciel de lecture audio sur PC était roi dans les années 2000 avec son slogan « It really whips the llama’s ass » ?",
+"options": ["Winamp", "VLC", "Windows Media Player", "iTunes"],
+"correct": 0,
+"note": "Et ses centaines de skins personnalisables."
+},
+{
+"text": "Quel film de 1997 met en scène un paquebot insubmersible avec Leonardo DiCaprio et Kate Winslet ?",
+"options": ["Titanic", "La Légende du pianiste", "Pearl Harbor", "Master and Commander"],
+"correct": 0,
+"note": "11 Oscars pour James Cameron."
+},
+{
+"text": "Quel groupe français a sorti « L’Apologie » en 1998 ?",
+"options": ["Matmatah", "Louise Attaque", "Tryo", "Mano Negra"],
+"correct": 0,
+"note": "Avec Lambé An Dro sur le même album."
+},
+{
+"text": "Quel jeu vidéo de 1999 sur PC permettait de créer des familles et de construire des maisons ?",
+"options": ["Les Sims", "SimCity 3000", "Theme Hospital", "RollerCoaster Tycoon"],
+"correct": 0,
+"note": "Les Sims 1 sort en février 2000."
+},
+{
+"text": "Quelle chanteuse américaine a sorti « ...Baby One More Time » en 1998 ?",
+"options": ["Britney Spears", "Christina Aguilera", "Jessica Simpson", "Mandy Moore"],
+"correct": 0,
+"note": "Hit me baby one more time !"
+},
+{
+"text": "Quel film de 1999 avec Hugh Grant et Julia Roberts se passe dans une librairie à Londres ?",
+"options": ["Coup de foudre à Notting Hill", "Quatre mariages et un enterrement", "Love Actually", "Bridget Jones"],
+"correct": 0,
+"note": "Je suis juste une fille, debout devant un garçon..."
+},
+{
+"text": "Quel groupe néerlandais a chanté « Boom, Boom, Boom, Boom!! » en 1998 ?",
+"options": ["Vengaboys", "2 Unlimited", "Aqua", "Scooter"],
+"correct": 0,
+"note": "L’hymne des boums des années 90."
+},
+{
+"text": "Quel film français de 1999 met en scène Astérix et Obélix avec Christian Clavier et Gérard Depardieu ?",
+"options": ["Astérix et Obélix contre César", "Mission Cléopâtre", "Astérix aux Jeux olympiques", "Au service de Sa Majesté"],
+"correct": 0,
+"note": "Le tout premier film en prises de vues réelles."
+},
+{
+"text": "Quelle console portable de Sony est sortie en 2004/2005 avec des petits disques UMD ?",
+"options": ["PSP (PlayStation Portable)", "PS Vita", "Game Boy Advance", "Nintendo DS"],
+"correct": 0,
+"note": "Une claque graphique pour une console portable."
+},
+{
+"text": "Quel groupe de rock américain a chanté « Smells Like Teen Spirit » en 1991 ?",
+"options": ["Nirvana", "Pearl Jam", "Soundgarden", "Green Day"],
+"correct": 0,
+"note": "L’album Nevermind a bouleversé les années 90."
+},
+{
+"text": "Quel film de 1993 avec Steven Spielberg parle d’une liste de personnes sauvées pendant la Seconde Guerre mondiale ?",
+"options": ["La Liste de Schindler", "Il faut sauver le soldat Ryan", "La Vie est belle", "Le Pianiste"],
+"correct": 0,
+"note": "Tourné majoritairement en noir et blanc."
+},
+{
+"text": "Quel rappeur américain a sorti « The Real Slim Shady » en 2000 ?",
+"options": ["Eminem", "50 Cent", "Dr. Dre", "Snoop Dogg"],
+"correct": 0,
+"note": "Extrait de The Marshall Mathers LP."
+},
+{
+"text": "Quel jeu vidéo de 1999 sur PlayStation est un jeu de simulation de course automobile réaliste ?",
+"options": ["Gran Turismo 2", "Need for Speed", "Burnout", "Driver"],
+"correct": 0,
+"note": "Avec les fameux permis de conduire à passer."
+},
+{
+"text": "Quel film de 1994 avec Tim Robbins et Morgan Freeman raconte une évasion de prison ?",
+"options": ["Les Évadés", "La Ligne verte", "Alcatraz", "Papillon"],
+"correct": 0,
+"note": "Andy Dufresne et Red."
+},
+{
+"text": "Quelle série américaine de 1993 suivait des adolescents à Malibu avec des maillots de bain rouges ?",
+"options": ["Alerte à Malibu", "Beverly Hills 90210", "Melrose Place", "Dawson"],
+"correct": 0,
+"note": "Avec David Hasselhoff et Pamela Anderson."
+},
+{
+"text": "Quel groupe français a sorti « L’Hymne de nos campagnes » en 1998 ?",
+"options": ["Tryo", "Sinsemilia", "Dub Inc", "Matmatah"],
+"correct": 0,
+"note": "Un classique absolu des feux de camp."
+},
+{
+"text": "Quel film de 1996 avec Tom Cruise et Cuba Gooding Jr. a popularisé « Show me the money! » ?",
+"options": ["Jerry Maguire", "Top Gun", "Mission: Impossible", "Rain Man"],
+"correct": 0,
+"note": "En français : Montre-moi le pognon !"
+},
+{
+"text": "Quel accessoire de mode en plastique souple se portait serré autour du cou dans les années 90 ?",
+"options": ["Le ras-de-cou tatouage (tattoo choker)", "Le bandana", "La gourmette", "Le piercing de nez"],
+"correct": 0,
+"note": "Noir, extensible et incontournable."
+},
+{
+"text": "Quel film de 1998 de Steven Spielberg s’ouvre sur la scène réaliste du débarquement en Normandie ?",
+"options": ["Il faut sauver le soldat Ryan", "Dunkerque", "La Ligne rouge", "Platoon"],
+"correct": 0,
+"note": "Omaha Beach, le 6 juin 1944."
+},
+{
+"text": "Quel groupe pop-rock français a chanté « Un jour en France » en 1992 ?",
+"options": ["Noir Désir", "Téléphone", "Indochine", "Mano Negra"],
+"correct": 0,
+"note": "Extrait de l’album Tostaky."
+},
+{
+"text": "Quel jeu vidéo de 1996 sur PC est un jeu de gestion d’hôpital complètement déjanté ?",
+"options": ["Theme Hospital", "Two Point Hospital", "SimCity 2000", "Dungeon Keeper"],
+"correct": 0,
+"note": "La maladie de la grosse tête à dégonfler !"
+},
+{
+"text": "Quel film de 1999 de Sofia Coppola se passe dans une banlieue américaine avec cinq sœurs ?",
+"options": ["Virgin Suicides", "Lost in Translation", "Marie-Antoinette", "American Beauty"],
+"correct": 0,
+"note": "Avec une bande originale signée Air."
+},
+{
+"text": "Quel chanteur français a sorti « Mistral gagnant » ? (Piège 80s)",
+"options": ["Renaud", "Jean-Jacques Goldman", "Francis Cabrel", "Alain Souchon"],
+"correct": 0,
+"note": "Sorti en 1985, mais un monument de toutes les décennies."
+},
+{
+"text": "Quel film de 1995 avec Robin Williams parle de deux enfants jouant à un jeu qui les aspire ?",
+"options": ["Jumanji", "Zathura", "Hook", "Labyrinthe"],
+"correct": 0,
+"note": "Sorti en décembre 1995 aux États-Unis."
+},
+{
+"text": "Quelle marque de téléphones portables a sorti le célèbre jeu du serpent (Snake) ?",
+"options": ["Nokia", "Motorola", "Ericsson", "Alcatel"],
+"correct": 0,
+"note": "Un passe-temps légendaire sur le 3210 et 3310."
+},
+{
+"text": "Quel groupe de pop suédois a chanté « All That She Wants » en 1992 ?",
+"options": ["Ace of Base", "ABBA", "Roxette", "The Cardigans"],
+"correct": 0,
+"note": "Un tube planétaire du début des années 90."
+},
+{
+"text": "Quel film de 1999 avec Kevin Spacey se déroule dans une banlieue américaine avec des pétales de rose ?",
+"options": ["American Beauty", "Fight Club", "Magnolia", "Sixième Sens"],
+"correct": 0,
+"note": "5 Oscars dont meilleur film."
 }
 ]
