@@ -1870,7 +1870,7 @@
 "options": ["2", "3", "4", "5"],
 "correct": 2,
 "note": "Quatre côtés, toujours !"
-}
+},
 {
 "text": "Quel pays est traversé par le canal de Panama ?",
 "options": ["Le Costa Rica", "Le Panama", "La Colombie", "Le Mexique"],
@@ -2470,7 +2470,7 @@
 "options": ["Prague", "Bratislava", "Budapest", "Vienne"],
 "correct": 1,
 "note": "Située au bord du Danube."
-}
+},
 {
 "text": "Quelle est la capitale de la Slovaquie ?",
 "options": ["Prague", "Bratislava", "Budapest", "Vienne"],
