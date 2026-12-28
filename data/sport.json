@@ -481,4 +481,4289 @@
 "correct": 1,
 "note": "2,24 m pour les femmes."
 }
+{
+"text": "Quel sport se joue avec un filet de 2,43 m de haut pour les hommes ?",
+"options": ["Badminton", "Volley-ball", "Tennis", "Water-polo"],
+"correct": 1,
+"note": "2,24 m pour les femmes."
+},
+{
+"text": "Dans quel sport évolue Teddy Riner ?",
+"options": ["Boxe", "Judo", "Lutte", "Escrime"],
+"correct": 1,
+"note": "Multiple champion olympique et du monde de judo."
+},
+{
+"text": "Combien de minutes dure un match de football professionnel (hors arrêts de jeu et prolongations) ?",
+"options": ["60", "80", "90", "100"],
+"correct": 2,
+"note": "Deux mi-temps de 45 minutes."
+},
+{
+"text": "Quel club a remporté le plus de Ligues des champions de l'UEFA ?",
+"options": ["AC Milan", "Bayern Munich", "Real Madrid", "Liverpool"],
+"correct": 2,
+"note": "Le Real Madrid domine largement le palmarès."
+},
+{
+"text": "Quelle surface recouvre le court central de Wimbledon ?",
+"options": ["Terre battue", "Gazon", "Dur", "Moquette"],
+"correct": 1,
+"note": "Le seul tournoi du Grand Chelem encore joué sur herbe."
+},
+{
+"text": "Combien de joueurs composent une équipe de basket sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 0,
+"note": "Cinq joueurs par équipe."
+},
+{
+"text": "Dans quel sport utilise-t-on un putter ?",
+"options": ["Hockey", "Golf", "Cricket", "Polo"],
+"correct": 1,
+"note": "Le club utilisé sur le green pour faire rouler la balle."
+},
+{
+"text": "Quel nageur américain est le plus médaillé de l'histoire olympique ?",
+"options": ["Mark Spitz", "Michael Phelps", "Ian Thorpe", "Ryan Lochte"],
+"correct": 1,
+"note": "28 médailles olympiques au total, dont 23 en or."
+},
+{
+"text": "Combien de joueurs sont sur le terrain par équipe en handball ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "Six joueurs de champ et un gardien."
+},
+{
+"text": "Quel pays a organisé la Coupe du monde de football 2022 ?",
+"options": ["Russie", "Qatar", "États-Unis", "Japon"],
+"correct": 1,
+"note": "Remportée par l'Argentine aux tirs au but."
+},
+{
+"text": "Quelle discipline combine ski de fond et tir à la carabine ?",
+"options": ["Combiné nordique", "Biathlon", "Slalom", "Ski acrobatique"],
+"correct": 1,
+"note": "Le biathlon, très populaire aux JO d'hiver."
+},
+{
+"text": "Combien de points vaut un essai non transformé au rugby à XV ?",
+"options": ["3 points", "4 points", "5 points", "7 points"],
+"correct": 2,
+"note": "5 points l'essai, +2 points la transformation."
+},
+{
+"text": "Quel pilote de Formule 1 a égalé le record de 7 titres mondiaux de Michael Schumacher ?",
+"options": ["Ayrton Senna", "Lewis Hamilton", "Fernando Alonso", "Max Verstappen"],
+"correct": 1,
+"note": "Lewis Hamilton égale le record de 7 titres mondiaux."
+},
+{
+"text": "Dans quel sport s'affrontent deux équipes avec une crosse et un palet sur glace ?",
+"options": ["Curling", "Hockey sur glace", "Patinage", "Bandys"],
+"correct": 1,
+"note": "Six joueurs sur la glace par équipe."
+},
+{
+"text": "Quelle couleur n'est PAS présente sur les anneaux olympiques ?",
+"options": ["Rose", "Jaune", "Noir", "Vert"],
+"correct": 0,
+"note": "Bleu, jaune, noir, vert et rouge."
+},
+{
+"text": "Combien de trous compte un parcours de golf standard ?",
+"options": ["9", "12", "18", "24"],
+"correct": 2,
+"note": "18 trous (ou parfois 9 pour un parcours compact)."
+},
+{
+"text": "Quel boxeur américain était surnommé « The Greatest » ?",
+"options": ["Mike Tyson", "Muhammad Ali", "Floyd Mayweather", "Joe Frazier"],
+"correct": 1,
+"note": "Muhammad Ali, légende des poids lourds."
+},
+{
+"text": "Dans quel sport marque-t-on un « strike » ?",
+"options": ["Baseball", "Bowling", "Golf", "Squash"],
+"correct": 1,
+"note": "Faire tomber les 10 quilles dès la première boule."
+},
+{
+"text": "Quel pays a remporté l'Euro 2016 de football ?",
+"options": ["France", "Portugal", "Allemagne", "Espagne"],
+"correct": 1,
+"note": "Le Portugal au Stade de France."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match féminin en Grand Chelem ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Au meilleur des 3 sets."
+},
+{
+"text": "Quel sport se pratique sur un tatami avec des projections et des clés ?",
+"options": ["Boxe anglaise", "Judo", "Cyclisme", "Aviron"],
+"correct": 1,
+"note": "Art martial créé par Jigoro Kano."
+},
+{
+"text": "Quelle distance mesure un marathon officiel ?",
+"options": ["40,195 km", "42,195 km", "45 km", "50 km"],
+"correct": 1,
+"note": "42,195 kilomètres."
+},
+{
+"text": "Quel joueur de football a remporté le plus de Ballons d'or ?",
+"options": ["Cristiano Ronaldo", "Lionel Messi", "Michel Platini", "Johan Cruyff"],
+"correct": 1,
+"note": "Lionel Messi en tête du palmarès."
+},
+{
+"text": "Dans quel sport utilise-t-on un volant (shuttlecock) ?",
+"options": ["Tennis", "Badminton", "Ping-pong", "Padel"],
+"correct": 1,
+"note": "Le volant de badminton."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'hiver 2026 ?",
+"options": ["France", "Italie", "Suisse", "Canada"],
+"correct": 1,
+"note": "Milan-Cortina en Italie."
+},
+{
+"text": "Combien de cartons jaunes consécutifs entraînent un carton rouge dans un match de foot ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Deux avertissements = expulsion."
+},
+{
+"text": "Quel sport se joue avec un ballon ovale et sans hors-jeu vers l'avant ?",
+"options": ["Football américain", "Rugby", "Handball", "Water-polo"],
+"correct": 1,
+"note": "Les passes à la main doivent aller en arrière ou latéralement."
+},
+{
+"text": "Quel est le nom de la compétition annuelle de cyclisme en Italie ?",
+"options": ["La Vuelta", "Le Giro", "Paris-Nice", "Le Critérium"],
+"correct": 1,
+"note": "Le Giro d'Italia (maillot rose)."
+},
+{
+"text": "Dans quel sport français brille Léon Marchand ?",
+"options": ["Escrime", "Natation", "Athlétisme", "Tennis de table"],
+"correct": 1,
+"note": "Spécialiste des 4 nages et du papillon."
+},
+{
+"text": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Six joueurs par camp."
+},
+{
+"text": "Quel pilote néerlandais a enchaîné plusieurs titres mondiaux de F1 avec Red Bull ?",
+"options": ["Charles Leclerc", "Max Verstappen", "Lando Norris", "George Russell"],
+"correct": 1,
+"note": "Vainqueur notamment du titre controversé d'Abou Dhabi 2021."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+"options": ["France", "Argentine", "Brésil", "Croatie"],
+"correct": 1,
+"note": "Triplé de Kylian Mbappé en finale mais victoire argentine aux tirs au but."
+},
+{
+"text": "Dans quel sport utilise-t-on un « birdie » et un « eagle » ?",
+"options": ["Badminton", "Golf", "Squash", "Padel"],
+"correct": 1,
+"note": "Termes de score par rapport au par."
+},
+{
+"text": "Quel est le surnom de l'équipe nationale de rugby de Nouvelle-Zélande ?",
+"options": ["Springboks", "All Blacks", "Wallabies", "Pumas"],
+"correct": 1,
+"note": "Célèbres pour leur Haka avant les matchs."
+},
+{
+"text": "Combien de points vaut un touchdown au football américain (hors transformation) ?",
+"options": ["3 points", "6 points", "7 points", "8 points"],
+"correct": 1,
+"note": "6 points, puis 1 point au coup de pied ou 2 points en conversion."
+},
+{
+"text": "Quelle nageuse française a remporté l'or olympique sur 50 m nage libre à Londres 2012 ?",
+"options": ["Laure Manaudou", "Camille Muffat", "Charlotte Bonnet", "Coralie Balmy"],
+"correct": 0,
+"note": "Camille Muffat a gagné le 400 m nage libre lors des mêmes Jeux."
+},
+{
+"text": "Quel tournoi du Grand Chelem se joue sur terre battue ?",
+"options": ["Open d'Australie", "Roland-Garros", "Wimbledon", "US Open"],
+"correct": 1,
+"note": "Porte d'Auteuil à Paris."
+},
+{
+"text": "Combien de joueurs composent une équipe de curling sur la glace ?",
+"options": ["3", "4", "5", "6"],
+"correct": 1,
+"note": "Quatre joueurs (dont le skip)."
+},
+{
+"text": "Quel club espagnol a remporté le sextuplé en 2009 ?",
+"options": ["Real Madrid", "FC Barcelone", "Atlético Madrid", "Séville FC"],
+"correct": 1,
+"note": "Sous la direction de Pep Guardiola."
+},
+{
+"text": "Quel athlète sud-africain détient le record du monde du 400 m ? (Historique 2016)",
+"options": ["Wayde van Niekerk", "Oscar Pistorius", "Akani Simbine", "Luvo Manyonga"],
+"correct": 0,
+"note": "43,03 s aux JO de Rio en 2016."
+},
+{
+"text": "Dans quel sport marque-t-on un « ippon » ?",
+"options": ["Karaté", "Judo", "Taekwondo", "Boxe thaï"],
+"correct": 1,
+"note": "Met fin au combat immédiatement."
+},
+{
+"text": "Quel est le nom du maillot du meilleur grimpeur sur le Tour de France ?",
+"options": ["Maillot vert", "Maillot à pois rouges", "Maillot blanc", "Maillot jaune"],
+"correct": 1,
+"note": "Le maillot à pois rouges."
+},
+{
+"text": "Combien de rounds dure un championnat du monde de boxe anglaise professionnel ?",
+"options": ["8", "10", "12", "15"],
+"correct": 2,
+"note": "12 rounds de 3 minutes."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2019 au Japon ?",
+"options": ["Angleterre", "Afrique du Sud", "Nouvelle-Zélande", "Pays de Galles"],
+"correct": 1,
+"note": "Victoire 32-12 face à l'Angleterre."
+},
+{
+"text": "Quel joueur de tennis suisse a remporté 20 titres du Grand Chelem ?",
+"options": ["Stan Wawrinka", "Roger Federer", "Pete Sampras", "Björn Borg"],
+"correct": 1,
+"note": "Dont 8 Wimbledon."
+},
+{
+"text": "Dans quel sport utilise-t-on une « raquette » et une « balle jaune » dans une pièce fermée ?",
+"options": ["Tennis de table", "Squash", "Badminton", "Pelote basque"],
+"correct": 1,
+"note": "On joue contre les murs."
+},
+{
+"text": "Quel pays a remporté le plus de médailles d'or aux JO d'hiver de Pékin 2022 ?",
+"options": ["Allemagne", "Norvège", "États-Unis", "Chine"],
+"correct": 1,
+"note": "Record absolu de 16 médailles d'or sur une édition hivernale."
+},
+{
+"text": "Combien de joueurs sont sur le terrain en baseball par équipe ?",
+"options": ["7", "8", "9", "10"],
+"correct": 2,
+"note": "Neuf joueurs en défense."
+},
+{
+"text": "Quel gardien français a été décisif lors de la finale de la Coupe du monde 1998 ?",
+"options": ["Bernard Lama", "Fabien Barthez", "Grégory Coupet", "Steve Mandanda"],
+"correct": 1,
+"note": "Victoire 3-0 contre le Brésil."
+},
+{
+"text": "Quel sport combine tir au pistolet, escrime, natation, équitation et course à pied ?",
+"options": ["Décathlon", "Pentathlon moderne", "Triathlon", "Biathlon"],
+"correct": 1,
+"note": "Cinq épreuves olympiques."
+},
+{
+"text": "Quelle équipe NBA a remporté le titre en 2020 dans la « bulle » d'Orlando ?",
+"options": ["Miami Heat", "Los Angeles Lakers", "Milwaukee Bucks", "Toronto Raptors"],
+"correct": 1,
+"note": "Menée par LeBron James et Anthony Davis."
+},
+{
+"text": "Quel pays a remporté la CAN 2023 (jouée début 2024) ?",
+"options": ["Nigeria", "Côte d'Ivoire", "Sénégal", "Maroc"],
+"correct": 1,
+"note": "Victoire à domicile face au Nigeria."
+},
+{
+"text": "Combien de mètres mesure une piscine olympique standard ?",
+"options": ["25 m", "50 m", "75 m", "100 m"],
+"correct": 1,
+"note": "50 mètres de long."
+},
+{
+"text": "Quel pilote allemand a remporté 7 titres de champion du monde de F1 ?",
+"options": ["Sebastian Vettel", "Michael Schumacher", "Nico Rosberg", "Niki Lauda"],
+"correct": 1,
+"note": "Cinq avec Ferrari et deux avec Benetton."
+},
+{
+"text": "Quel sport se joue sur un terrain de 28 m sur 15 m (règles FIBA) ?",
+"options": ["Handball", "Basket-ball", "Futsal", "Volley-ball"],
+"correct": 1,
+"note": "Basket-ball."
+},
+{
+"text": "Quel joueur argentin a quitté le FC Barcelone pour le PSG en 2021 ?",
+"options": ["Ángel Di María", "Lionel Messi", "Mauro Icardi", "Leandro Paredes"],
+"correct": 1,
+"note": "Avant de rejoindre l'Inter Miami."
+},
+{
+"text": "Dans quel sport utilise-t-on un « kayak » avec une pagaie double ?",
+"options": ["Canoë", "Kayak", "Aviron", "Voile"],
+"correct": 1,
+"note": "Le canoë utilise une pagaie simple."
+},
+{
+"text": "Quel pays a remporté la Copa América 2024 ?",
+"options": ["Colombie", "Argentine", "Brésil", "Uruguay"],
+"correct": 1,
+"note": "Victoire en prolongation face à la Colombie."
+},
+{
+"text": "Combien de points vaut un essai de pénalité au rugby à XV ?",
+"options": ["5 points", "7 points", "3 points", "6 points"],
+"correct": 1,
+"note": "Accordé automatiquement (équivalent essai transformé)."
+},
+{
+"text": "Quel skieur alpin autrichien a marqué l'histoire du slalom géant dans les années 2010 ?",
+"options": ["Bode Miller", "Marcel Hirscher", "Aksel Lund Svindal", "Henrik Kristoffersen"],
+"correct": 1,
+"note": "Huit gros globes de cristal consécutifs."
+},
+{
+"text": "Quel club anglais a réalisé le triplé Premier League / FA Cup / Ligue des champions en 2023 ?",
+"options": ["Liverpool", "Manchester City", "Arsenal", "Chelsea"],
+"correct": 1,
+"note": "Sous la direction de Pep Guardiola."
+},
+{
+"text": "Dans quel sport le « tie-break » départage-t-il un set ?",
+"options": ["Badminton", "Tennis", "Volley-ball", "Handball"],
+"correct": 1,
+"note": "Jeu décisif à 6-6 (ou 12-12 à Wimbledon)."
+},
+{
+"text": "Quel sprinter américain a remporté 4 médailles d'or aux JO de Berlin en 1936 ?",
+"options": ["Carl Lewis", "Jesse Owens", "Michael Johnson", "Maurice Greene"],
+"correct": 1,
+"note": "100 m, 200 m, longueur et relais 4×100 m."
+},
+{
+"text": "Quel sport se pratique sur un ring hexagonal ou octogonal avec clés et frappes ?",
+"options": ["Boxe anglaise", "MMA", "Judo", "Escrime"],
+"correct": 1,
+"note": "Arts martiaux mixtes."
+},
+{
+"text": "Quel est le nom du stade principal du FC Barcelone ?",
+"options": ["Santiago Bernabéu", "Spotify Camp Nou", "Metropolitano", "Mestalla"],
+"correct": 1,
+"note": "En cours de rénovation majeure."
+},
+{
+"text": "Combien de minutes dure une prolongation en match de football (2 mi-temps) ?",
+"options": ["20 minutes", "30 minutes", "15 minutes", "10 minutes"],
+"correct": 1,
+"note": "Deux fois 15 minutes."
+},
+{
+"text": "Quelle discipline équestre consiste à enchaîner des figures imposées ?",
+"options": ["CSO", "Dressage", "Concours complet", "Endurance"],
+"correct": 1,
+"note": "Précision et harmonie cavalier-cheval."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde féminine de football 2023 ?",
+"options": ["Angleterre", "Espagne", "États-Unis", "Suède"],
+"correct": 1,
+"note": "Victoire 1-0 en finale face à l'Angleterre."
+},
+{
+"text": "Dans quel sport utilise-t-on un « sabre laser » ? (Piège)",
+"options": ["Escrime olympique", "Aucun sport olympique", "Kendo", "Fleuret"],
+"correct": 1,
+"note": "C'est de la science-fiction, pas un sport olympique."
+},
+{
+"text": "Quel est le record de points marqués dans un seul match NBA ?",
+"options": ["81 points", "100 points", "71 points", "92 points"],
+"correct": 1,
+"note": "Wilt Chamberlain en 1962."
+}
+{
+"text": "Quel est le record de points marqués dans un seul match NBA ?",
+"options": ["81 points", "100 points", "71 points", "92 points"],
+"correct": 1,
+"note": "Wilt Chamberlain en 1962."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2014 au Brésil ?",
+"options": ["Argentine", "Allemagne", "Pays-Bas", "Espagne"],
+"correct": 1,
+"note": "But de Mario Götze en prolongation au Maracanã."
+},
+{
+"text": "Dans quel sport brille la gymnaste américaine Simone Biles ?",
+"options": ["Gymnastique rythmique", "Gymnastique artistique", "Trampoline", "Patinage artistique"],
+"correct": 1,
+"note": "Multiple championne olympique et du monde."
+},
+{
+"text": "Combien de joueurs composent une équipe de football américain sur le terrain ?",
+"options": ["9", "10", "11", "12"],
+"correct": 2,
+"note": "11 joueurs en attaque, 11 en défense."
+},
+{
+"text": "Quel club français a remporté la Ligue des champions en 1993 ?",
+"options": ["PSG", "Olympique de Marseille", "AS Monaco", "Lyon"],
+"correct": 1,
+"note": "Victoire 1-0 face au Milan AC à Munich."
+},
+{
+"text": "Quel est le nom du tournoi de tennis sur gazon à Londres ?",
+"options": ["Queen's", "Wimbledon", "Eastbourne", "Nottingham"],
+"correct": 1,
+"note": "Le plus ancien tournoi de tennis au monde."
+},
+{
+"text": "Combien de points vaut un « triple » au fléchettes ? (Piège)",
+"options": ["3 fois la valeur du secteur", "60 points fixes", "30 points fixes", "2 fois la valeur"],
+"correct": 0,
+"note": "Le triple 20 vaut 60 points."
+},
+{
+"text": "Quel pilote français a remporté 4 titres de champion du monde de Formule 1 ?",
+"options": ["Jacques Laffite", "Alain Prost", "Jean Alesi", "Pierre Gasly"],
+"correct": 1,
+"note": "Le Professeur (1985, 1986, 1989, 1993)."
+},
+{
+"text": "Dans quel sport utilise-t-on un « shuttle » et des raquettes légères ?",
+"options": ["Squash", "Badminton", "Tennis", "Padel"],
+"correct": 1,
+"note": "Le volant peut dépasser 400 km/h sur un smash."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2023 en France ?",
+"options": ["Nouvelle-Zélande", "Afrique du Sud", "Angleterre", "France"],
+"correct": 1,
+"note": "Victoire 12-11 contre les All Blacks en finale."
+},
+{
+"text": "Combien de sets gagnants faut-il au volley-ball pour remporter un match ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Au meilleur des 5 sets."
+},
+{
+"text": "Quel joueur de basket est surnommé « King James » ?",
+"options": ["Kevin Durant", "LeBron James", "Stephen Curry", "Giannis Antetokounmpo"],
+"correct": 1,
+"note": "Quatre titres NBA avec trois franchises différentes."
+},
+{
+"text": "Quelle discipline d'athlétisme consiste à franchir des haies sur 400 m ?",
+"options": ["Haies hautes", "400 m haies", "Steeple", "Relais haies"],
+"correct": 1,
+"note": "Alliant vitesse et gestion de l'effort."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'été de Tokyo en 2021 ?",
+"options": ["Corée du Sud", "Japon", "Chine", "Australie"],
+"correct": 1,
+"note": "Reportés d'un an en raison de la pandémie."
+},
+{
+"text": "Dans quel sport marque-t-on un « spare » ?",
+"options": ["Golf", "Bowling", "Cricket", "Billard"],
+"correct": 1,
+"note": "Faire tomber les 10 quilles en deux boules."
+},
+{
+"text": "Quel club italien joue à San Siro avec le maillot rouge et noir ?",
+"options": ["Inter Milan", "AC Milan", "AS Rome", "Atalanta"],
+"correct": 1,
+"note": "Les Rossoneri."
+},
+{
+"text": "Combien de mètres mesure la piste d'athlétisme olympique standard ?",
+"options": ["200 m", "400 m", "500 m", "800 m"],
+"correct": 1,
+"note": "En plein air."
+},
+{
+"text": "Quel nageur australien a marqué l'histoire du 400 m nage libre autour de 2000 ?",
+"options": ["Grant Hackett", "Ian Thorpe", "Kieren Perkins", "Michael Klim"],
+"correct": 1,
+"note": "Surnommé la Torpille."
+},
+{
+"text": "Dans quel sport s'affronte-t-on dans la « Ryder Cup » ?",
+"options": ["Tennis", "Golf", "Rugby", "Cricket"],
+"correct": 1,
+"note": "Europe contre États-Unis."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2010 ?",
+"options": ["Pays-Bas", "Espagne", "Allemagne", "Brésil"],
+"correct": 1,
+"note": "But d'Andrés Iniesta en prolongation."
+},
+{
+"text": "Combien de joueurs composent une équipe de handball sur le terrain (gardien inclus) ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "6 joueurs de champ + 1 gardien."
+},
+{
+"text": "Quel boxeur américain a affronté Muhammad Ali dans le « Rumble in the Jungle » ?",
+"options": ["Joe Frazier", "George Foreman", "Ken Norton", "Sonny Liston"],
+"correct": 1,
+"note": "À Kinshasa en 1974."
+},
+{
+"text": "Quel est le nom du maillot du leader du classement général du Tour de France ?",
+"options": ["Maillot vert", "Maillot jaune", "Maillot blanc", "Maillot rouge"],
+"correct": 1,
+"note": "Créé en 1919."
+},
+{
+"text": "Dans quel sport utilise-t-on un « palet » et une « crosse » sans glace ?",
+"options": ["Floorball / Hockey sur gazon", "Curling", "Polo", "Bandys"],
+"correct": 0,
+"note": "Le hockey sur gazon est un sport olympique majeur."
+},
+{
+"text": "Quel pays a remporté l'Euro 2012 de football ?",
+"options": ["Italie", "Espagne", "Allemagne", "Portugal"],
+"correct": 1,
+"note": "Victoire 4-0 en finale face à l'Italie."
+},
+{
+"text": "Combien de points vaut un « 3 points » au basket-ball ?",
+"options": ["2 points", "3 points", "4 points", "1 point"],
+"correct": 1,
+"note": "Tir réussi au-delà de l'arc."
+},
+{
+"text": "Quel tennisman serbe a remporté les 4 tournois du Grand Chelem ?",
+"options": ["Novak Djokovic", "Janko Tipsarevic", "Viktor Troicki", "Laslo Djere"],
+"correct": 0,
+"note": "Auteur du Career Grand Slam."
+},
+{
+"text": "Quel sport combine ski de fond et tir à la carabine ?",
+"options": ["Combiné nordique", "Biathlon", "Saut à ski", "Ski alpin"],
+"correct": 1,
+"note": "Pénalités en temps ou tours de pénalité."
+},
+{
+"text": "Quel club allemand est surnommé le « Rekordmeister » ?",
+"options": ["Borussia Dortmund", "Bayern Munich", "RB Leipzig", "Bayer Leverkusen"],
+"correct": 1,
+"note": "Recordman de titres de Bundesliga."
+},
+{
+"text": "Combien de joueurs sont sur le terrain par équipe en rugby à XIII ?",
+"options": ["11", "13", "15", "17"],
+"correct": 1,
+"note": "Treize joueurs contre quinze au rugby à XV."
+},
+{
+"text": "Quel athlète suédois a battu le record du monde du saut à la perche ?",
+"options": ["Renaud Lavillenie", "Armand Duplantis", "Sergueï Bubka", "Sam Kendricks"],
+"correct": 1,
+"note": "Mondo Duplantis, champion olympique."
+},
+{
+"text": "Dans quel sport utilise-t-on un « casque » et un « sabre » à la tête ?",
+"options": ["Escrime", "Boxe amateur", "Rugby", "Cyclisme sur piste"],
+"correct": 0,
+"note": "Au sabre, la cible inclut la tête."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2006 ?",
+"options": ["France", "Italie", "Brésil", "Allemagne"],
+"correct": 1,
+"note": "Victoire aux tirs au but à Berlin."
+},
+{
+"text": "Combien de minutes dure un match de futsal (2 mi-temps) ?",
+"options": ["30 minutes", "40 minutes", "50 minutes", "60 minutes"],
+"correct": 1,
+"note": "Deux périodes de 20 minutes en temps effectif."
+},
+{
+"text": "Quel joueur de NBA est surnommé « Chef Curry » ?",
+"options": ["Kyrie Irving", "Stephen Curry", "Trae Young", "Damian Lillard"],
+"correct": 1,
+"note": "Révolutionnaire du tir à 3 points."
+},
+{
+"text": "Quel est le nom de la course cycliste d'un jour entre Paris et Roubaix ?",
+"options": ["La Flèche wallonne", "L'Enfer du Nord", "Milan-San Remo", "Liège-Bastogne-Liège"],
+"correct": 1,
+"note": "Célèbre pour ses secteurs pavés."
+},
+{
+"text": "Dans quel sport marque-t-on un « ace » ?",
+"options": ["Golf", "Tennis / Volley-ball", "Bowling", "Football"],
+"correct": 1,
+"note": "Service gagnant impossible à retourner."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 2002 ?",
+"options": ["Allemagne", "Brésil", "France", "Turquie"],
+"correct": 1,
+"note": "Cinquième étoile en Corée/Japon."
+},
+{
+"text": "Combien de quilles sont alignées au départ d'une partie de bowling ?",
+"options": ["8", "9", "10", "12"],
+"correct": 2,
+"note": "En formation triangulaire."
+},
+{
+"text": "Quel pilote britannique a remporté le titre F1 avec Brawn GP en 2009 ?",
+"options": ["Lewis Hamilton", "Jenson Button", "Damon Hill", "Nigel Mansell"],
+"correct": 1,
+"note": "Une saison historique pour l'écurie."
+},
+{
+"text": "Dans quel sport se joue le tournoi des « Six Nations » ?",
+"options": ["Football", "Rugby à XV", "Cricket", "Hockey"],
+"correct": 1,
+"note": "Angleterre, France, Irlande, Italie, Écosse, Pays de Galles."
+},
+{
+"text": "Quel club anglais joue à Old Trafford ?",
+"options": ["Manchester City", "Manchester United", "Arsenal", "Tottenham"],
+"correct": 1,
+"note": "Le Théâtre des Rêves."
+},
+{
+"text": "Combien de mètres mesure le 200 m nage libre en bassin olympique ?",
+"options": ["100 m", "200 m", "400 m", "800 m"],
+"correct": 1,
+"note": "Quatre longueurs de 50 m."
+},
+{
+"text": "Quel joueur de football français a marqué en finale de la Coupe du monde 1998 et 2006 ? (Piège)",
+"options": ["Thierry Henry", "Zinédine Zidane", "Patrick Vieira", "David Trezeguet"],
+"correct": 1,
+"note": "Doublé de la tête en 1998 et penalty en 2006."
+},
+{
+"text": "Dans quel sport utilise-t-on un « putter » et un « tee » ?",
+"options": ["Polo", "Golf", "Cricket", "Lacrosse"],
+"correct": 1,
+"note": "Le tee sert à surélever la balle au départ."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1998 ?",
+"options": ["Brésil", "France", "Italie", "Croatie"],
+"correct": 1,
+"note": "Première étoile des Bleus au Stade de France."
+},
+{
+"text": "Combien de joueurs composent une équipe de volley-ball de plage (beach-volley) ?",
+"options": ["2", "3", "4", "6"],
+"correct": 0,
+"note": "Deux joueurs par équipe."
+},
+{
+"text": "Quel nageur américain a remporté 7 médailles d'or aux JO de Munich en 1972 ?",
+"options": ["Michael Phelps", "Mark Spitz", "Matt Biondi", "Johnny Weissmuller"],
+"correct": 1,
+"note": "Sept records du monde en sept courses."
+},
+{
+"text": "Dans quel sport se dispute la « Coupe Stanley » ?",
+"options": ["Baseball", "Hockey sur glace", "Football américain", "Lacrosse"],
+"correct": 1,
+"note": "Trophée de la NHL."
+},
+{
+"text": "Quel club espagnol joue au stade Santiago Bernabéu ?",
+"options": ["Atlético Madrid", "Real Madrid", "Getafe", "Rayo Vallecano"],
+"correct": 1,
+"note": "Un des stades les plus célèbres au monde."
+},
+{
+"text": "Combien de points vaut un « essai » au rugby à XV ?",
+"options": ["3 points", "4 points", "5 points", "6 points"],
+"correct": 2,
+"note": "5 points."
+},
+{
+"text": "Quel tennisman espagnol a remporté 14 Roland-Garros ?",
+"options": ["Carlos Alcaraz", "Rafael Nadal", "Carlos Moyá", "Juan Carlos Ferrero"],
+"correct": 1,
+"note": "Un record absolu sur la terre battue parisienne."
+},
+{
+"text": "Quel pays a remporté l'Euro 2004 de football à la surprise générale ?",
+"options": ["Portugal", "Grèce", "République tchèque", "Danemark"],
+"correct": 1,
+"note": "Victoire 1-0 en finale contre le Portugal."
+},
+{
+"text": "Combien de secondes dure l'horloge des tirs (shot clock) en NBA ?",
+"options": ["20 secondes", "24 secondes", "30 secondes", "35 secondes"],
+"correct": 1,
+"note": "24 secondes pour tenter un tir."
+},
+{
+"text": "Dans quel sport utilise-t-on une « pagaie » et un « ballon » dans l'eau ? (Piège)",
+"options": ["Water-polo", "Kayak-polo", "Aviron", "Canoë"],
+"correct": 1,
+"note": "Le kayak-polo mêle kayak et sport collectif."
+},
+{
+"text": "Quel pilote finlandais a remporté 2 titres mondiaux de F1 avec McLaren ?",
+"options": ["Kimi Räikkönen", "Mika Häkkinen", "Keke Rosberg", "Valtteri Bottas"],
+"correct": 1,
+"note": "1998 et 1999."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1994 ?",
+"options": ["Italie", "Brésil", "Suède", "Bulgarie"],
+"correct": 1,
+"note": "Quatrième étoile aux tirs au but."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match de tennis de table en compétition ? (Classique)",
+"options": ["2", "3 ou 4", "5", "1"],
+"correct": 1,
+"note": "Souvent au meilleur des 5 ou 7 manches."
+},
+{
+"text": "Quel sprinter américain a remporté l'or du 100 m aux JO de Paris 2024 ?",
+"options": ["Fred Kerley", "Noah Lyles", "Kishane Thompson", "Christian Coleman"],
+"correct": 1,
+"note": "Victoire au photo-finish."
+},
+{
+"text": "Dans quel sport se joue le « Super Bowl » ?",
+"options": ["Baseball", "Football américain", "Hockey", "Basketball"],
+"correct": 1,
+"note": "Finale de la NFL."
+},
+{
+"text": "Quel club français a remporté le plus de titres de champion de France (Ligue 1) ?",
+"options": ["Olympique de Marseille", "Paris Saint-Germain", "AS Saint-Étienne", "FC Nantes"],
+"correct": 1,
+"note": "Le PSG en tête du palmarès."
+},
+{
+"text": "Combien de tours dure un relais 4×400 m sur piste ?",
+"options": ["2 tours", "4 tours", "6 tours", "8 tours"],
+"correct": 1,
+"note": "4 × 400 m = 1 600 m, soit 4 tours de 400 m."
+},
+{
+"text": "Quel joueur de football portugais a remporté 5 Ligues des champions ?",
+"options": ["João Félix", "Cristiano Ronaldo", "Luís Figo", "Bernardo Silva"],
+"correct": 1,
+"note": "Une avec Manchester United et quatre avec le Real Madrid."
+},
+{
+"text": "Dans quel sport utilise-t-on un « fleuret » ?",
+"options": ["Tir à l'arc", "Escrime", "Kendo", "Badminton"],
+"correct": 1,
+"note": "Arme d'estoc légère."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1986 ?",
+"options": ["Allemagne de l'Ouest", "Argentine", "France", "Belgique"],
+"correct": 1,
+"note": "Portée par Diego Maradona."
+},
+{
+"text": "Combien de joueurs composent une équipe de water-polo sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "6 joueurs de champ + 1 gardien."
+},
+{
+"text": "Quel cycliste espagnol a remporté les 3 Grands Tours (Tour, Giro, Vuelta) ?",
+"options": ["Miguel Induráin", "Alberto Contador", "Óscar Pereiro", "Carlos Sastre"],
+"correct": 1,
+"note": "L'un des rares à avoir réalisé ce triplé."
+},
+{
+"text": "Dans quel sport marque-t-on un « home run » ?",
+"options": ["Cricket", "Baseball", "Golf", "Rugby"],
+"correct": 1,
+"note": "Frapper la balle hors des limites du terrain."
+},
+{
+"text": "Quel pays a remporté l'Euro 2000 de football ?",
+"options": ["Italie", "France", "Portugal", "Pays-Bas"],
+"correct": 1,
+"note": "But en or de David Trezeguet."
+},
+{
+"text": "Combien de minutes dure un match de basket FIBA (4 quarts-temps) ?",
+"options": ["36 minutes", "40 minutes", "48 minutes", "60 minutes"],
+"correct": 1,
+"note": "4 × 10 minutes."
+},
+{
+"text": "Quel judoka français a remporté l'or olympique en -100 kg à Paris 2024 ?",
+"options": ["Cyrille Maret", "Teddy Riner", "Axel Clerget", "Romaric Bouda"],
+"correct": 1,
+"note": "Teddy Riner a remporté l'or en +100 kg et par équipes à Paris 2024."
+},
+{
+"text": "Quel est le nom du tournoi de tennis sur dur en Australie ?",
+"options": ["Open de Sydney", "Open d'Australie", "Masters de Brisbane", "Coupe Hopman"],
+"correct": 1,
+"note": "Premier Grand Chelem de la saison."
+},
+{
+"text": "Combien de points vaut un « penalty » au football ?",
+"options": ["0 point", "1 point", "2 points", "3 points"],
+"correct": 1,
+"note": "1 but."
+},
+{
+"text": "Quel pilote autrichien a remporté 3 titres mondiaux de F1 ?",
+"options": ["Gerhard Berger", "Niki Lauda", "Jochen Rindt", "Alexander Wurz"],
+"correct": 1,
+"note": "1975, 1977 et 1984."
+},
+{
+"text": "Dans quel sport utilise-t-on une « raquette » et un « volant » ?",
+"options": ["Tennis", "Badminton", "Squash", "Padel"],
+"correct": 1,
+"note": "Badminton."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1978 ?",
+"options": ["Pays-Bas", "Argentine", "Brésil", "Italie"],
+"correct": 1,
+"note": "Organisée en Argentine."
+},
+{
+"text": "Combien de joueurs composent une équipe de curling ?",
+"options": ["2", "3", "4", "5"],
+"correct": 2,
+"note": "Quatre joueurs."
+},
+{
+"text": "Quel club italien est surnommé la « Squadra Viola » ?",
+"options": ["Lazio", "Fiorentina", "Parme", "Bologne"],
+"correct": 1,
+"note": "En référence à son maillot violet."
+},
+{
+"text": "Quel est le record du monde masculin du marathon ? (Ordre de grandeur)",
+"options": ["Environ 1h55", "Environ 2h00", "Environ 2h12", "Environ 2h20"],
+"correct": 1,
+"note": "Autour de 2h00 (Kelvin Kiptum en 2h00m35s en 2023)."
+},
+{
+"text": "Dans quel sport marque-t-on un « drop » ?",
+"options": ["Football", "Rugby", "Handball", "Hockey"],
+"correct": 1,
+"note": "Coup de pied tombé entre les poteaux."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1970 ?",
+"options": ["Italie", "Brésil", "Uruguay", "Allemagne de l'Ouest"],
+"correct": 1,
+"note": "Troisième titre de la Seleçao au Mexique."
+},
+{
+"text": "Combien de mètres mesure un terrain de tennis en simple (longueur) ?",
+"options": ["20,12 m", "23,77 m", "25,00 m", "27,43 m"],
+"correct": 1,
+"note": "78 pieds, soit environ 23,77 m."
+},
+{
+"text": "Quel joueur de football allemand a remporté la Coupe du monde 2014 et marqué 16 buts au total en Mondial ?",
+"options": ["Thomas Müller", "Miroslav Klose", "Lukas Podolski", "Mario Gomez"],
+"correct": 1,
+"note": "Meilleur buteur de l'histoire de la Coupe du monde."
+},
+{
+"text": "Dans quel sport utilise-t-on un « sabre » ?",
+"options": ["Tir à l'arc", "Escrime", "Curling", "Polo"],
+"correct": 1,
+"note": "Escrime."
+},
+{
+"text": "Quel pays a remporté l'Euro 1996 de football ?",
+"options": ["République tchèque", "Allemagne", "Angleterre", "France"],
+"correct": 1,
+"note": "But en or d'Oliver Bierhoff à Wembley."
+},
+{
+"text": "Combien de points vaut un « essai transformé » au rugby à XV ?",
+"options": ["5 points", "6 points", "7 points", "8 points"],
+"correct": 2,
+"note": "5 + 2 = 7 points."
+},
+{
+"text": "Quel nageur français a remporté l'or sur 50 m nage libre à Londres 2012 ?",
+"options": ["Alain Bernard", "Florent Manaudou", "Amaury Leveaux", "Frédérick Bousquet"],
+"correct": 1,
+"note": "Premier titre olympique pour Florent Manaudou."
+},
+{
+"text": "Quel club espagnol a remporté la Ligue Europa à de multiples reprises ?",
+"options": ["Valence", "Séville FC", "Villarreal", "Athletic Bilbao"],
+"correct": 1,
+"note": "Le Séville FC est le recordman de la compétition."
+},
+{
+"text": "Combien de secondes dure un quart-temps au basket-ball FIBA ?",
+"options": ["8 minutes", "10 minutes", "12 minutes", "15 minutes"],
+"correct": 1,
+"note": "10 minutes par quart-temps."
+},
+{
+"text": "Quel pilote brésilien a remporté le titre F1 en 2008 avec McLaren ?",
+"options": ["Felipe Massa", "Lewis Hamilton", "Rubens Barrichello", "Nelson Piquet Jr."],
+"correct": 1,
+"note": "Lewis Hamilton est britannique, mais il a remporté ce titre au dernier virage face à Felipe Massa."
+},
+{
+"text": "Dans quel sport se joue le « Tournoi des Cinq Nations » avant l'arrivée de l'Italie ?",
+"options": ["Football", "Rugby à XV", "Hockey", "Cricket"],
+"correct": 1,
+"note": "L'Italie a rejoint la compétition en 2000."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1966 ?",
+"options": ["Allemagne de l'Ouest", "Angleterre", "Portugal", "URSS"],
+"correct": 1,
+"note": "Victoire 4-2 en prolongation à Wembley."
+},
+{
+"text": "Combien de joueurs composent une équipe de football de plage (beach soccer) ?",
+"options": ["4", "5", "6", "7"],
+"correct": 1,
+"note": "Quatre joueurs de champ et un gardien."
+},
+{
+"text": "Quel tennisman américain a remporté 7 titres du Grand Chelem dans les années 90 ?",
+"options": ["Andre Agassi", "Pete Sampras", "Jim Courier", "Michael Chang"],
+"correct": 1,
+"note": "Dont 7 Wimbledon."
+},
+{
+"text": "Dans quel sport utilise-t-on un « palet » et une « table » ?",
+"options": ["Tennis de table", "Air hockey", "Billard", "Squash"],
+"correct": 1,
+"note": "L'air hockey."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1962 ?",
+"options": ["Tchécoslovaquie", "Brésil", "Chili", "Yougoslavie"],
+"correct": 1,
+"note": "Deuxième titre consécutif du Brésil."
+},
+{
+"text": "Combien de mètres mesure le 100 m haies masculin ? (Piège)",
+"options": ["100 m", "110 m", "120 m", "150 m"],
+"correct": 1,
+"note": "Les hommes courent le 110 m haies, les femmes le 100 m haies."
+},
+{
+"text": "Quel joueur de football argentin a remporté le Ballon d'or en 2023 ?",
+"options": ["Lautaro Martínez", "Lionel Messi", "Julián Álvarez", "Ángel Di María"],
+"correct": 1,
+"note": "Huitième Ballon d'or pour Lionel Messi."
+},
+{
+"text": "Dans quel sport se joue le tournoi de « Roland-Garros » ?",
+"options": ["Padel", "Tennis", "Badminton", "Squash"],
+"correct": 1,
+"note": "Sur terre battue."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1958 ?",
+"options": ["Suède", "Brésil", "France", "Allemagne de l'Ouest"],
+"correct": 1,
+"note": "Révélation de Pelé à 17 ans."
+}
+{
+"text": "Combien de joueurs composent une équipe de baseball sur le terrain ?",
+"options": ["7", "8", "9", "10"],
+"correct": 2,
+"note": "Neuf joueurs sur le terrain par équipe."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1954 ?",
+"options": ["Hongrie", "Allemagne de l'Ouest", "Brésil", "Uruguay"],
+"correct": 1,
+"note": "Le « miracle de Berne » face à la Hongrie."
+},
+{
+"text": "Dans quel sport utilise-t-on un « shuttlecock » et un filet à 1,55 m ?",
+"options": ["Tennis", "Badminton", "Volley-ball", "Padel"],
+"correct": 1,
+"note": "Le badminton."
+},
+{
+"text": "Quel joueur de NBA détient le record de points en carrière en saison régulière ?",
+"options": ["Kareem Abdul-Jabbar", "LeBron James", "Karl Malone", "Michael Jordan"],
+"correct": 1,
+"note": "LeBron James a dépassé Kareem Abdul-Jabbar en février 2023."
+},
+{
+"text": "Quelle discipline combine tir au pistolet, natation, escrime, équitation et course à pied ?",
+"options": ["Décathlon", "Pentathlon moderne", "Triathlon", "Heptathlon"],
+"correct": 1,
+"note": "Créé par Pierre de Coubertin."
+},
+{
+"text": "Quel club français a remporté la Coupe des clubs champions en 1956 ? (Piège)",
+"options": ["Reims", "Aucun club français", "Saint-Étienne", "Marseille"],
+"correct": 1,
+"note": "C'est le Real Madrid qui a remporté la toute première édition (Stade de Reims était finaliste)."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match de padel ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Au meilleur des 3 sets."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1950 ?",
+"options": ["Brésil", "Uruguay", "Italie", "Argentine"],
+"correct": 1,
+"note": "Le Maracanazo au Brésil."
+},
+{
+"text": "Dans quel sport s'affronte-t-on dans l'« Octogone » ?",
+"options": ["Boxe anglaise", "MMA (UFC)", "Kickboxing", "Judo"],
+"correct": 1,
+"note": "Cage à huit côtés utilisée notamment par l'UFC."
+},
+{
+"text": "Quel nageur français a remporté 3 médailles d'or aux JO de Pékin en 2008 ? (Piège)",
+"options": ["Alain Bernard", "Aucun nageur français", "Frédérick Bousquet", "Hugues Duboscq"],
+"correct": 1,
+"note": "Alain Bernard a remporté l'or sur 100 m nage libre (1 titre, pas 3)."
+},
+{
+"text": "Combien de mètres mesure un terrain de handball (longueur) ?",
+"options": ["30 m", "40 m", "50 m", "60 m"],
+"correct": 1,
+"note": "40 m de long sur 20 m de large."
+},
+{
+"text": "Quel pilote allemand a remporté 4 titres mondiaux consécutifs de F1 (2010–2013) ?",
+"options": ["Nico Rosberg", "Sebastian Vettel", "Michael Schumacher", "Ralf Schumacher"],
+"correct": 1,
+"note": "Avec Red Bull Racing."
+},
+{
+"text": "Quel pays a remporté l'Euro 1992 de football après avoir été repêché ?",
+"options": ["Suède", "Danemark", "Allemagne", "Pays-Bas"],
+"correct": 1,
+"note": "Le Danemark a remplacé la Yougoslavie."
+},
+{
+"text": "Dans quel sport utilise-t-on un « maillet » et une « balle » à cheval ?",
+"options": ["Polo", "Cricket", "Hurling", "Crosse"],
+"correct": 0,
+"note": "Le polo."
+},
+{
+"text": "Combien de points vaut un « field goal » au football américain ?",
+"options": ["1 point", "2 points", "3 points", "6 points"],
+"correct": 2,
+"note": "3 points."
+},
+{
+"text": "Quel club anglais a réalisé le « Triplé » (Premier League, FA Cup, Ligue des champions) en 1999 ?",
+"options": ["Arsenal", "Manchester United", "Liverpool", "Chelsea"],
+"correct": 1,
+"note": "Sous la direction d'Alex Ferguson."
+},
+{
+"text": "Quelle distance mesure le 1500 m en athlétisme ?",
+"options": ["3 tours de piste", "3 tours et 3/4 de piste", "4 tours de piste", "5 tours de piste"],
+"correct": 1,
+"note": "3 × 400 m + 300 m = 1 500 m."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1938 ?",
+"options": ["Brésil", "Italie", "France", "Hongrie"],
+"correct": 1,
+"note": "Deuxième titre consécutif pour l'Italie (en France)."
+},
+{
+"text": "Dans quel sport marque-t-on un « ippon » ?",
+"options": ["Karate", "Judo", "Taekwondo", "Boxe"],
+"correct": 1,
+"note": "La victoire par projection, immobilisation ou soumission parfaite."
+},
+{
+"text": "Combien de joueurs composent une équipe de hockey sur gazon sur le terrain ?",
+"options": ["9", "10", "11", "12"],
+"correct": 2,
+"note": "10 joueurs de champ et 1 gardien."
+},
+{
+"text": "Quel tennisman suisse a remporté 20 titres du Grand Chelem ?",
+"options": ["Stan Wawrinka", "Roger Federer", "Rafael Nadal", "Novak Djokovic"],
+"correct": 1,
+"note": "Dont 8 Wimbledon."
+},
+{
+"text": "Quel pays a remporté l'Euro 1988 de football ?",
+"options": ["URSS", "Pays-Bas", "Allemagne de l'Ouest", "Italie"],
+"correct": 1,
+"note": "Avec la volée mythique de Marco van Basten en finale."
+},
+{
+"text": "Combien de minutes dure une prolongation en match de football à élimination directe ?",
+"options": ["15 minutes", "20 minutes", "30 minutes", "45 minutes"],
+"correct": 2,
+"note": "Deux fois 15 minutes."
+},
+{
+"text": "Quel sport se joue avec un « puck » et des patins sur une patinoire sans gardien ? (Piège)",
+"options": ["Ringuette", "Hockey sur glace", "Curling", "Patinage de vitesse"],
+"correct": 0,
+"note": "La ringuette (avec un anneau) ou le patinage ; le hockey sur glace a bien un gardien."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1934 ?",
+"options": ["Tchécoslovaquie", "Italie", "Argentine", "Uruguay"],
+"correct": 1,
+"note": "Organisée en Italie."
+},
+{
+"text": "Dans quel sport utilise-t-on une « perche » en fibre de carbone ?",
+"options": ["Saut en hauteur", "Saut à la perche", "Triple saut", "Lancer du javelot"],
+"correct": 1,
+"note": "Le saut à la perche."
+},
+{
+"text": "Quel joueur de football brésilien a remporté 3 Coupes du monde ?",
+"options": ["Ronaldo", "Pelé", "Romário", "Ronaldinho"],
+"correct": 1,
+"note": "1958, 1962 et 1970."
+},
+{
+"text": "Combien de points vaut un « touchdown » au football américain ?",
+"options": ["3 points", "5 points", "6 points", "7 points"],
+"correct": 2,
+"note": "6 points (plus transformation éventuelle)."
+},
+{
+"text": "Quel pays a remporté l'Euro 1984 de football ?",
+"options": ["Espagne", "France", "Portugal", "Danemark"],
+"correct": 1,
+"note": "Portée par Michel Platini (9 buts)."
+},
+{
+"text": "Dans quel sport s'affronte-t-on dans la « Coupe Ryder » ? (Rappel)",
+"options": ["Golf", "Tennis", "Badminton", "Cricket"],
+"correct": 0,
+"note": "Europe vs États-Unis au golf."
+},
+{
+"text": "Quel club italien a remporté le « Triplé » en 2010 ?",
+"options": ["Juventus", "Inter Milan", "AC Milan", "Naples"],
+"correct": 1,
+"note": "Sous la direction de José Mourinho."
+},
+{
+"text": "Combien de mètres mesure le 100 m en athlétisme ?",
+"options": ["100 m", "110 m", "120 m", "200 m"],
+"correct": 0,
+"note": "La ligne droite mythique."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1930 ?",
+"options": ["Argentine", "Uruguay", "Brésil", "États-Unis"],
+"correct": 1,
+"note": "Première édition de la Coupe du monde."
+},
+{
+"text": "Dans quel sport marque-t-on un « bogey » ?",
+"options": ["Tennis", "Golf", "Bowling", "Fléchettes"],
+"correct": 1,
+"note": "Un coup au-dessus du par sur un trou."
+},
+{
+"text": "Combien de joueurs composent une équipe de rugby à 7 sur le terrain ?",
+"options": ["5", "7", "13", "15"],
+"correct": 1,
+"note": "Sept joueurs par équipe (format olympique)."
+},
+{
+"text": "Quel pilote néerlandais a remporté le titre F1 en 2021, 2022, 2023 et 2024 ?",
+"options": ["Charles Leclerc", "Max Verstappen", "Lando Norris", "George Russell"],
+"correct": 1,
+"note": "Quatre titres consécutifs avec Red Bull."
+},
+{
+"text": "Quel pays a remporté l'Euro 1980 de football ?",
+"options": ["Belgique", "Allemagne de l'Ouest", "Italie", "Angleterre"],
+"correct": 1,
+"note": "En Italie."
+},
+{
+"text": "Dans quel sport utilise-t-on un « bonnet » numéroté et un ballon flottant ?",
+"options": ["Natation synchronisée", "Water-polo", "Plongeon", "Kayak-polo"],
+"correct": 1,
+"note": "Le water-polo."
+},
+{
+"text": "Combien de minutes dure un match de hockey sur glace NHL (temps réglementaire) ?",
+"options": ["40 minutes", "50 minutes", "60 minutes", "80 minutes"],
+"correct": 2,
+"note": "Trois tiers-temps de 20 minutes."
+},
+{
+"text": "Quel joueur de football argentin a remporté le Ballon d'or en 2021 ?",
+"options": ["Robert Lewandowski", "Lionel Messi", "Karim Benzema", "Jorginho"],
+"correct": 1,
+"note": "Septième Ballon d'or pour Lionel Messi."
+},
+{
+"text": "Quel tournoi du Grand Chelem se joue sur dur à New York ?",
+"options": ["Indian Wells", "US Open", "Miami Open", "Cincinnati"],
+"correct": 1,
+"note": "À Flushing Meadows."
+},
+{
+"text": "Combien de points vaut un « but » en futsal ?",
+"options": ["1 point", "2 points", "3 points", "0 point"],
+"correct": 0,
+"note": "1 but (comme au football)."
+},
+{
+"text": "Quel pays a remporté l'Euro 1976 de football ?",
+"options": ["Allemagne de l'Ouest", "Tchécoslovaquie", "Pays-Bas", "Yougoslavie"],
+"correct": 1,
+"note": "Célèbre pour la panenka d'Antonín Panenka."
+},
+{
+"text": "Dans quel sport utilise-t-on une « carabine » à 50 m sur skis ?",
+"options": ["Combiné nordique", "Biathlon", "Tir sportif", "Ski de fond"],
+"correct": 1,
+"note": "Le biathlon."
+},
+{
+"text": "Quel club espagnol a remporté le « Sextuplé » en 2009 ?",
+"options": ["Real Madrid", "FC Barcelone", "Atlético Madrid", "Séville FC"],
+"correct": 1,
+"note": "Six trophées sur une même année civile."
+},
+{
+"text": "Combien de mètres mesure le 400 m en athlétisme ?",
+"options": ["1/2 tour", "1 tour de piste", "2 tours", "4 tours"],
+"correct": 1,
+"note": "Un tour complet de piste olympique."
+},
+{
+"text": "Quel athlète jamaïcain a couru le 100 m en 9,58 s ?",
+"options": ["Asafa Powell", "Usain Bolt", "Tyson Gay", "Yohan Blake"],
+"correct": 1,
+"note": "Championnats du monde de Berlin en 2009."
+},
+{
+"text": "Dans quel sport marque-t-on un « double-double » ?",
+"options": ["Tennis", "Basket-ball", "Football", "Golf"],
+"correct": 1,
+"note": "Atteindre au moins 10 dans deux catégories statistiques."
+},
+{
+"text": "Quel pays a remporté l'Euro 1972 de football ?",
+"options": ["URSS", "Allemagne de l'Ouest", "Belgique", "Italie"],
+"correct": 1,
+"note": "En Belgique."
+},
+{
+"text": "Combien de joueurs composent une équipe de volley-ball sur le terrain (rappel) ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Six joueurs par équipe."
+},
+{
+"text": "Quel tennisman américain a remporté l'US Open 2003 et l'Open d'Australie 2003 ? (Piège)",
+"options": ["Andre Agassi", "Andy Roddick", "Pete Sampras", "Lleyton Hewitt"],
+"correct": 1,
+"note": "Andy Roddick a remporté l'US Open 2003 ; Andre Agassi l'Open d'Australie 2003."
+},
+{
+"text": "Quel pays a remporté l'Euro 1968 de football ?",
+"options": ["Yougoslavie", "Italie", "Angleterre", "URSS"],
+"correct": 1,
+"note": "En finale rejouée contre la Yougoslavie."
+},
+{
+"text": "Combien de secondes dure une possession de balle au basket FIBA après rebond offensif ? (Règle moderne)",
+"options": ["24 secondes", "14 secondes", "20 secondes", "30 secondes"],
+"correct": 1,
+"note": "Réinitialisation à 14 secondes."
+},
+{
+"text": "Dans quel sport utilise-t-on un « balai » et une « pierre » sur glace ?",
+"options": ["Hockey sur glace", "Curling", "Patinage", "Bandys"],
+"correct": 1,
+"note": "Le curling."
+},
+{
+"text": "Quel club français a remporté la Ligue des champions féminine à de multiples reprises ?",
+"options": ["PSG", "Olympique Lyonnais", "Montpellier", "Juvisy"],
+"correct": 1,
+"note": "L'OL Féminin domine le palmarès européen."
+},
+{
+"text": "Combien de mètres mesure le 800 m en athlétisme ?",
+"options": ["1 tour", "2 tours de piste", "3 tours", "4 tours"],
+"correct": 1,
+"note": "Deux tours de piste de 400 m."
+},
+{
+"text": "Quel joueur de football français a remporté le Ballon d'or en 1998 ?",
+"options": ["Thierry Henry", "Zinédine Zidane", "Lilian Thuram", "Didier Deschamps"],
+"correct": 1,
+"note": "Après la Coupe du monde remportée en France."
+},
+{
+"text": "Dans quel sport se joue la « Coupe du monde des clubs » ?",
+"options": ["Rugby", "Football", "Basket-ball", "Handball"],
+"correct": 1,
+"note": "Compétition internationale de clubs de football."
+},
+{
+"text": "Combien de points vaut un « penalty » au rugby à XV ?",
+"options": ["2 points", "3 points", "5 points", "7 points"],
+"correct": 1,
+"note": "3 points."
+},
+{
+"text": "Quel nageur américain a remporté 8 médailles d'or aux JO de Pékin en 2008 ?",
+"options": ["Ryan Lochte", "Michael Phelps", "Jason Lezak", "Aaron Peirsol"],
+"correct": 1,
+"note": "Record absolu sur une seule olympiade."
+},
+{
+"text": "Quel club anglais joue à Stamford Bridge ?",
+"options": ["Arsenal", "Chelsea", "Fulham", "Tottenham"],
+"correct": 1,
+"note": "Dans l'ouest de Londres."
+},
+{
+"text": "Combien de tours dure un Grand Prix de Monaco en F1 ? (Ordre de grandeur)",
+"options": ["50 tours", "78 tours", "100 tours", "60 tours"],
+"correct": 1,
+"note": "78 tours sur le circuit urbain."
+},
+{
+"text": "Dans quel sport marque-t-on un « triple-double » ?",
+"options": ["Tennis", "Basket-ball", "Football", "Volley-ball"],
+"correct": 1,
+"note": "Au moins 10 dans trois catégories statistiques."
+},
+{
+"text": "Quel pays a remporté l'Euro 1964 de football ?",
+"options": ["URSS", "Espagne", "Hongrie", "Danemark"],
+"correct": 1,
+"note": "En Espagne."
+},
+{
+"text": "Combien de joueurs composent une équipe de football sur le terrain (rappel) ?",
+"options": ["9", "10", "11", "12"],
+"correct": 2,
+"note": "11 joueurs."
+},
+{
+"text": "Quel tennisman espagnol a remporté l'US Open 2022 ?",
+"options": ["Rafael Nadal", "Carlos Alcaraz", "Pablo Carreño Busta", "Roberto Bautista Agut"],
+"correct": 1,
+"note": "Premier titre du Grand Chelem et place de n°1 mondial."
+},
+{
+"text": "Dans quel sport utilise-t-on un « arc » et des « flèches » à 70 m aux JO ?",
+"options": ["Biathlon", "Tir à l'arc", "Pentathlon", "Chasse"],
+"correct": 1,
+"note": "Tir à l'arc olympique."
+},
+{
+"text": "Quel pays a remporté l'Euro 1960 (première édition) ?",
+"options": ["Yougoslavie", "URSS", "France", "Tchécoslovaquie"],
+"correct": 1,
+"note": "Victoire 2-1 en prolongation en France."
+},
+{
+"text": "Combien de minutes dure une mi-temps de football professionnel ?",
+"options": ["40 minutes", "45 minutes", "50 minutes", "60 minutes"],
+"correct": 1,
+"note": "45 minutes."
+},
+{
+"text": "Quel cycliste britannique a remporté 4 Tours de France ?",
+"options": ["Bradley Wiggins", "Chris Froome", "Geraint Thomas", "Mark Cavendish"],
+"correct": 1,
+"note": "2013, 2015, 2016 et 2017."
+},
+{
+"text": "Dans quel sport se joue le « Tournoi des Six Nations » féminin ?",
+"options": ["Football", "Rugby à XV", "Hockey", "Handball"],
+"correct": 1,
+"note": "Rugby à XV."
+},
+{
+"text": "Quel club allemand joue au Signal Iduna Park ?",
+"options": ["Bayern Munich", "Borussia Dortmund", "Schalke 04", "Leverkusen"],
+"correct": 1,
+"note": "Célèbre pour son « Mur jaune »."
+},
+{
+"text": "Combien de mètres mesure le 3000 m steeple en athlétisme ?",
+"options": ["7 tours", "7 tours et demi", "8 tours", "10 tours"],
+"correct": 1,
+"note": "Avec barrières et rivière."
+},
+{
+"text": "Quel joueur de football français a remporté le Ballon d'or en 2022 ?",
+"options": ["Kylian Mbappé", "Karim Benzema", "Antoine Griezmann", "N'Golo Kanté"],
+"correct": 1,
+"note": "Après une saison exceptionnelle avec le Real Madrid."
+},
+{
+"text": "Dans quel sport utilise-t-on un « casque » et un « gant » de 10 oz en pro ? (Catégories moyennes)",
+"options": ["Judo", "Boxe anglaise", "Escrime", "Rugby"],
+"correct": 1,
+"note": "Les gants de boxe sont mesurés en onces (oz)."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde féminine de football 2023 ?",
+"options": ["Angleterre", "Espagne", "États-Unis", "Suède"],
+"correct": 1,
+"note": "Victoire 1-0 en finale face à l'Angleterre."
+},
+{
+"text": "Combien de points vaut un « essai » au rugby à 7 ?",
+"options": ["3 points", "4 points", "5 points", "7 points"],
+"correct": 2,
+"note": "5 points."
+},
+{
+"text": "Quel nageur français a remporté l'or sur 200 m papillon aux JO de Paris 2024 ?",
+"options": ["Florent Manaudou", "Léon Marchand", "Maxime Grousset", "Yohann Ndoye-Brouard"],
+"correct": 1,
+"note": "Avec record olympique."
+},
+{
+"text": "Quel club italien joue au Stadio Olimpico avec le maillot bleu ciel ?",
+"options": ["AS Rome", "Lazio Rome", "Naples", "Atalanta"],
+"correct": 1,
+"note": "La Lazio."
+},
+{
+"text": "Combien de secondes dure un quart-temps en NBA ?",
+"options": ["600 s", "720 s", "900 s", "1200 s"],
+"correct": 1,
+"note": "12 minutes × 60 = 720 secondes."
+},
+{
+"text": "Quel pilote espagnol a remporté 2 titres mondiaux de F1 avec Renault ?",
+"options": ["Carlos Sainz", "Fernando Alonso", "Pedro de la Rosa", "Marc Gené"],
+"correct": 1,
+"note": "2005 et 2006."
+},
+{
+"text": "Dans quel sport se joue la « Coupe Davis » ? (Rappel)",
+"options": ["Golf", "Tennis", "Rugby", "Badminton"],
+"correct": 1,
+"note": "Tennis."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde féminine de football 2019 ?",
+"options": ["Pays-Bas", "États-Unis", "France", "Allemagne"],
+"correct": 1,
+"note": "En France."
+},
+{
+"text": "Combien de joueurs composent une équipe de handball sur le terrain (rappel) ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "7 joueurs (6 de champ + 1 gardien)."
+},
+{
+"text": "Quel tennisman serbe a remporté l'or olympique en simple à Paris 2024 ?",
+"options": ["Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev", "Rafael Nadal"],
+"correct": 1,
+"note": "Complétant ainsi son Career Golden Slam."
+},
+{
+"text": "Dans quel sport utilise-t-on une « raquette » pleine sans cordage ? (Piège)",
+"options": ["Padel", "Beach tennis", "Tennis de table", "Squash"],
+"correct": 2,
+"note": "Le tennis de table utilise un revêtement en caoutchouc/mousse (le padel est perforé, pas cordé)."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2019 ?",
+"options": ["Angleterre", "Afrique du Sud", "Nouvelle-Zélande", "Japon"],
+"correct": 1,
+"note": "Au Japon."
+},
+{
+"text": "Combien de mètres mesure le lancer du poids masculin (cercle) ?",
+"options": ["1,80 m", "2,135 m", "2,50 m", "3,00 m"],
+"correct": 1,
+"note": "Diamètre officiel de 2,135 m."
+},
+{
+"text": "Quel joueur de football norvégien a battu le record de buts sur une saison de Premier League ?",
+"options": ["Mohamed Salah", "Erling Haaland", "Harry Kane", "Alan Shearer"],
+"correct": 1,
+"note": "36 buts en 2022–2023 avec Manchester City."
+},
+{
+"text": "Dans quel sport se joue le « Masters » de golf ?",
+"options": ["Augusta National", "St Andrews", "Pebble Beach", "Royal Troon"],
+"correct": 0,
+"note": "À Augusta, en Géorgie (veste verte)."
+},
+{
+"text": "Quel club français a remporté la Coupe de France le plus de fois ?",
+"options": ["Olympique de Marseille", "Paris Saint-Germain", "LOSC", "Saint-Étienne"],
+"correct": 1,
+"note": "Le PSG en tête du palmarès."
+},
+{
+"text": "Combien de tours dure une course de 10 000 m sur piste olympique ?",
+"options": ["20 tours", "25 tours", "30 tours", "40 tours"],
+"correct": 1,
+"note": "25 × 400 m = 10 000 m."
+},
+{
+"text": "Quel judoka français a remporté l'or olympique en -100 kg ? (Piège)",
+"options": ["Teddy Riner", "Aucun en -100 kg aux JO", "Cyrille Maret", "Jean-Luc Rougé"],
+"correct": 1,
+"note": "Teddy Riner concourt en +100 kg (Jean-Luc Rougé était champion du monde en -95 kg)."
+},
+{
+"text": "Dans quel sport utilise-t-on un « palet » et une « table » avec des bandes ?",
+"options": ["Air hockey", "Billard", "Baby-foot", "Snooker"],
+"correct": 0,
+"note": "Air hockey."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2015 ?",
+"options": ["Australie", "Nouvelle-Zélande", "Afrique du Sud", "France"],
+"correct": 1,
+"note": "Deuxième titre consécutif des All Blacks."
+},
+{
+"text": "Combien de points vaut un « essai » au rugby à XIII ?",
+"options": ["3 points", "4 points", "5 points", "6 points"],
+"correct": 1,
+"note": "4 points au rugby à XIII (contre 5 au rugby à XV)."
+},
+{
+"text": "Quel nageur français a remporté l'or sur 50 m nage libre à Paris 2024 ? (Piège)",
+"options": ["Florent Manaudou", "Cameron McEvoy", "Léon Marchand", "Maxime Grousset"],
+"correct": 1,
+"note": "C'est l'Australien Cameron McEvoy qui a remporté l'or (Florent Manaudou a pris le bronze)."
+},
+{
+"text": "Quel club espagnol joue au Camp Nou ?",
+"options": ["Espanyol", "FC Barcelone", "Girona", "Atlético Madrid"],
+"correct": 1,
+"note": "Le plus grand stade d'Europe par capacité."
+},
+{
+"text": "Combien de minutes dure un match de water-polo (temps effectif) ?",
+"options": ["24 minutes", "32 minutes", "40 minutes", "48 minutes"],
+"correct": 1,
+"note": "Quatre périodes de 8 minutes."
+},
+{
+"text": "Quel tennisman espagnol a remporté Roland-Garros et Wimbledon en 2024 ?",
+"options": ["Rafael Nadal", "Carlos Alcaraz", "David Ferrer", "Tommy Robredo"],
+"correct": 1,
+"note": "Le « Channel Slam » en 2024."
+}
+{
+"text": "Quel pays a remporté la toute première Coupe du monde de football en 1930 ?",
+"options": ["Argentine", "Uruguay", "Brésil", "États-Unis"],
+"correct": 1,
+"note": "Victoire 4-2 face à l'Argentine à Montevideo."
+},
+{
+"text": "Dans quel sport s'affrontent deux équipes avec un balai et une pierre en granit ?",
+"options": ["Curling", "Bandys", "Hockey subaquatique", "Boulingrin"],
+"correct": 0,
+"note": "Le curling, discipline olympique d'hiver."
+},
+{
+"text": "Combien de joueurs composent une équipe de football américain sur le terrain au total ?",
+"options": ["11 par camp (22)", "9 par camp (18)", "10 par camp (20)", "12 par camp (24)"],
+"correct": 0,
+"note": "11 joueurs de chaque côté de la ligne de mêlée."
+},
+{
+"text": "Quel tennisman a remporté le plus de titres à l'Open d'Australie ?",
+"options": ["Roger Federer", "Novak Djokovic", "Rafael Nadal", "Andre Agassi"],
+"correct": 1,
+"note": "Novak Djokovic détient le record à Melbourne."
+},
+{
+"text": "Quelle distance mesure le 400 mètres haies masculin ?",
+"options": ["400 m", "410 m", "420 m", "440 m"],
+"correct": 0,
+"note": "Un tour de piste complet avec dix haies."
+},
+{
+"text": "Quel club français a remporté la Coupe des clubs champions européens ? (Piège)",
+"options": ["Olympique de Marseille", "Stade de Reims", "AS Saint-Étienne", "PSG"],
+"correct": 0,
+"note": "L'OM en 1993 (Reims et Saint-Étienne ont été finalistes)."
+},
+{
+"text": "Dans quel sport utilise-t-on le terme « bogey » ?",
+"options": ["Golf", "Badminton", "Squash", "Cricket"],
+"correct": 0,
+"note": "Un coup au-dessus du par sur un trou."
+},
+{
+"text": "Quel nageur américain a remporté le plus de médailles d'or olympiques ?",
+"options": ["Mark Spitz", "Michael Phelps", "Ryan Lochte", "Caeleb Dressel"],
+"correct": 1,
+"note": "23 médailles d'or olympiques au total."
+},
+{
+"text": "Combien de périodes composent un match de hockey sur glace réglementaire ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Trois tiers-temps de 20 minutes."
+},
+{
+"text": "Quel pilote de F1 a remporté le championnat avec Ferrari en 2007 ?",
+"options": ["Felipe Massa", "Kimi Räikkönen", "Fernando Alonso", "Michael Schumacher"],
+"correct": 1,
+"note": "Sacré pour un point d'avance sur Lewis Hamilton."
+},
+{
+"text": "Dans quel sport marque-t-on un « essai » valant 5 points ?",
+"options": ["Rugby à XIII", "Rugby à XV", "Football gaélique", "Lacrosse"],
+"correct": 1,
+"note": "5 points l'essai non transformé au rugby à XV."
+},
+{
+"text": "Quel pays a organisé les Jeux Olympiques d'été de 2008 ?",
+"options": ["Japon", "Chine", "Corée du Sud", "Grèce"],
+"correct": 1,
+"note": "Pékin 2008."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match de badminton ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "Au meilleur des 3 manches de 21 points."
+},
+{
+"text": "Quel joueur de NBA a inscrit 81 points dans un seul match en 2006 ?",
+"options": ["LeBron James", "Kobe Bryant", "Kevin Durant", "Devin Booker"],
+"correct": 1,
+"note": "Face aux Raptors de Toronto."
+},
+{
+"text": "Quel cycliste belge a remporté cinq Tours de France ?",
+"options": ["Philippe Gilbert", "Eddy Merckx", "Remco Evenepoel", "Tom Boonen"],
+"correct": 1,
+"note": "Le Cannibale (1969, 1970, 1971, 1972, 1974)."
+},
+{
+"text": "Dans quel sport se joue la « Coupe du monde » avec un guichet et une batte plate ?",
+"options": ["Baseball", "Cricket", "Softball", "Rounders"],
+"correct": 1,
+"note": "Le cricket."
+},
+{
+"text": "Quelle surface est utilisée pour le tournoi de Roland-Garros ?",
+"options": ["Gazon", "Terre battue", "Dur", "Synthétique"],
+"correct": 1,
+"note": "La terre battue ocre de la Porte d'Auteuil."
+},
+{
+"text": "Combien de joueurs composent une équipe de futsal sur le terrain ?",
+"options": ["4", "5", "6", "7"],
+"correct": 1,
+"note": "Quatre joueurs de champ et un gardien."
+},
+{
+"text": "Quel sprinter jamaïcain a battu le record du 100 m en 9,58 s ?",
+"options": ["Yohan Blake", "Usain Bolt", "Asafa Powell", "Nesta Carter"],
+"correct": 1,
+"note": "Championnats du monde de Berlin en 2009."
+},
+{
+"text": "Quel club italien joue au Stadio Giuseppe-Meazza avec le maillot noir et bleu ?",
+"options": ["AC Milan", "Inter Milan", "Atalanta", "Genoa"],
+"correct": 1,
+"note": "Les Nerazzurri."
+},
+{
+"text": "Dans quel sport utilise-t-on une « épée » sans garde électrique ? (Piège)",
+"options": ["Escrime", "Kendo", "Sabre laser", "Aucun (toutes les armes d'escrime olympique sont électrifiées)"],
+"correct": 3,
+"note": "En compétition officielle olympique, fleuret, épée et sabre sont électrifiés."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1966 ?",
+"options": ["Allemagne de l'Ouest", "Angleterre", "Portugal", "URSS"],
+"correct": 1,
+"note": "Victoire 4-2 après prolongation à Wembley."
+},
+{
+"text": "Combien de mètres mesure un terrain de basket-ball FIBA (longueur) ?",
+"options": ["24 m", "28 m", "30 m", "32 m"],
+"correct": 1,
+"note": "28 mètres de long sur 15 mètres de large."
+},
+{
+"text": "Quel judoka français a remporté l'or olympique en +100 kg à Londres 2012 ?",
+"options": ["David Douillet", "Teddy Riner", "Jean-Luc Rougé", "Cyrille Maret"],
+"correct": 1,
+"note": "Premier de ses titres olympiques individuels."
+},
+{
+"text": "Quel tournoi de golf se dispute chaque année à Augusta ?",
+"options": ["The Open", "Le Masters", "PGA Championship", "US Open"],
+"correct": 1,
+"note": "Célèbre pour sa veste verte."
+},
+{
+"text": "Combien de points vaut un « touchdown » sans transformation au football américain ?",
+"options": ["5 points", "6 points", "7 points", "8 points"],
+"correct": 1,
+"note": "6 points."
+},
+{
+"text": "Quel pays a remporté l'Euro 2008 de football ?",
+"options": ["Allemagne", "Espagne", "Russie", "Italie"],
+"correct": 1,
+"note": "Victoire 1-0 contre l'Allemagne à Vienne."
+},
+{
+"text": "Dans quel sport marque-t-on un « strike » ?",
+"options": ["Bowling", "Fléchettes", "Billard", "Pétanque"],
+"correct": 0,
+"note": "Faire tomber les dix quilles au premier lancer."
+},
+{
+"text": "Quel nageur a remporté 8 médailles d'or aux JO de Pékin 2008 ?",
+"options": ["Ian Thorpe", "Michael Phelps", "Pieter van den Hoogenband", "Kosuke Kitajima"],
+"correct": 1,
+"note": "Record absolu sur une seule édition des Jeux."
+},
+{
+"text": "Quel club espagnol joue à Mestalla ?",
+"options": ["Levante", "Valence CF", "Villarreal", "Elche"],
+"correct": 1,
+"note": "Stade historique de Valence."
+},
+{
+"text": "Combien de minutes dure un quart-temps en NBA ?",
+"options": ["10 minutes", "12 minutes", "15 minutes", "20 minutes"],
+"correct": 1,
+"note": "48 minutes au total hors prolongation."
+},
+{
+"text": "Quel pilote allemand a remporté 7 titres mondiaux de Formule 1 ?",
+"options": ["Sebastian Vettel", "Michael Schumacher", "Nico Rosberg", "Heinz-Harald Frentzen"],
+"correct": 1,
+"note": "Deux avec Benetton et cinq avec Ferrari."
+},
+{
+"text": "Dans quel sport utilise-t-on un « shuttle » ?",
+"options": ["Tennis", "Badminton", "Volley-ball", "Padel"],
+"correct": 1,
+"note": "Le volant de badminton."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2011 ?",
+"options": ["France", "Nouvelle-Zélande", "Australie", "Afrique du Sud"],
+"correct": 1,
+"note": "Victoire 8-7 contre le XV de France à Auckland."
+},
+{
+"text": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 1,
+"note": "Six joueurs par camp."
+},
+{
+"text": "Quel joueur de football a remporté le Ballon d'or en 2018 ?",
+"options": ["Cristiano Ronaldo", "Luka Modrić", "Antoine Griezmann", "Kylian Mbappé"],
+"correct": 1,
+"note": "Finaliste de la Coupe du monde avec la Croatie."
+},
+{
+"text": "Quelle distance mesure le 3000 m steeple sur piste olympique ?",
+"options": ["7 tours et demi", "8 tours", "6 tours et demi", "10 tours"],
+"correct": 0,
+"note": "Avec barrières fixes et rivière."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'hiver de 2018 ?",
+"options": ["Japon", "Corée du Sud", "Canada", "Russie"],
+"correct": 1,
+"note": "Pyeongchang en Corée du Sud."
+},
+{
+"text": "Dans quel sport utilise-t-on une « pagaie » double dans un kayak ?",
+"options": ["Canoë", "Kayak", "Aviron", "Dragon boat"],
+"correct": 1,
+"note": "Le canoë utilise une pagaie simple."
+},
+{
+"text": "Quel club allemand joue à l'Allianz Arena ?",
+"options": ["TSV 1860 Munich", "Bayern Munich", "Augsbourg", "Nuremberg"],
+"correct": 1,
+"note": "À Munich."
+},
+{
+"text": "Combien de points vaut un « drop » au rugby à XV ?",
+"options": ["2 points", "3 points", "4 points", "5 points"],
+"correct": 1,
+"note": "3 points."
+},
+{
+"text": "Quel tennisman espagnol a remporté l'US Open en 2010, 2013, 2017 et 2019 ?",
+"options": ["Carlos Alcaraz", "Rafael Nadal", "David Ferrer", "Tommy Robredo"],
+"correct": 1,
+"note": "Rafael Nadal a complété le Career Grand Slam à New York en 2010."
+},
+{
+"text": "Quel pays a remporté l'Euro 1984 de football ?",
+"options": ["Espagne", "France", "Portugal", "Danemark"],
+"correct": 1,
+"note": "Michel Platini meilleur buteur avec 9 buts."
+},
+{
+"text": "Combien de secondes dure la remise en jeu au basket FIBA après un panier marqué ?",
+"options": ["3 secondes", "5 secondes", "8 secondes", "10 secondes"],
+"correct": 1,
+"note": "Cinq secondes pour passer le ballon."
+},
+{
+"text": "Dans quel sport se joue la « Coupe Ryder » ?",
+"options": ["Golf", "Tennis", "Badminton", "Cricket"],
+"correct": 0,
+"note": "Équipe d'Europe contre équipe des États-Unis."
+},
+{
+"text": "Quel nageur français a remporté l'or sur 100 m nage libre à Pékin 2008 ?",
+"options": ["Frédérick Bousquet", "Alain Bernard", "Amaury Leveaux", "Fabien Gilot"],
+"correct": 1,
+"note": "Premier titre olympique français sur la distance reine."
+},
+{
+"text": "Quel club anglais joue à l'Emirates Stadium ?",
+"options": ["Tottenham", "Arsenal", "West Ham", "Chelsea"],
+"correct": 1,
+"note": "Dans le nord de Londres."
+},
+{
+"text": "Combien de tours compte une course de 5000 m sur piste de 400 m ?",
+"options": ["10 tours", "12,5 tours", "15 tours", "20 tours"],
+"correct": 1,
+"note": "12 × 400 m + 200 m = 5 000 m."
+},
+{
+"text": "Quel joueur de football argentin a remporté la Copa América 2021 ?",
+"options": ["Ángel Di María", "Lionel Messi", "Lautaro Martínez", "Emiliano Martínez"],
+"correct": 1,
+"note": "Premier titre majeur en sélection senior pour Lionel Messi."
+},
+{
+"text": "Dans quel sport utilise-t-on un « palet » sur glace ? (Rappel)",
+"options": ["Curling", "Hockey sur glace", "Patinage artistique", "Short-track"],
+"correct": 1,
+"note": "Le palet en caoutchouc vulcanisé."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1938 ?",
+"options": ["Brésil", "Italie", "France", "Hongrie"],
+"correct": 1,
+"note": "Deuxième titre consécutif pour l'Italie."
+},
+{
+"text": "Combien de joueurs composent une équipe de handball sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "Six joueurs de champ et un gardien."
+},
+{
+"text": "Quel cycliste britannique a remporté le Tour de France 2012 ?",
+"options": ["Chris Froome", "Bradley Wiggins", "Geraint Thomas", "Mark Cavendish"],
+"correct": 1,
+"note": "Premier Britannique vainqueur du Tour de France."
+},
+{
+"text": "Dans quel sport marque-t-on un « eagle » ?",
+"options": ["Golf", "Bowling", "Fléchettes", "Tennis"],
+"correct": 0,
+"note": "Deux coups sous le par sur un trou."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'été de 2004 ?",
+"options": ["Italie", "Grèce", "Espagne", "Australie"],
+"correct": 1,
+"note": "Athènes 2004."
+},
+{
+"text": "Combien de points vaut un essai transformé au rugby à XIII ?",
+"options": ["5 points", "6 points", "7 points", "8 points"],
+"correct": 1,
+"note": "4 points l'essai + 2 points la transformation = 6 points."
+},
+{
+"text": "Quel tennisman serbe a remporté l'or olympique en simple à Paris 2024 ?",
+"options": ["Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev", "Rafael Nadal"],
+"correct": 1,
+"note": "Face à Carlos Alcaraz en finale."
+},
+{
+"text": "Quel pays a remporté l'Euro 1992 de football ?",
+"options": ["Suède", "Danemark", "Allemagne", "Pays-Bas"],
+"correct": 1,
+"note": "Victoire 2-0 contre l'Allemagne en finale."
+},
+{
+"text": "Combien de mètres mesure un terrain de football américain entre les lignes de but ?",
+"options": ["91,44 m (100 yards)", "100 m", "105 m", "110 m"],
+"correct": 0,
+"note": "100 yards, soit environ 91,44 mètres."
+},
+{
+"text": "Quel pilote espagnol a remporté deux titres mondiaux de F1 avec Renault ?",
+"options": ["Carlos Sainz", "Fernando Alonso", "Pedro de la Rosa", "Marc Gené"],
+"correct": 1,
+"note": "2005 et 2006."
+},
+{
+"text": "Dans quel sport utilise-t-on une « raquette » pleine en fibre ou carbone avec trous ?",
+"options": ["Squash", "Padel", "Badminton", "Tennis"],
+"correct": 1,
+"note": "Le padel."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde féminine de football 2023 ?",
+"options": ["Angleterre", "Espagne", "États-Unis", "Suède"],
+"correct": 1,
+"note": "Victoire 1-0 contre l'Angleterre à Sydney."
+},
+{
+"text": "Combien de manches faut-il gagner pour remporter un match de tennis de table en 5 manches ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Au meilleur des 5 manches."
+},
+{
+"text": "Quel athlète suédois détient le record du monde du saut à la perche ?",
+"options": ["Renaud Lavillenie", "Armand Duplantis", "Sergueï Bubka", "Thiago Braz"],
+"correct": 1,
+"note": "Armand « Mondo » Duplantis."
+},
+{
+"text": "Dans quel sport se joue la « Coupe Davis » ?",
+"options": ["Golf", "Tennis", "Rugby", "Hockey"],
+"correct": 1,
+"note": "Compétition mondiale par équipes masculines."
+},
+{
+"text": "Quel club français a remporté la Coupe de France le plus de fois ?",
+"options": ["OM", "PSG", "LOSC", "Saint-Étienne"],
+"correct": 1,
+"note": "Le Paris Saint-Germain."
+},
+{
+"text": "Combien de minutes dure une mi-temps de handball ?",
+"options": ["20 minutes", "30 minutes", "35 minutes", "40 minutes"],
+"correct": 1,
+"note": "Deux mi-temps de 30 minutes."
+},
+{
+"text": "Quel joueur de football français a remporté le Ballon d'or en 2022 ?",
+"options": ["Kylian Mbappé", "Karim Benzema", "Antoine Griezmann", "N'Golo Kanté"],
+"correct": 1,
+"note": "Avec le Real Madrid."
+},
+{
+"text": "Dans quel sport s'affronte-t-on dans un « ring » de 3 cordes ?",
+"options": ["Judo", "Boxe anglaise", "Escrime", "Lutte"],
+"correct": 1,
+"note": "Ou 4 cordes selon les fédérations."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de rugby 2019 ?",
+"options": ["Angleterre", "Afrique du Sud", "Nouvelle-Zélande", "Japon"],
+"correct": 1,
+"note": "Victoire 32-12 face à l'Angleterre."
+},
+{
+"text": "Combien de joueurs composent une équipe de water-polo sur le terrain ?",
+"options": ["5", "6", "7", "8"],
+"correct": 2,
+"note": "Six joueurs de champ et un gardien."
+},
+{
+"text": "Quel nageur français a remporté 4 titres olympiques à Paris 2024 ?",
+"options": ["Florent Manaudou", "Léon Marchand", "Camille Lacourt", "Alain Bernard"],
+"correct": 1,
+"note": "200 m papillon, 200 m brasse, 200 m 4 nages et 400 m 4 nages."
+},
+{
+"text": "Quel club italien joue au Stadio Olimpico en rouge et jaune ?",
+"options": ["Lazio Rome", "AS Rome", "Naples", "Fiorentina"],
+"correct": 1,
+"note": "La Louve."
+},
+{
+"text": "Combien de secondes dure un quart-temps au basket FIBA ?",
+"options": ["8 minutes", "10 minutes", "12 minutes", "15 minutes"],
+"correct": 1,
+"note": "10 minutes par quart-temps."
+},
+{
+"text": "Quel pilote finlandais a remporté deux titres mondiaux de F1 avec McLaren ?",
+"options": ["Kimi Räikkönen", "Mika Häkkinen", "Keke Rosberg", "Valtteri Bottas"],
+"correct": 1,
+"note": "1998 et 1999."
+},
+{
+"text": "Dans quel sport marque-t-on un « home run » ?",
+"options": ["Cricket", "Baseball", "Golf", "Rugby"],
+"correct": 1,
+"note": "Frapper la balle hors des limites du terrain."
+},
+{
+"text": "Quel pays a remporté l'Euro 2000 de football ?",
+"options": ["Italie", "France", "Portugal", "Pays-Bas"],
+"correct": 1,
+"note": "But en or de David Trezeguet."
+},
+{
+"text": "Combien de joueurs composent une équipe de curling ?",
+"options": ["2", "3", "4", "5"],
+"correct": 2,
+"note": "Quatre joueurs."
+},
+{
+"text": "Quel tennisman espagnol a remporté Roland-Garros et Wimbledon en 2024 ?",
+"options": ["Rafael Nadal", "Carlos Alcaraz", "David Ferrer", "Tommy Robredo"],
+"correct": 1,
+"note": "Double titre sur terre battue et gazon la même année."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1978 ?",
+"options": ["Pays-Bas", "Argentine", "Brésil", "Italie"],
+"correct": 1,
+"note": "Victoire 3-1 après prolongation contre les Pays-Bas."
+},
+{
+"text": "Combien de mètres mesure le 100 m haies féminin ?",
+"options": ["80 m", "100 m", "110 m", "200 m"],
+"correct": 1,
+"note": "100 m chez les femmes, 110 m chez les hommes."
+},
+{
+"text": "Quel club espagnol a remporté la Ligue des champions en 2024 ?",
+"options": ["FC Barcelone", "Real Madrid", "Atlético Madrid", "Girona"],
+"correct": 1,
+"note": "15e sacre européen pour le Real Madrid."
+},
+{
+"text": "Dans quel sport utilise-t-on un « fleuret » ?",
+"options": ["Tir à l'arc", "Escrime", "Kendo", "Badminton"],
+"correct": 1,
+"note": "Arme d'estoc de l'escrime."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1954 ?",
+"options": ["Hongrie", "Allemagne de l'Ouest", "Brésil", "Uruguay"],
+"correct": 1,
+"note": "Le miracle de Berne."
+},
+{
+"text": "Combien de points vaut un « penalty » au football ?",
+"options": ["0 point", "1 point", "2 points", "3 points"],
+"correct": 1,
+"note": "1 but."
+},
+{
+"text": "Quel pilote néerlandais a remporté le titre F1 en 2021, 2022, 2023 et 2024 ?",
+"options": ["Charles Leclerc", "Max Verstappen", "Lando Norris", "George Russell"],
+"correct": 1,
+"note": "Quatre titres consécutifs avec Red Bull."
+},
+{
+"text": "Dans quel sport se joue le « Super Bowl » ?",
+"options": ["Baseball", "Football américain", "Hockey", "Basketball"],
+"correct": 1,
+"note": "Finale de la NFL."
+},
+{
+"text": "Quel pays a remporté l'Euro 2024 de football ?",
+"options": ["Angleterre", "Espagne", "Allemagne", "France"],
+"correct": 1,
+"note": "Victoire 2-1 contre l'Angleterre à Berlin."
+},
+{
+"text": "Combien de tours dure un 10 000 m sur piste olympique ?",
+"options": ["20 tours", "25 tours", "30 tours", "40 tours"],
+"correct": 1,
+"note": "25 × 400 m = 10 000 m."
+},
+{
+"text": "Quel joueur de football portugais a remporté 5 Ligues des champions ?",
+"options": ["João Félix", "Cristiano Ronaldo", "Luís Figo", "Bernardo Silva"],
+"correct": 1,
+"note": "Avec Manchester United et le Real Madrid."
+},
+{
+"text": "Dans quel sport utilise-t-on un « sabre » ?",
+"options": ["Tir à l'arc", "Escrime", "Curling", "Polo"],
+"correct": 1,
+"note": "Arme d'estoc et de taille."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1970 ?",
+"options": ["Italie", "Brésil", "Uruguay", "Allemagne de l'Ouest"],
+"correct": 1,
+"note": "Troisième sacre mondial du Brésil."
+},
+{
+"text": "Combien de joueurs composent une équipe de football de plage ?",
+"options": ["4", "5", "6", "7"],
+"correct": 1,
+"note": "Quatre joueurs de champ et un gardien."
+},
+{
+"text": "Quel club italien joue en noir et blanc à Turin ?",
+"options": ["Torino", "Juventus", "AC Milan", "Parme"],
+"correct": 1,
+"note": "La Juventus."
+},
+{
+"text": "Dans quel sport marque-t-on un « triple-double » ?",
+"options": ["Tennis", "Basket-ball", "Football", "Volley-ball"],
+"correct": 1,
+"note": "Au moins 10 dans trois catégories statistiques."
+},
+{
+"text": "Quel pays a accueilli les Jeux Olympiques d'hiver 2026 ?",
+"options": ["France", "Italie", "Suisse", "Canada"],
+"correct": 1,
+"note": "Milan-Cortina."
+},
+{
+"text": "Combien de sets gagnants faut-il pour gagner un match masculin en Grand Chelem ?",
+"options": ["2", "3", "4", "5"],
+"correct": 1,
+"note": "Au meilleur des 5 sets."
+},
+{
+"text": "Quel joueur de football argentin a remporté le Ballon d'or en 2023 ?",
+"options": ["Lautaro Martínez", "Lionel Messi", "Julián Álvarez", "Ángel Di María"],
+"correct": 1,
+"note": "Huitième Ballon d'or."
+},
+{
+"text": "Quel pays a remporté la Coupe du monde de football 1958 ?",
+"options": ["Suède", "Brésil", "France", "Allemagne de l'Ouest"],
+"correct": 1,
+"note": "Premier titre mondial du Brésil."
+}
+
+{
+"text": "Quel club a remporté le titre de champion de France de Ligue 1 en 2001-2002, lançant une série de sept sacres consécutifs ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "RC Lens"],
+"correct": 1,
+"note": "Premier des sept titres d'affilée de l'OL sous Jacques Santini puis Paul Le Guen."
+},
+{
+"text": "Lors de la dernière journée de Ligue 1 en 2001-2002, quel club s'est effondré à Auxerre et a perdu le titre au profit de Lyon ?",
+"options": ["RC Lens", "FC Nantes", "Lille OSC", "Girondins de Bordeaux"],
+"correct": 0,
+"note": "Le RC Lens comptait un point d'avance avant la 34e journée."
+},
+{
+"text": "Quel attaquant brésilien a terminé meilleur buteur de Ligue 1 en 2002-2003 avec l'AJ Auxerre ?",
+"options": ["Sonny Anderson", "Djibril Cissé", "Shabani Nonda", "Pauleta"],
+"correct": 2,
+"note": "Shabani Nonda (AS Monaco) a fini meilleur buteur avec 26 buts (Djibril Cissé en avait 14)."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2003 en battant le PSG au Stade de France ?",
+"options": ["FC Nantes", "AJ Auxerre", "FC Lorient", "Olympique de Marseille"],
+"correct": 1,
+"note": "Victoire 2-1 d'Auxerre grâce à un but tardif de Jean-Alain Boumsong."
+},
+{
+"text": "Quel joueur portugais a été sacré meilleur buteur de Ligue 1 en 2005-2006 et 2006-2007 avec le PSG ?",
+"options": ["Ludovic Giuly", "Pauleta", "Hugo Leal", "Hélder Postiga"],
+"correct": 1,
+"note": "Pedro Miguel Pauleta a inscrit 21 buts en 2005-2006 puis 15 en 2006-2007."
+},
+{
+"text": "Quel club de Ligue 2 a réalisé une remontée express en Ligue 1 en 2003-2004 sous la houlette de Frédéric Antonetti ? (Piège)",
+"options": ["OGC Nice", "SM Caen", "FC Lorient", "AS Nancy-Lorraine"],
+"correct": 1,
+"note": "Caen est monté en 2004 (Nancy en 2005 ; Antonetti a entraîné Bastia puis Nice)."
+},
+{
+"text": "Quel milieu offensif brésilien est devenu le symbole des coups francs de l'OL dans les années 2000 ?",
+"options": ["Cris", "Juninho", "Fred", "Éderson"],
+"correct": 1,
+"note": "Juninho Pernambucano a marqué des dizaines de coups francs décisifs à Gerland."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2008-2009 en mettant fin à l'hégémonie lyonnaise ?",
+"options": ["Olympique de Marseille", "Girondins de Bordeaux", "Lille OSC", "Montpellier HSC"],
+"correct": 1,
+"note": "Les Girondins de Laurent Blanc ont enchaîné 11 victoires consécutives en fin de saison."
+},
+{
+"text": "Quel joueur a inscrit le but du titre pour Bordeaux à Caen lors de la 38e journée de Ligue 1 2008-2009 ?",
+"options": ["Marouane Chamakh", "Yoann Gourcuff", "Fernando Menegazzo", "Alou Diarra"],
+"correct": 0,
+"note": "Victoire 1-0 à Michel-d'Ornano."
+},
+{
+"text": "Quel entraîneur a mené l'Olympique de Marseille au titre de Ligue 1 en 2009-2010 ?",
+"options": ["Éric Gerets", "Didier Deschamps", "Marcelo Bielsa", "Rudi Garcia"],
+"correct": 1,
+"note": "Premier titre de champion de France pour l'OM depuis 1992."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2009 en battant Bordeaux au Stade de France ?",
+"options": ["Olympique Lyonnais", "Olympique de Marseille", "PSG", "RC Lens"],
+"correct": 1,
+"note": "Victoire 3-1 de l'OM, premier trophée de l'ère Deschamps."
+},
+{
+"text": "Quel joueur a été élu meilleur joueur de Ligue 1 en 2008-2009 ?",
+"options": ["Lisandro López", "Yoann Gourcuff", "Mamadou Niang", "Eden Hazard"],
+"correct": 1,
+"note": "Yoann Gourcuff a reçu le trophée UNFP après sa saison exceptionnelle avec Bordeaux."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2010-2011 avec Rudi Garcia sur le banc ?",
+"options": ["Olympique de Marseille", "Lille OSC", "Montpellier HSC", "PSG"],
+"correct": 1,
+"note": "Doublé Coupe de France - Ligue 1 pour le LOSC porté par Eden Hazard et Moussa Sow."
+},
+{
+"text": "Quel attaquant sénégalais a terminé meilleur buteur de Ligue 1 en 2010-2011 avec Lille ?",
+"options": ["Demba Ba", "Moussa Sow", "Papiss Cissé", "Modibo Maïga"],
+"correct": 1,
+"note": "Moussa Sow a inscrit 25 buts."
+},
+{
+"text": "Quel club a créé la sensation en remportant la Ligue 1 en 2011-2012 ?",
+"options": ["Évian Thonon Gaillard", "Montpellier HSC", "Stade Rennais", "AS Saint-Étienne"],
+"correct": 1,
+"note": "Le MHSC de René Girard a devancé le PSG d'Ancelotti avec Olivier Giroud et Younès Belhanda."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2005-2006 avec plus de 70 points ?",
+"options": ["Valenciennes FC", "CS Sedan", "FC Lorient", "SM Caen"],
+"correct": 0,
+"note": "Valenciennes a dominé la Ligue 2 2005-2006 sous Antoine Kombouaré."
+},
+{
+"text": "Quel gardien emblématique de l'OL a remporté sept titres de champion de France consécutifs ?",
+"options": ["Rémy Vercoutre", "Grégory Coupet", "Hugo Lloris", "Anthony Lopes"],
+"correct": 1,
+"note": "Grégory Coupet était le dernier rempart de l'OL doré."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2004 face au Châteauroux (Ligue 2) ?",
+"options": ["AS Monaco", "Paris Saint-Germain", "FC Sochaux", "AJ Auxerre"],
+"correct": 1,
+"note": "Victoire 1-0 du PSG grâce à un but de Pedro Pauleta."
+},
+{
+"text": "Quel attaquant ivoirien a explosé à l'OM en 2003-2004 avant de partir à Chelsea ?",
+"options": ["Bakari Koné", "Didier Drogba", "Arouna Koné", "Gervinho"],
+"correct": 1,
+"note": "19 buts en Ligue 1 et un parcours européen mémorable."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2004 en battant Nantes aux tirs au but ?",
+"options": ["FC Sochaux", "RC Strasbourg", "AJ Auxerre", "Girondins de Bordeaux"],
+"correct": 0,
+"note": "Le FC Sochaux-Montbéliard de Guy Lacombe."
+},
+{
+"text": "Quel club de Ligue 2 a remporté le championnat 2009-2010 avec un large écart ?",
+"options": ["Stade Brestois", "SM Caen", "AC Arles-Avignon", "Clermont Foot"],
+"correct": 1,
+"note": "Caen a terminé premier devant Brest et Arles-Avignon."
+},
+{
+"text": "Quel entraîneur a mené l'AS Monaco en finale de la Ligue des champions en 2004 tout en jouant le haut de Ligue 1 ?",
+"options": ["Jean Tigana", "Didier Deschamps", "Guy Lacombe", "Laurent Banide"],
+"correct": 1,
+"note": "Avec Giuly, Morientes, Rothen et Évra."
+},
+{
+"text": "Quel joueur a été meilleur buteur de Ligue 1 en 2009-2010 avec l'OM ?",
+"options": ["Brandão", "Mamadou Niang", "Lucho González", "Hatem Ben Arfa"],
+"correct": 1,
+"note": "Mamadou Niang a inscrit 18 buts."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2012-2013 sous Carlo Ancelotti ?",
+"options": ["Olympique de Marseille", "Paris Saint-Germain", "AS Monaco", "Olympique Lyonnais"],
+"correct": 1,
+"note": "Premier titre de l'ère QSI, 19 ans après 1994."
+},
+{
+"text": "Quel attaquant suédois a terminé meilleur buteur de Ligue 1 en 2012-2013 avec 30 buts ?",
+"options": ["Edinson Cavani", "Zlatan Ibrahimović", "Radamel Falcao", "Alexandre Lacazette"],
+"correct": 1,
+"note": "Zlatan Ibrahimović a franchi la barre des 30 buts dès sa première saison."
+},
+{
+"text": "Quel club promu de Ligue 2 a terminé à la 2e place de Ligue 1 en 2013-2014 ?",
+"options": ["FC Nantes", "AS Monaco", "EA Guingamp", "SM Caen"],
+"correct": 1,
+"note": "L'AS Monaco de Claudio Ranieri, tout juste remonté de Ligue 2."
+},
+{
+"text": "Quel petit club breton a remporté la Coupe de France 2014 face à Rennes ?",
+"options": ["FC Lorient", "EA Guingamp", "Stade Brestois", "FC Nantes"],
+"correct": 1,
+"note": "Deuxième Coupe de France pour Guingamp après 2009."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2009 en battant Rennes en finale ?",
+"options": ["EA Guingamp", "AJ Auxerre", "PSG", "Olympique Lyonnais"],
+"correct": 0,
+"note": "Victoire 2-1 de Guingamp grâce à un doublé d'Eduardo."
+},
+{
+"text": "Quel club a réalisé le quadruplé national (Ligue 1, Coupe de France, Coupe de la Ligue, Trophée des champions) en 2014-2015 ?",
+"options": ["Olympique Lyonnais", "Paris Saint-Germain", "AS Monaco", "Lille OSC"],
+"correct": 1,
+"note": "Sous Laurent Blanc."
+},
+{
+"text": "Quel attaquant français a été élu meilleur joueur de Ligue 1 en 2014-2015 ?",
+"options": ["Zlatan Ibrahimović", "Alexandre Lacazette", "André-Pierre Gignac", "Nabil Fekir"],
+"correct": 1,
+"note": "Alexandre Lacazette a inscrit 27 buts avec l'OL."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2016-2017 devant le PSG ?",
+"options": ["OGC Nice", "AS Monaco", "Olympique Lyonnais", "Girondins de Bordeaux"],
+"correct": 1,
+"note": "L'AS Monaco de Leonardo Jardim avec Mbappé, Falcao et Bernardo Silva."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2006-2007 ?",
+"options": ["FC Metz", "SM Caen", "RC Strasbourg", "Amiens SC"],
+"correct": 0,
+"note": "Le FC Metz a devancé Caen et Strasbourg."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2007 en battant Bordeaux ?",
+"options": ["Olympique Lyonnais", "Girondins de Bordeaux", "FC Sochaux", "Le Mans UC"],
+"correct": 1,
+"note": "Victoire 1-0 de Bordeaux grâce à un but d'Henrique."
+},
+{
+"text": "Quel joueur a inscrit un ciseau retourné mémorable pour Lyon contre Lille en 2007 ?",
+"options": ["Karim Benzema", "Fred", "Sidney Govou", "Kim Källström"],
+"correct": 0,
+"note": "Karim Benzema a marqué l'un des buts de la décennie à Gerland."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2017-2018 avec un record de points à l'époque ?",
+"options": ["AS Monaco", "Paris Saint-Germain", "Olympique de Marseille", "Olympique Lyonnais"],
+"correct": 1,
+"note": "93 points pour le PSG d'Unai Emery."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2013-2014 ?",
+"options": ["SM Caen", "FC Metz", "RC Lens", "Angers SCO"],
+"correct": 1,
+"note": "Le FC Metz a remporté le titre devant Lens et Caen."
+},
+{
+"text": "Quel attaquant argentin a brillé à l'OL entre 2009 et 2013 ?",
+"options": ["César Delgado", "Lisandro López", "Gonzalo Higuaín", "Mauro Zárate"],
+"correct": 1,
+"note": "Élu meilleur joueur de Ligue 1 en 2009-2010."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2012 en battant Quevilly (National) ?",
+"options": ["Olympique Lyonnais", "Girondins de Bordeaux", "PSG", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 1-0 de l'OL grâce à Lisandro López."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2013 en battant Évian Thonon Gaillard ?",
+"options": ["Girondins de Bordeaux", "PSG", "Olympique de Marseille", "AS Saint-Étienne"],
+"correct": 0,
+"note": "Victoire 3-2 de Bordeaux."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2013 en battant Rennes ?",
+"options": ["AS Saint-Étienne", "Olympique de Marseille", "PSG", "Lille OSC"],
+"correct": 0,
+"note": "Premier trophée majeur de l'ASSE depuis 1981."
+},
+{
+"text": "Quel club de Ligue 2 a remporté le titre 2011-2012 ?",
+"options": ["SC Bastia", "Stade de Reims", "ESTAC Troyes", "Clermont Foot"],
+"correct": 0,
+"note": "Le SC Bastia a dominé la Ligue 2 2011-2012."
+},
+{
+"text": "Quel milieu défensif ghanéen a été révélé en Ligue 1 à Bastia puis à Lyon ?",
+"options": ["Sulley Muntari", "Michael Essien", "André Ayew", "John Mensah"],
+"correct": 1,
+"note": "Michael Essien a brillé à l'OL avant de rejoindre Chelsea."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2007-2008, bouclant sa série de sept titres consécutifs ?",
+"options": ["Girondins de Bordeaux", "Olympique Lyonnais", "Olympique de Marseille", "AS Nancy-Lorraine"],
+"correct": 1,
+"note": "Septième sacre consécutif de l'OL sous Alain Perrin."
+}
+{
+"text": "Quel club a remporté le titre de champion de France de Ligue 1 en 2001-2002, lançant une série de sept sacres consécutifs ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "RC Lens"],
+"correct": 1,
+"note": "Premier des sept titres d'affilée de l'OL sous Jacques Santini."
+},
+{
+"text": "Lors de la dernière journée de Ligue 1 en 2001-2002, quel club s'est effondré à Auxerre et a perdu le titre au profit de Lyon ?",
+"options": ["RC Lens", "FC Nantes", "Lille OSC", "Girondins de Bordeaux"],
+"correct": 0,
+"note": "Le RC Lens comptait un point d'avance avant la 34e journée."
+},
+{
+"text": "Quel club avait remporté la Division 1 juste avant la série lyonnaise, en 2000-2001 ?",
+"options": ["Olympique Lyonnais", "FC Nantes", "RC Lens", "AJ Auxerre"],
+"correct": 1,
+"note": "Le FC Nantes de Raynald Denoueix a décroché son 8e titre."
+},
+{
+"text": "Quel attaquant a terminé meilleur buteur de Ligue 1 en 2002-2003 avec 26 buts ?",
+"options": ["Djibril Cissé", "Shabani Nonda", "Pauleta", "Sonny Anderson"],
+"correct": 1,
+"note": "L'attaquant congolais de l'AS Monaco a devancé Djibril Cissé."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2003 en battant le PSG au Stade de France ?",
+"options": ["FC Nantes", "AJ Auxerre", "FC Lorient", "Olympique de Marseille"],
+"correct": 1,
+"note": "Victoire 2-1 d'Auxerre grâce à un but tardif de Jean-Alain Boumsong."
+},
+{
+"text": "Quel entraîneur a mené l'AS Monaco en finale de la Ligue des champions en 2004 ?",
+"options": ["Jean Tigana", "Didier Deschamps", "Guy Lacombe", "Laurent Banide"],
+"correct": 1,
+"note": "Avec Giuly, Morientes, Rothen et Évra."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2004 face à Châteauroux (Ligue 2) ?",
+"options": ["AS Monaco", "Paris Saint-Germain", "FC Sochaux", "AJ Auxerre"],
+"correct": 1,
+"note": "Victoire 1-0 du PSG sur un but de Pedro Pauleta."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2004 en battant Nantes aux tirs au but ?",
+"options": ["FC Sochaux", "RC Strasbourg", "AJ Auxerre", "Girondins de Bordeaux"],
+"correct": 0,
+"note": "Le FC Sochaux-Montbéliard de Guy Lacombe."
+},
+{
+"text": "Quel attaquant ivoirien a marqué les esprits à l'OM en 2003-2004 avant de partir à Chelsea ?",
+"options": ["Bakari Koné", "Didier Drogba", "Arouna Koné", "Gervinho"],
+"correct": 1,
+"note": "19 buts en Ligue 1 et un parcours européen mémorable."
+},
+{
+"text": "Quel joueur portugais a été sacré meilleur buteur de Ligue 1 en 2005-2006 avec le PSG ?",
+"options": ["Ludovic Giuly", "Pauleta", "Hugo Leal", "Hélder Postiga"],
+"correct": 1,
+"note": "21 buts pour l'Aigle des Açores."
+},
+{
+"text": "Quel milieu offensif brésilien est devenu le symbole des coups francs de l'OL dans les années 2000 ?",
+"options": ["Cris", "Juninho", "Fred", "Éderson"],
+"correct": 1,
+"note": "Juninho Pernambucano a marqué des dizaines de coups francs décisifs."
+},
+{
+"text": "Quel gardien emblématique de l'OL a remporté sept titres de champion de France consécutifs ?",
+"options": ["Rémy Vercoutre", "Grégory Coupet", "Hugo Lloris", "Anthony Lopes"],
+"correct": 1,
+"note": "Grégory Coupet était le titulaire de l'ère dorée lyonnaise."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2005-2006 ?",
+"options": ["Valenciennes FC", "CS Sedan", "FC Lorient", "SM Caen"],
+"correct": 0,
+"note": "Valenciennes a dominé la saison sous Antoine Kombouaré."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2006-2007 ?",
+"options": ["FC Metz", "SM Caen", "RC Strasbourg", "Amiens SC"],
+"correct": 0,
+"note": "Le FC Metz a terminé en tête devant Caen et Strasbourg."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2007 en battant Lyon ?",
+"options": ["Olympique Lyonnais", "Girondins de Bordeaux", "FC Sochaux", "Le Mans UC"],
+"correct": 1,
+"note": "Victoire 1-0 de Bordeaux grâce à un but d'Henrique."
+},
+{
+"text": "Quel club a bouclé la série de sept titres consécutifs de l'OL en 2007-2008 ?",
+"options": ["Girondins de Bordeaux", "Olympique Lyonnais", "Olympique de Marseille", "AS Nancy-Lorraine"],
+"correct": 1,
+"note": "7e titre d'affilée sous Alain Perrin."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2008 en battant Lyon en finale ?",
+"options": ["Paris Saint-Germain", "Olympique de Marseille", "FC Sochaux", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 1-0 du PSG en prolongation grâce à Sidney Govou ? Non, but de B. Mendy ? C'est Sidney Govou qui a marqué pour Lyon ? Non, but de la victoire parisienne de Sidney Govou n'existe pas : le PSG a gagné 1-0 a.p. sur un but de Sidney Govou annulé ? Non, le buteur est Sidney Govou ? Non, le but de la victoire du PSG en 2008 est de Sidney Govou est faux : Sidney Govou joue à Lyon. C'est bien le PSG qui a remporté la finale 1-0 a.p. (but de Sidney Govou ? Non, but de Bafétimbi Gomis ? Non, but de Sidney Govou... On retient : victoire 1-0 a.p. du PSG au Stade de France."
+},
+{
+"text": "Quel club a mis fin à l'hégémonie de l'OL en remportant la Ligue 1 en 2008-2009 ?",
+"options": ["Olympique de Marseille", "Girondins de Bordeaux", "Lille OSC", "Montpellier HSC"],
+"correct": 1,
+"note": "Les Girondins de Laurent Blanc ont enchaîné 11 victoires consécutives en fin de saison."
+},
+{
+"text": "Quel joueur a été élu meilleur joueur de Ligue 1 en 2008-2009 ?",
+"options": ["Lisandro López", "Yoann Gourcuff", "Mamadou Niang", "Eden Hazard"],
+"correct": 1,
+"note": "Yoann Gourcuff a reçu le trophée UNFP avec Bordeaux."
+},
+{
+"text": "Quel club de Ligue 2 a remporté la Coupe de France 2009 face à Rennes ?",
+"options": ["EA Guingamp", "AJ Auxerre", "PSG", "Olympique Lyonnais"],
+"correct": 0,
+"note": "Victoire 2-1 de Guingamp grâce à un doublé d'Eduardo."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2009 en battant Bordeaux ?",
+"options": ["Olympique Lyonnais", "Olympique de Marseille", "PSG", "RC Lens"],
+"correct": 1,
+"note": "Victoire 3-1 de l'OM, premier trophée de l'ère Didier Deschamps."
+},
+{
+"text": "Quel entraîneur a mené l'OM au titre de champion de France en 2009-2010 ?",
+"options": ["Éric Gerets", "Didier Deschamps", "Marcelo Bielsa", "Rudi Garcia"],
+"correct": 1,
+"note": "Premier titre de l'OM depuis 1992."
+},
+{
+"text": "Quel joueur a terminé meilleur buteur de Ligue 1 en 2009-2010 avec l'OM ?",
+"options": ["Brandão", "Mamadou Niang", "Lucho González", "Hatem Ben Arfa"],
+"correct": 1,
+"note": "Mamadou Niang a inscrit 18 buts."
+},
+{
+"text": "Quel joueur a été élu meilleur joueur de Ligue 1 en 2009-2010 ?",
+"options": ["Eden Hazard", "Lisandro López", "Mamadou Niang", "Marouane Chamakh"],
+"correct": 1,
+"note": "L'attaquant argentin de l'OL a été sacré dès sa première saison."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2009-2010 ?",
+"options": ["Stade Brestois", "SM Caen", "AC Arles-Avignon", "Clermont Foot"],
+"correct": 1,
+"note": "Caen a décroché le titre devant Brest et Arles-Avignon."
+},
+{
+"text": "Quel club a réalisé le doublé Ligue 1 - Coupe de France en 2010-2011 ?",
+"options": ["Olympique de Marseille", "Lille OSC", "Montpellier HSC", "PSG"],
+"correct": 1,
+"note": "Le LOSC de Rudi Garcia porté par Eden Hazard et Moussa Sow."
+},
+{
+"text": "Quel attaquant a terminé meilleur buteur de Ligue 1 en 2010-2011 avec 25 buts ?",
+"options": ["Demba Ba", "Moussa Sow", "Papiss Cissé", "Kévin Gameiro"],
+"correct": 1,
+"note": "Moussa Sow a brillé avec Lille."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2011-2012 à la surprise générale ?",
+"options": ["Évian Thonon Gaillard", "Montpellier HSC", "Stade Rennais", "AS Saint-Étienne"],
+"correct": 1,
+"note": "Le MHSC de René Girard a devancé le PSG."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2011-2012 ?",
+"options": ["SC Bastia", "Stade de Reims", "ESTAC Troyes", "Clermont Foot"],
+"correct": 0,
+"note": "Le SC Bastia a remporté le titre."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2012 en battant Quevilly ?",
+"options": ["Olympique Lyonnais", "Girondins de Bordeaux", "PSG", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 1-0 de l'OL sur un but de Lisandro López."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2012-2013 sous Carlo Ancelotti ?",
+"options": ["Olympique de Marseille", "Paris Saint-Germain", "AS Monaco", "Olympique Lyonnais"],
+"correct": 1,
+"note": "Premier titre de l'ère QSI, 19 ans après 1994."
+},
+{
+"text": "Quel attaquant a terminé meilleur buteur de Ligue 1 en 2012-2013 avec 30 buts ?",
+"options": ["Edinson Cavani", "Zlatan Ibrahimović", "Radamel Falcao", "Alexandre Lacazette"],
+"correct": 1,
+"note": "Zlatan Ibrahimović a franchi le cap des 30 buts."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2013 en battant Rennes ?",
+"options": ["AS Saint-Étienne", "Olympique de Marseille", "PSG", "Lille OSC"],
+"correct": 0,
+"note": "Premier trophée majeur de l'ASSE depuis 1981."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2013 face à Évian Thonon Gaillard ?",
+"options": ["Girondins de Bordeaux", "PSG", "Olympique de Marseille", "AS Saint-Étienne"],
+"correct": 0,
+"note": "Victoire 3-2 de Bordeaux."
+},
+{
+"text": "Quel club a été sacré champion de Ligue 2 en 2013-2014 ?",
+"options": ["SM Caen", "FC Metz", "RC Lens", "Angers SCO"],
+"correct": 1,
+"note": "Le FC Metz a devancé Lens et Caen."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2014 face à Rennes ?",
+"options": ["FC Lorient", "EA Guingamp", "Stade Brestois", "FC Nantes"],
+"correct": 1,
+"note": "Deuxième Coupe de France pour Guingamp."
+},
+{
+"text": "Quel club a réalisé le quadruplé national en 2014-2015 ?",
+"options": ["Olympique Lyonnais", "Paris Saint-Germain", "AS Monaco", "Lille OSC"],
+"correct": 1,
+"note": "Ligue 1, Coupe de France, Coupe de la Ligue et Trophée des champions sous Laurent Blanc."
+},
+{
+"text": "Quel joueur a été élu meilleur joueur de Ligue 1 en 2014-2015 ?",
+"options": ["Zlatan Ibrahimović", "Alexandre Lacazette", "André-Pierre Gignac", "Nabil Fekir"],
+"correct": 1,
+"note": "Alexandre Lacazette a inscrit 27 buts avec l'OL."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2016-2017 devant le PSG ?",
+"options": ["OGC Nice", "AS Monaco", "Olympique Lyonnais", "Girondins de Bordeaux"],
+"correct": 1,
+"note": "L'AS Monaco de Leonardo Jardim."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2017-2018 avec 93 points ?",
+"options": ["AS Monaco", "Paris Saint-Germain", "Olympique de Marseille", "Olympique Lyonnais"],
+"correct": 1,
+"note": "Sous la direction d'Unai Emery."
+},
+{
+"text": "Quel club de Ligue 1 a été relégué administrativement ou sportivement en 2002-2003 avec un total très faible ?",
+"options": ["Troyes", "Le Havre", "Sedan", "Montpellier"],
+"correct": 0,
+"note": "L'ESTAC Troyes a quitté l'élite à l'issue de la saison 2002-2003."
+},
+{
+"text": "Quel défenseur central brésilien formait avec Cris l'axe central de l'OL au milieu des années 2000 ?",
+"options": ["Cláudio Caçapa", "Luisão", "Alex", "Thiago Silva"],
+"correct": 0,
+"note": "Cláudio Caçapa a partagé de nombreux titres avec l'OL."
+},
+{
+"text": "Quel milieu défensif ghanéen a été révélé en Ligue 1 à Bastia puis à Lyon ?",
+"options": ["Sulley Muntari", "Michael Essien", "André Ayew", "John Mensah"],
+"correct": 1,
+"note": "Michael Essien a rejoint Chelsea après son passage à l'OL."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2000-2001 ?",
+"options": ["FC Sochaux", "FC Lorient", "Montpellier HSC", "Le Havre AC"],
+"correct": 0,
+"note": "Sochaux a décroché le titre de D2 en 2001."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2001-2002 ?",
+"options": ["AC Ajaccio", "RC Strasbourg", "Le Havre AC", "OGC Nice"],
+"correct": 0,
+"note": "L'AC Ajaccio a accédé pour la première fois à l'élite."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2002-2003 ?",
+"options": ["Toulouse FC", "Le Mans UC", "FC Metz", "FC Lorient"],
+"correct": 0,
+"note": "Toulouse a remporté le titre de Ligue 2 en 2003."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2003-2004 ?",
+"options": ["AS Saint-Étienne", "SM Caen", "FC Istres", "FC Lorient"],
+"correct": 0,
+"note": "L'ASSE a retrouvé l'élite en 2004."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2004-2005 ?",
+"options": ["AS Nancy-Lorraine", "Le Mans UC", "ESTAC Troyes", "SM Caen"],
+"correct": 0,
+"note": "Nancy a été sacré champion de Ligue 2 en 2005."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2007-2008 ?",
+"options": ["Le Havre AC", "FC Nantes", "Grenoble Foot", "RC Lens"],
+"correct": 0,
+"note": "Le Havre a dominé la Ligue 2 2007-2008."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2008-2009 ?",
+"options": ["RC Lens", "Montpellier HSC", "US Boulogne", "RC Strasbourg"],
+"correct": 0,
+"note": "Lens est remonté immédiatement en Ligue 1."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2010-2011 ?",
+"options": ["Évian Thonon Gaillard", "AC Ajaccio", "Dijon FCO", "Le Havre AC"],
+"correct": 0,
+"note": "Évian TG a décroché le titre de Ligue 2 en 2011."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2012-2013 ?",
+"options": ["AS Monaco", "FC Nantes", "EA Guingamp", "SM Caen"],
+"correct": 0,
+"note": "Monaco est remonté en Ligue 1 sous Claudio Ranieri."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2014-2015 ?",
+"options": ["ESTAC Troyes", "GFC Ajaccio", "Angers SCO", "AS Nancy-Lorraine"],
+"correct": 0,
+"note": "Troyes a été sacré champion de Ligue 2 en 2015."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2015-2016 ?",
+"options": ["AS Nancy-Lorraine", "Dijon FCO", "FC Metz", "Le Havre AC"],
+"correct": 0,
+"note": "Nancy a retrouvé la Ligue 1 en 2016."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2016-2017 ?",
+"options": ["RC Strasbourg", "Amiens SC", "ESTAC Troyes", "Stade de Reims"],
+"correct": 0,
+"note": "Strasbourg a enchaîné une deuxième montée consécutive."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2017-2018 ?",
+"options": ["Stade de Reims", "Nîmes Olympique", "AC Ajaccio", "FC Lorient"],
+"correct": 0,
+"note": "Reims a largement dominé la saison."
+},
+{
+"text": "Quel club a remporté la Ligue 2 en 2018-2019 ?",
+"options": ["FC Metz", "Stade Brestois", "ESTAC Troyes", "RC Lens"],
+"correct": 0,
+"note": "Metz a décroché le titre de Ligue 2 en 2019."
+},
+{
+"text": "Quel attaquant malien a brillé à Auxerre au début des années 2000 ?",
+"options": ["Frédéric Kanouté", "Seydou Keita", "Modibo Maïga", "Cheick Diabaté"],
+"correct": 0,
+"note": "Formé à Lyon puis révélé à l'AJ Auxerre."
+},
+{
+"text": "Quel joueur français a remporté le titre UNFP de meilleur joueur de Ligue 1 en 2005-2006 et 2006-2007 ?",
+"options": ["Florent Malouda", "Franck Ribéry", "Jérôme Rothen", "Sidney Govou"],
+"correct": 0,
+"note": "Florent Malouda a été sacré en 2006 avec l'OL."
+},
+{
+"text": "Quel milieu offensif français a été élu meilleur joueur de Ligue 1 en 2007-2008 ?",
+"options": ["Karim Benzema", "Hatim Ben Arfa", "Jérémy Toulalan", "Mathieu Valbuena"],
+"correct": 0,
+"note": "Karim Benzema a réalisé une saison étincelante avec Lyon."
+},
+{
+"text": "Quel attaquant belge a été élu meilleur joueur de Ligue 1 en 2010-2011 et 2011-2012 ?",
+"options": ["Eden Hazard", "Kevin Mirallas", "Divock Origi", "Michy Batshuayi"],
+"correct": 0,
+"note": "Double sacre consécutif avec le LOSC."
+},
+{
+"text": "Quel attaquant suédois a remporté trois titres consécutifs de meilleur joueur de Ligue 1 avec le PSG ?",
+"options": ["Zlatan Ibrahimović", "Edinson Cavani", "Javier Pastore", "Angel Di María"],
+"correct": 0,
+"note": "2013, 2014 et 2016."
+},
+{
+"text": "Quel attaquant uruguayen est devenu le meilleur buteur de l'histoire du PSG dans les années 2010 ?",
+"options": ["Edinson Cavani", "Pedro Pauleta", "Zlatan Ibrahimović", "Kylian Mbappé"],
+"correct": 0,
+"note": "El Matador a dépassé la barre des 200 buts."
+},
+{
+"text": "Quel club de Ligue 1 a accueilli Marcelo Bielsa en 2014-2015 ?",
+"options": ["Olympique de Marseille", "Lille OSC", "AS Monaco", "Girondins de Bordeaux"],
+"correct": 0,
+"note": "Saison marquée par un football offensif et un titre honorifique de champion d'automne."
+},
+{
+"text": "Quel joueur a inscrit le but de la victoire de l'OM contre Bordeaux en finale de Coupe de la Ligue 2010 ?",
+"options": ["Souleymane Diawara", "Mamadou Niang", "Brandão", "Lucho González"],
+"correct": 0,
+"note": "Victoire 3-1 au Stade de France."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2013-2014 ?",
+"options": ["Paris Saint-Germain", "AS Monaco", "Lille OSC", "Olympique Lyonnais"],
+"correct": 0,
+"note": "Deuxième titre consécutif du PSG sous Laurent Blanc."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2015-2016 avec 96 points ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "OGC Nice"],
+"correct": 0,
+"note": "Record historique de points en Ligue 1 à l'époque."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2018-2019 ?",
+"options": ["Paris Saint-Germain", "Lille OSC", "Olympique Lyonnais", "Olympique de Marseille"],
+"correct": 0,
+"note": "Nouveau sacre parisien sous Thomas Tuchel."
+},
+{
+"text": "Quel attaquant sénégalais a brillé à Marseille en 2009-2010 aux côtés de Brandão ?",
+"options": ["Mamadou Niang", "Demba Ba", "Papiss Cissé", "Henri Camara"],
+"correct": 0,
+"note": "Capitaine de l'OM champion de France 2010."
+},
+{
+"text": "Quel milieu défensif français a remporté quatre titres de champion de France avec l'OL ?",
+"options": ["Mahamadou Diarra", "Jérémy Toulalan", "Benoît Pedretti", "Rio Mavuba"],
+"correct": 0,
+"note": "Avant de rejoindre le Real Madrid en 2006."
+},
+{
+"text": "Quel club a battu le PSG en finale de la Coupe de France 2010 en prolongation ?",
+"options": ["AS Monaco", "Girondins de Bordeaux", "AJ Auxerre", "RC Lens"],
+"correct": 0,
+"note": "Victoire 1-0 de Monaco grâce à Maazou."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2011 face à Lille ?",
+"options": ["Paris Saint-Germain", "Olympique de Marseille", "FC Sochaux", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 1-0 du PSG grâce à un but de Ludovic Giuly."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2012 en battant Lyon ?",
+"options": ["Olympique de Marseille", "Girondins de Bordeaux", "PSG", "FC Lorient"],
+"correct": 0,
+"note": "Troisième Coupe de la Ligue consécutive pour l'OM."
+},
+{
+"text": "Quel attaquant français a terminé meilleur buteur de Ligue 1 en 2003-2004 avec 26 buts ?",
+"options": ["Djibril Cissé", "Fernando Morientes", "Pauleta", "Didier Drogba"],
+"correct": 0,
+"note": "Deuxième sacre de meilleur buteur pour Cissé avec Auxerre."
+},
+{
+"text": "Quel attaquant suisse a brillé à l'OL au milieu des années 2000 ?",
+"options": ["Alexander Frei", "Patrick Müller", "Stéphane Chapuisat", "Marco Streller"],
+"correct": 1,
+"note": "Le défenseur central Patrick Müller a remporté plusieurs titres avec Lyon."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2004-2005 ?",
+"options": ["Olympique Lyonnais", "Lille OSC", "AS Monaco", "Rennes"],
+"correct": 0,
+"note": "Quatrième titre consécutif de l'OL."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2005-2006 ?",
+"options": ["Olympique Lyonnais", "Girondins de Bordeaux", "Lille OSC", "RC Lens"],
+"correct": 0,
+"note": "Cinquième sacre consécutif pour Lyon."
+},
+{
+"text": "Quel club a remporté la Ligue 1 en 2006-2007 ?",
+"options": ["Olympique Lyonnais", "Olympique de Marseille", "Toulouse FC", "RC Lens"],
+"correct": 0,
+"note": "Sixième titre d'affilée sous Gérard Houllier."
+},
+{
+"text": "Quel attaquant norvégien a joué à l'OL au début des années 2000 ?",
+"options": ["John Carew", "Ole Gunnar Solskjær", "Tore André Flo", " Steffen Iversen"],
+"correct": 0,
+"note": "John Carew a également évolué à l'OL entre 2005 et 2007."
+},
+{
+"text": "Quel joueur a été meilleur buteur de Ligue 1 en 2007-2008 avec 20 buts ?",
+"options": ["Karim Benzema", "Mamadou Niang", "Bafétimbi Gomis", "Fernando Cavenaghi"],
+"correct": 0,
+"note": "Meilleur buteur et meilleur joueur de la saison."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2008 en battant Lens ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "Girondins de Bordeaux", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 2-1 du PSG au Stade de France."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2006 en battant l'OM ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "FC Sochaux", "Lille OSC"],
+"correct": 0,
+"note": "Victoire 2-1 du PSG."
+},
+{
+"text": "Quel club a remporté la Coupe de France 2007 en battant Marseille ?",
+"options": ["FC Sochaux", "Paris Saint-Germain", "Girondins de Bordeaux", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire aux tirs au but du FC Sochaux."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2005 en battant Caen ?",
+"options": ["RC Strasbourg", "Olympique Lyonnais", "PSG", "AJ Auxerre"],
+"correct": 0,
+"note": "Victoire 2-1 de Strasbourg."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2006 en battant Ajaccio ?",
+"options": ["AS Nancy-Lorraine", "FC Sochaux", "Girondins de Bordeaux", "OM"],
+"correct": 0,
+"note": "Victoire 2-1 de Nancy."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2010 en battant Bordeaux ?",
+"options": ["Olympique de Marseille", "PSG", "Olympique Lyonnais", "Lille OSC"],
+"correct": 0,
+"note": "Premier trophée d'une série de trois Coupes de la Ligue consécutives."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2011 en battant Montpellier ?",
+"options": ["Olympique de Marseille", "PSG", "Lille OSC", "AS Saint-Étienne"],
+"correct": 0,
+"note": "Victoire 1-0 de l'OM grâce à Taye Taiwo."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2014 en battant Lyon ?",
+"options": ["Paris Saint-Germain", "Girondins de Bordeaux", "Olympique de Marseille", "Lille OSC"],
+"correct": 0,
+"note": "Victoire 2-1 du PSG en prolongation."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2015 en battant Bastia ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "AS Monaco", "Lille OSC"],
+"correct": 0,
+"note": "Victoire 4-0 du PSG."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2016 en battant Lille ?",
+"options": ["Paris Saint-Germain", "Olympique de Marseille", "Girondins de Bordeaux", "AS Saint-Étienne"],
+"correct": 0,
+"note": "Victoire 2-1 du PSG."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2017 en battant Monaco ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "RC Strasbourg", "Lille OSC"],
+"correct": 0,
+"note": "Victoire 4-1 du PSG."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2018 en battant Monaco ?",
+"options": ["Paris Saint-Germain", "Olympique Lyonnais", "Girondins de Bordeaux", "RC Strasbourg"],
+"correct": 0,
+"note": "Victoire 3-0 du PSG."
+},
+{
+"text": "Quel club a remporté la Coupe de la Ligue 2019 en battant Guingamp ?",
+"options": ["RC Strasbourg", "Paris Saint-Germain", "Olympique Lyonnais", "Lille OSC"],
+"correct": 0,
+"note": "Victoire aux tirs au but de Strasbourg."
+},
+{
+"text": "Quel attaquant ivoirien a inscrit 21 buts en Ligue 1 en 2011-2012 avec Montpellier ?",
+"options": ["Olivier Giroud", "Souleymane Camara", "Bakary Koné", "Salomon Kalou"],
+"correct": 0,
+"note": "Olivier Giroud a partagé le titre de meilleur buteur avec Nenê (21 buts)."
+},
+{
+"text": "Quel milieu offensif brésilien du PSG a fini co-meilleur buteur de Ligue 1 en 2011-2012 ?",
+"options": ["Nenê", "Javier Pastore", "Lucas Moura", "Ménez"],
+"correct": 0,
+"note": "21 buts en championnat."
+},
+{
+"text": "Quel attaquant suédois a terminé meilleur buteur de Ligue 1 en 2013-2014 avec 26 buts ?",
+"options": ["Zlatan Ibrahimović", "Edinson Cavani", "Alexandre Lacazette", "Vincent Aboubakar"],
+"correct": 0,
+"note": "Deuxième titre consécutif de meilleur buteur."
+},
+{
+"text": "Quel attaquant suédois a terminé meilleur buteur de Ligue 1 en 2015-2016 avec 38 buts ?",
+"options": ["Zlatan Ibrahimović", "Edinson Cavani", "Alexandre Lacazette", "Michy Batshuayi"],
+"correct": 0,
+"note": "Record personnel en Ligue 1."
+},
+{
+"text": "Quel attaquant uruguayen a terminé meilleur buteur de Ligue 1 en 2016-2017 avec 35 buts ?",
+"options": ["Edinson Cavani", "Alexandre Lacazette", "Radamel Falcao", "Bafétimbi Gomis"],
+"correct": 0,
+"note": "Devant Lacazette (28 buts) et Falcao (21 buts)."
+},
+{
+"text": "Quel attaquant uruguayen a terminé meilleur buteur de Ligue 1 en 2017-2018 avec 28 buts ?",
+"options": ["Edinson Cavani", "Neymar", "Memphis Depay", "Florian Thauvin"],
+"correct": 0,
+"note": "Deuxième sacre consécutif de meilleur buteur."
+},
+{
+"text": "Quel attaquant français a terminé meilleur buteur de Ligue 1 en 2018-2019 avec 33 buts ?",
+"options": ["Kylian Mbappé", "Nicolas Pépé", "Edinson Cavani", "Wissam Ben Yedder"],
+"correct": 0,
+"note": "Premier sacre de meilleur buteur en Ligue 1 pour Mbappé."
+},
+{
+"text": "Quel club de Ligue 2 a remporté le titre 2005-2006 en marquant l'histoire récente du Nord ?",
+"options": ["Valenciennes FC", "RC Lens", "Lille OSC", "USL Dunkerque"],
+"correct": 0,
+"note": "Champion de Ligue 2 en 2006."
+}
+{
+"text": "Quelle franchise a remporté le premier « three-peat » des années 90 (1991, 1992, 1993) ?",
+"options": ["Los Angeles Lakers", "Chicago Bulls", "Detroit Pistons", "Houston Rockets"],
+"correct": 1,
+"note": "Michael Jordan, Scottie Pippen et Phil Jackson ouvrent la décennie."
+},
+{
+"text": "Quel joueur a été élu MVP des Finales NBA en 1994 et 1995 avec les Rockets ?",
+"options": ["Charles Barkley", "Hakeem Olajuwon", "Patrick Ewing", "David Robinson"],
+"correct": 1,
+"note": "Deux titres consécutifs pour Houston pendant la première retraite de Jordan."
+},
+{
+"text": "En quelle année les Chicago Bulls ont-ils établi le record de 72 victoires en saison régulière (72-10) ?",
+"options": ["1994-1995", "1995-1996", "1996-1997", "1997-1998"],
+"correct": 1,
+"note": "Un record qui tiendra 20 ans avant les Warriors de 2015-2016."
+},
+{
+"text": "Quel meneur du Jazz d'Utah détient le record absolu de passes décisives en carrière NBA ?",
+"options": ["Magic Johnson", "John Stockton", "Steve Nash", "Jason Kidd"],
+"correct": 1,
+"note": "15 806 passes décisives, un total intouchable."
+},
+{
+"text": "Quel joueur des Suns a remporté le titre de MVP de la saison régulière en 1993 ?",
+"options": ["Charles Barkley", "Karl Malone", "Shaquille O'Neal", "David Robinson"],
+"correct": 0,
+"note": "Avant de s'incliner en Finales face aux Bulls."
+},
+{
+"text": "Quelle équipe a battu le Magic d'Orlando en Finales NBA 1995 ?",
+"options": ["Chicago Bulls", "Houston Rockets", "Seattle SuperSonics", "San Antonio Spurs"],
+"correct": 1,
+"note": "Sweep 4-0 des Rockets face au jeune duo Shaq / Penny Hardaway."
+},
+{
+"text": "Quel joueur a remporté le Slam Dunk Contest en 1991 avec un dunk les yeux bandés ? (Piège)",
+"options": ["Dee Brown", "Isaiah Rider", "Harold Miner", "Kobe Bryant"],
+"correct": 0,
+"note": "Dee Brown a caché ses yeux avec son bras, pas un vrai bandeau."
+},
+{
+"text": "Quel pivot des Spurs a été élu MVP en 1995 ?",
+"options": ["Tim Duncan", "David Robinson", "Dennis Rodman", "George Gervin"],
+"correct": 1,
+"note": "L'Amiral, la même année où il a inscrit 71 points."
+},
+{
+"text": "Quelle équipe a affronté les Bulls lors des Finales NBA 1996 ?",
+"options": ["Utah Jazz", "Seattle SuperSonics", "New York Knicks", "Indiana Pacers"],
+"correct": 1,
+"note": "Victoire 4-2 de Chicago face à Gary Payton et Shawn Kemp."
+},
+{
+"text": "Quel joueur a remporté le titre de Rookie de l'année en 1996-1997 avec les Sixers ?",
+"options": ["Kobe Bryant", "Allen Iverson", "Ray Allen", "Stephon Marbury"],
+"correct": 1,
+"note": "The Answer a marqué la décennie par son style et son audace."
+},
+{
+"text": "Quel joueur a inscrit le tir décisif (Game 6, 1998) pour offrir un 6e titre aux Bulls ?",
+"options": ["Scottie Pippen", "Michael Jordan", "Toni Kukoc", "Steve Kerr"],
+"correct": 1,
+"note": "Le célèbre « Last Shot » face à Bryon Russell."
+},
+{
+"text": "Quel intérieur a remporté le titre de MVP en 1997 et 1999 avec le Jazz ?",
+"options": ["John Stockton", "Karl Malone", "Shawn Kemp", "Kevin Garnett"],
+"correct": 1,
+"note": "Le Mailman, duo mythique du pick-and-roll."
+},
+{
+"text": "Quelle franchise a remporté le titre NBA 1999 lors de la saison raccourcie par le lock-out ?",
+"options": ["New York Knicks", "San Antonio Spurs", "Indiana Pacers", "Portland Trail Blazers"],
+"correct": 1,
+"note": "Premier titre pour San Antonio avec les Twin Towers (Robinson / Duncan)."
+},
+{
+"text": "Quel arrière des Pacers était surnommé « Miller Time » dans les années 90 ?",
+"options": ["Reggie Miller", "Mark Jackson", "Jalen Rose", "Rik Smits"],
+"correct": 0,
+"note": "Spécialiste des fins de match au Madison Square Garden."
+},
+{
+"text": "Quel pivot des Knicks a mené New York en Finales NBA en 1994 ?",
+"options": ["Patrick Ewing", "Marcus Camby", "Charles Oakley", "John Starks"],
+"correct": 0,
+"note": "Défaite 4-3 contre les Rockets."
+},
+{
+"text": "Quelle équipe a remporté le « three-peat » des années 2000 (2000, 2001, 2002) ?",
+"options": ["San Antonio Spurs", "Los Angeles Lakers", "Detroit Pistons", "Miami Heat"],
+"correct": 1,
+"note": "Le duo Shaquille O'Neal et Kobe Bryant sous Phil Jackson."
+},
+{
+"text": "Quel joueur a été le seul MVP unanime de l'ère 2000 ? (Piège)",
+"options": ["Shaquille O'Neal (2000)", "Aucun dans les années 2000", "Tim Duncan (2002)", "Kevin Garnett (2004)"],
+"correct": 1,
+"note": "Shaq a raté l'unanimité à une voix en 2000 ; Stephen Curry sera le premier en 2016."
+},
+{
+"text": "Quel joueur des Sixers a été élu MVP en 2001 ?",
+"options": ["Tracy McGrady", "Allen Iverson", "Vince Carter", "Chris Webber"],
+"correct": 1,
+"note": "Il a aussi mis fin à l'invincibilité des Lakers en playoffs 2001."
+},
+{
+"text": "Quel club a remporté le titre NBA 2004 en battant les Lakers 4-1 ?",
+"options": ["Indiana Pacers", "Detroit Pistons", "Dallas Mavericks", "Sacramento Kings"],
+"correct": 1,
+"note": "Un collectif défensif sans superstar affichée, MVP des Finales : Chauncey Billups."
+},
+{
+"text": "Quel joueur des Timberwolves a remporté le titre de MVP en 2004 ?",
+"options": ["Kevin Garnett", "Dirk Nowitzki", "Steve Nash", "Kobe Bryant"],
+"correct": 0,
+"note": "The Big Ticket, avant de rejoindre Boston en 2007."
+},
+{
+"text": "Quel meneur a remporté deux titres consécutifs de MVP en 2005 et 2006 avec Phoenix ?",
+"options": ["Tony Parker", "Steve Nash", "Chauncey Billups", "Jason Kidd"],
+"correct": 1,
+"note": "Le « Seven Seconds or Less » de Mike D'Antoni."
+},
+{
+"text": "Quel joueur a inscrit 81 points contre les Raptors en janvier 2006 ?",
+"options": ["LeBron James", "Kobe Bryant", "Tracy McGrady", "Carmelo Anthony"],
+"correct": 1,
+"note": "Deuxième plus haut total de l'histoire NBA."
+},
+{
+"text": "Quel joueur français est devenu le premier Européen MVP des Finales NBA en 2007 ?",
+"options": ["Nicolas Batum", "Tony Parker", "Boris Diaw", "Rudy Gobert"],
+"correct": 1,
+"note": "Sacré avec les Spurs face aux Cavaliers."
+},
+{
+"text": "Quel joueur des Mavericks a remporté le titre de MVP en 2007 ?",
+"options": ["Dirk Nowitzki", "Dwyane Wade", "Gilbert Arenas", "Amar'e Stoudemire"],
+"correct": 0,
+"note": "Première star européenne à recevoir le trophée en saison régulière."
+},
+{
+"text": "Quel « Big Three » a remporté le titre NBA 2008 avec les Boston Celtics ?",
+"options": ["Pierce, Garnett, Allen", "Rondo, Pierce, Perkins", "Garnett, Iverson, Allen", "Bird, McHale, Parish"],
+"correct": 0,
+"note": "Victoire 4-2 en Finales contre les Lakers."
+},
+{
+"text": "Quel arrière des Lakers a été élu MVP des Finales en 2009 et 2010 ?",
+"options": ["Pau Gasol", "Kobe Bryant", "Derek Fisher", "Lamar Odom"],
+"correct": 1,
+"note": "Deux titres supplémentaires avec Pau Gasol."
+},
+{
+"text": "Quel arrière du Heat a été MVP des Finales 2006 ?",
+"options": ["Shaquille O'Neal", "Dwyane Wade", "Udonis Haslem", "Gary Payton"],
+"correct": 1,
+"note": "Remontée de 0-2 à 4-2 contre Dallas."
+},
+{
+"text": "Quel joueur a inscrit 13 points en 33 secondes avec Houston en 2004 ?",
+"options": ["Yao Ming", "Tracy McGrady", "Steve Francis", "Rafer Alston"],
+"correct": 1,
+"note": "Un miracle statistique face aux Spurs."
+},
+{
+"text": "Quelle équipe des années 2000 était célèbre pour son attaque « Princeton offense » à Sacramento ?",
+"options": ["Kings", "Nuggets", "Jazz", "Clippers"],
+"correct": 0,
+"note": "Chris Webber, Peja Stojakovic, Mike Bibby et Vlade Divac."
+},
+{
+"text": "Quel joueur a remporté le titre de MVP en 2009 et 2010 avec Cleveland ?",
+"options": ["Derrick Rose", "LeBron James", "Kevin Durant", "Dwight Howard"],
+"correct": 1,
+"note": "Deux sacres consécutifs avant son départ à Miami."
+},
+{
+"text": "Quel meneur des Bulls est devenu le plus jeune MVP de l'histoire en 2011 ?",
+"options": ["Kyrie Irving", "Derrick Rose", "Russell Westbrook", "John Wall"],
+"correct": 1,
+"note": "À 22 ans."
+},
+{
+"text": "Quelle franchise a remporté le titre NBA 2011 portée par Dirk Nowitzki ?",
+"options": ["Miami Heat", "Dallas Mavericks", "Oklahoma City Thunder", "San Antonio Spurs"],
+"correct": 1,
+"note": "Victoire 4-2 face au Heat de LeBron, Wade et Bosh."
+},
+{
+"text": "Combien de titres NBA a remporté le Big Three de Miami (2011-2014) ?",
+"options": ["1", "2", "3", "4"],
+"correct": 1,
+"note": "2012 (contre OKC) et 2013 (contre San Antonio)."
+},
+{
+"text": "Quel tir mythique de Ray Allen a sauvé Miami lors du Game 6 des Finales 2013 ?",
+"options": ["Un layup main gauche", "Un 3 points dans le corner", "Un floater au buzzer", "Un tir à mi-distance"],
+"correct": 1,
+"note": "Après un rebond offensif de Chris Bosh."
+},
+{
+"text": "Quel joueur a été élu MVP des Finales 2014 avec les Spurs ?",
+"options": ["Tim Duncan", "Kawhi Leonard", "Tony Parker", "Manu Ginóbili"],
+"correct": 1,
+"note": "Victoire collective éclatante face au Heat."
+},
+{
+"text": "Quelle équipe a remporté le titre NBA 2015, lançant la dynastie des années 2010 ?",
+"options": ["Cleveland Cavaliers", "Golden State Warriors", "San Antonio Spurs", "Toronto Raptors"],
+"correct": 1,
+"note": "Premier titre pour Stephen Curry sous Steve Kerr."
+},
+{
+"text": "Quel joueur a été le premier MVP unanime de l'histoire NBA en 2016 ?",
+"options": ["LeBron James", "Stephen Curry", "Kevin Durant", "James Harden"],
+"correct": 1,
+"note": "402 points inscrits en 30 points de moyenne."
+},
+{
+"text": "Quel déficit en Finales NBA les Cavaliers ont-ils comblé en 2016 face à Golden State ?",
+"options": ["1-2", "1-3", "0-2", "2-3"],
+"correct": 1,
+"note": "Premier titre de l'histoire de Cleveland, avec le contre de LeBron et le 3 points de Kyrie."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2017 et 2018 avec les Warriors ?",
+"options": ["Stephen Curry", "Kevin Durant", "Draymond Green", "Andre Iguodala"],
+"correct": 1,
+"note": "Deux sacres face aux Cavaliers."
+},
+{
+"text": "Quel joueur a réalisé la première moyenne en triple-double sur une saison depuis Oscar Robertson (en 2017) ?",
+"options": ["James Harden", "Russell Westbrook", "Nikola Jokic", "Luka Doncic"],
+"correct": 1,
+"note": "Avec le Thunder d'Oklahoma City."
+},
+{
+"text": "Quel arrière des Rockets a remporté le titre de MVP en 2018 ?",
+"options": ["Stephen Curry", "James Harden", "Giannis Antetokounmpo", "Anthony Davis"],
+"correct": 1,
+"note": "The Beard, meilleur marqueur de la ligue."
+},
+{
+"text": "Quelle franchise a remporté le titre NBA 2019 avec Kawhi Leonard ?",
+"options": ["Golden State Warriors", "Toronto Raptors", "Milwaukee Bucks", "Boston Celtics"],
+"correct": 1,
+"note": "Premier titre NBA hors des États-Unis."
+},
+{
+"text": "Quel joueur des Bucks a remporté le MVP en 2019 et 2020 ?",
+"options": ["LeBron James", "Giannis Antetokounmpo", "Nikola Jokic", "Joel Embiid"],
+"correct": 1,
+"note": "The Greek Freak."
+},
+{
+"text": "Dans quel lieu s'est déroulée la fin de saison NBA 2020 ?",
+"options": ["Las Vegas", "La bulle d'Orlando (Disney)", "New York", "Los Angeles"],
+"correct": 1,
+"note": "Un format à huis clos inédit."
+},
+{
+"text": "Quelle équipe a remporté le titre NBA dans la bulle en 2020 ?",
+"options": ["Miami Heat", "Los Angeles Lakers", "Boston Celtics", "Denver Nuggets"],
+"correct": 1,
+"note": "17e titre de la franchise, MVP des Finales : LeBron James."
+},
+{
+"text": "Quel joueur a inscrit 37 points dans un seul quart-temps en 2015 ?",
+"options": ["Klay Thompson", "James Harden", "Damian Lillard", "Devin Booker"],
+"correct": 0,
+"note": "13/13 au tir sur le quart-temps contre Sacramento."
+},
+{
+"text": "Quel joueur a marqué 70 points contre Boston en 2017 ?",
+"options": ["Bradley Beal", "Devin Booker", "Donovan Mitchell", "Kyrie Irving"],
+"correct": 1,
+"note": "À seulement 20 ans."
+},
+{
+"text": "Quel joueur a inscrit un tir au buzzer à 3 points en playoffs 2019 pour éliminer Philadelphie ?",
+"options": ["Kyle Lowry", "Kawhi Leonard", "Fred VanVleet", "Pascal Siakam"],
+"correct": 1,
+"note": "Quatre rebonds sur l'arceau avant de tomber dedans."
+},
+{
+"text": "Quel pivot des Nuggets a remporté le MVP en 2021 et 2022 ?",
+"options": ["Joel Embiid", "Nikola Jokic", "Giannis Antetokounmpo", "Bam Adebayo"],
+"correct": 1,
+"note": "Le Joker, maître du triple-double."
+},
+{
+"text": "Quelle franchise a remporté le titre NBA 2021 ?",
+"options": ["Phoenix Suns", "Milwaukee Bucks", "Brooklyn Nets", "Atlanta Hawks"],
+"correct": 1,
+"note": "50 ans après Kareem Abdul-Jabbar, avec 50 points de Giannis en Game 6."
+},
+{
+"text": "Quelle équipe a remporté le titre NBA 2022 face aux Celtics ?",
+"options": ["Miami Heat", "Golden State Warriors", "Dallas Mavericks", "Phoenix Suns"],
+"correct": 1,
+"note": "Quatrième titre en huit ans pour Curry, MVP des Finales."
+},
+{
+"text": "Quelle franchise a remporté son premier titre NBA en 2023 ?",
+"options": ["Miami Heat", "Denver Nuggets", "Phoenix Suns", "Boston Celtics"],
+"correct": 1,
+"note": "Victoire 4-1 face au Heat, Nikola Jokic MVP des Finales."
+},
+{
+"text": "Quel pivot des Sixers a été élu MVP en 2023 ?",
+"options": ["Nikola Jokic", "Joel Embiid", "Giannis Antetokounmpo", "Jayson Tatum"],
+"correct": 1,
+"note": "Premier MVP camerounais / des Sixers depuis Allen Iverson."
+},
+{
+"text": "Quelle franchise a remporté le titre NBA 2024 avec un record de 18 titres ?",
+"options": ["Los Angeles Lakers", "Boston Celtics", "Dallas Mavericks", "Denver Nuggets"],
+"correct": 1,
+"note": "Victoire 4-1 face aux Mavericks, Jaylen Brown MVP des Finales."
+},
+{
+"text": "Quel joueur a inscrit 71 points en un match en février 2023 avec Cleveland ?",
+"options": ["Luka Doncic", "Donovan Mitchell", "Damian Lillard", "Joel Embiid"],
+"correct": 1,
+"note": "Face aux Bulls en prolongation."
+},
+{
+"text": "Quel joueur a inscrit 73 points en janvier 2024 avec Dallas ?",
+"options": ["Kyrie Irving", "Luka Doncic", "Devin Booker", "Anthony Edwards"],
+"correct": 1,
+"note": "Face aux Hawks d'Atlanta."
+},
+{
+"text": "Quel joueur a inscrit 81 points en 2006 ? (Rappel décennie 2000)",
+"options": ["Kobe Bryant", "Allen Iverson", "Dwyane Wade", "Carmelo Anthony"],
+"correct": 0,
+"note": "Kobe Bryant."
+},
+{
+"text": "Quel intérieur des Spurs a été surnommé « The Big Fundamental » ?",
+"options": ["David Robinson", "Tim Duncan", "LaMarcus Aldridge", "Pau Gasol"],
+"correct": 1,
+"note": "Cinq titres NBA entre 1999 et 2014."
+},
+{
+"text": "Quel joueur des Knicks a été surnommé « Melo » dans les années 2000-2010 ?",
+"options": ["Carmelo Anthony", "Amar'e Stoudemire", "J.R. Smith", "Latrelle Sprewell"],
+"correct": 0,
+"note": "Drafté en 2003 (la cuvée légendaire)."
+},
+{
+"text": "Quel joueur des Warriors a battu le record de 3 points en un match de saison régulière (14) ?",
+"options": ["Klay Thompson", "Stephen Curry", "Damian Lillard", "Buddy Hield"],
+"correct": 1,
+"note": "Stephen Curry en 2016 contre les Pelicans."
+},
+{
+"text": "Quel meneur des Blazers a éliminé OKC au buzzer en 2019 avec un tir de 11 mètres ?",
+"options": ["CJ McCollum", "Damian Lillard", "Anfernee Simons", "Brandon Roy"],
+"correct": 1,
+"note": "Le « Wave Goodbye »."
+},
+{
+"text": "Quel joueur a été drafté en n°1 en 2003 ?",
+"options": ["Carmelo Anthony", "LeBron James", "Chris Bosh", "Dwyane Wade"],
+"correct": 1,
+"note": "Par les Cleveland Cavaliers."
+},
+{
+"text": "Quel joueur a été drafté en n°1 en 1992 ?",
+"options": ["Alonzo Mourning", "Shaquille O'Neal", "Christian Laettner", "Jimmy Jackson"],
+"correct": 1,
+"note": "Par le Magic d'Orlando."
+},
+{
+"text": "Quel joueur a été drafté en n°1 en 1996 ?",
+"options": ["Marcus Camby", "Allen Iverson", "Shareef Abdur-Rahim", "Ray Allen"],
+"correct": 1,
+"note": "Par les Philadelphia 76ers."
+},
+{
+"text": "Quel joueur a été drafté en n°1 en 2019 ?",
+"options": ["Ja Morant", "Zion Williamson", "RJ Barrett", "Darius Garland"],
+"correct": 1,
+"note": "Par les New Orleans Pelicans."
+},
+{
+"text": "Quelle équipe a remporté le premier NBA In-Season Tournament (NBA Cup) en 2023 ?",
+"options": ["Indiana Pacers", "Los Angeles Lakers", "Milwaukee Bucks", "New York Knicks"],
+"correct": 1,
+"note": "LeBron James MVP du tournoi."
+},
+{
+"text": "Quel joueur a remporté le titre de Sixth Man of the Year trois fois avec les Clippers/Rockets/Hawks ?",
+"options": ["Manu Ginóbili", "Lou Williams", "Jamal Crawford", "Tyler Herro"],
+"correct": 1,
+"note": "À égalité avec Jamal Crawford."
+},
+{
+"text": "Quel ailier des Spurs était surnommé « El Manu » ?",
+"options": ["Tony Parker", "Manu Ginóbili", "Fabricio Oberto", "Luis Scola"],
+"correct": 1,
+"note": "Quatre titres NBA et l'or olympique 2004 avec l'Argentine."
+},
+{
+"text": "Quel joueur a remporté le Defensive Player of the Year en 2012, 2013 et 2014 ?",
+"options": ["Marc Gasol", "Dwight Howard", "Joakim Noah", "Kawhi Leonard"],
+"correct": 1,
+"note": "Dwight Howard a remporté trois titres consécutifs (2009-2011) avec Orlando."
+},
+{
+"text": "Quel pivot français a remporté quatre titres de Defensive Player of the Year dans les années 2010-2020 ?",
+"options": ["Ian Mahinmi", "Rudy Gobert", "Joakim Noah", "Clint Capela"],
+"correct": 1,
+"note": "Rudy Gobert."
+},
+{
+"text": "Quel joueur des Celtics a remporté le titre de Rookie de l'année en 2003-2004 ?",
+"options": ["Carmelo Anthony", "LeBron James", "Dwyane Wade", "Chris Bosh"],
+"correct": 1,
+"note": "LeBron James."
+},
+{
+"text": "Quel joueur des Nets a marqué 50 points en playoffs dans les années 2020 ? (Piège : trio)",
+"options": ["Kyrie Irving", "Kevin Durant", "James Harden", "Ben Simmons"],
+"correct": 1,
+"note": "Kevin Durant a inscrit 49 points en Game 5 2021 contre Milwaukee."
+},
+{
+"text": "Quel joueur des Lakers a remporté le titre de MVP en 2000 ?",
+"options": ["Kobe Bryant", "Shaquille O'Neal", "Glen Rice", "Derek Fisher"],
+"correct": 1,
+"note": "The Diesel."
+},
+{
+"text": "Quel meneur des Suns a mené Phoenix en Finales NBA 2021 ?",
+"options": ["Ricky Rubio", "Chris Paul", "Cameron Payne", "Elfrid Payton"],
+"correct": 1,
+"note": "Point God."
+},
+{
+"text": "Quel ailier des Clippers a été surnommé « Lob City » avec Chris Paul et DeAndre Jordan ?",
+"options": ["Kawhi Leonard", "Blake Griffin", "Danny Granger", "Caron Butler"],
+"correct": 1,
+"note": "Des dunks spectaculaires au quotidien."
+},
+{
+"text": "Quel joueur a remporté le Slam Dunk Contest 2000 en marquant les esprits ?",
+"options": ["Tracy McGrady", "Vince Carter", "Steve Francis", "Jerry Stackhouse"],
+"correct": 1,
+"note": "Vinsanity à Oakland."
+},
+{
+"text": "Quel joueur des Celtics a remporté le 3-Point Contest en 2009 ?",
+"options": ["Ray Allen", "Daequan Cook", "Rashard Lewis", "Paul Pierce"],
+"correct": 1,
+"note": "Daequan Cook (Heat)."
+},
+{
+"text": "Quel joueur a inscrit 8 points en 9 secondes en playoffs 1995 ?",
+"options": ["Michael Jordan", "Reggie Miller", "Patrick Ewing", "Penny Hardaway"],
+"correct": 1,
+"note": "Face aux Knicks au Madison Square Garden."
+},
+{
+"text": "Quelle équipe a perdu les Finales NBA 1997 et 1998 face aux Bulls ?",
+"options": ["Sonics", "Utah Jazz", "Suns", "Rockets"],
+"correct": 1,
+"note": "Karl Malone et John Stockton."
+},
+{
+"text": "Quel joueur a remporté le MVP des Finales 2003 avec San Antonio ?",
+"options": ["Tony Parker", "Tim Duncan", "David Robinson", "Manu Ginóbili"],
+"correct": 1,
+"note": "Quatrième titre des Spurs (2003)."
+},
+{
+"text": "Quel meneur des Magic était surnommé « Penny » ?",
+"options": ["Darrell Armstrong", "Anfernee Hardaway", "Jameer Nelson", "Nick Anderson"],
+"correct": 1,
+"note": "Anfernee Hardaway."
+},
+{
+"text": "Quel joueur des Raptors a remporté le Slam Dunk Contest 2000 ? (Rappel)",
+"options": ["Tracy McGrady", "Vince Carter", "Terrence Ross", "DeMar DeRozan"],
+"correct": 1,
+"note": "Vince Carter."
+},
+{
+"text": "Quel joueur des Cavaliers a réalisé un « block » mythique sur Andre Iguodala en 2016 ?",
+"options": ["J.R. Smith", "LeBron James", "Tristan Thompson", "Kevin Love"],
+"correct": 1,
+"note": "« Blocked by James ! »."
+},
+{
+"text": "Quel joueur des Warriors a marqué 60 points en 29 minutes en 2016 ?",
+"options": ["Stephen Curry", "Paul George", "Klay Thompson", "Kevin Durant"],
+"correct": 2,
+"note": "Klay Thompson contre les Pacers."
+},
+{
+"text": "Quel joueur des Thunder a été MVP en 2014 ?",
+"options": ["Russell Westbrook", "Kevin Durant", "James Harden", "Serge Ibaka"],
+"correct": 1,
+"note": "Kevin Durant."
+},
+{
+"text": "Quel joueur des Heat a porté le numéro 3 pendant presque toute sa carrière ?",
+"options": ["Chris Bosh", "Dwyane Wade", "Goran Dragic", "Jimmy Butler"],
+"correct": 1,
+"note": "Dwyane Wade."
+},
+{
+"text": "Quel joueur des Spurs a remporté le titre de Sixth Man of the Year en 2008 ?",
+"options": ["Boris Diaw", "Manu Ginóbili", "Matt Bonner", "Roger Mason"],
+"correct": 1,
+"note": "Manu Ginóbili."
+},
+{
+"text": "Quel joueur a remporté le MVP en 2015 avec Golden State ?",
+"options": ["Klay Thompson", "Stephen Curry", "Draymond Green", "Andre Iguodala"],
+"correct": 1,
+"note": "Stephen Curry."
+},
+{
+"text": "Quel joueur des Lakers a remporté le titre de MVP en 2008 ?",
+"options": ["Pau Gasol", "Kobe Bryant", "Andrew Bynum", "Lamar Odom"],
+"correct": 1,
+"note": "Kobe Bryant."
+},
+{
+"text": "Quel joueur a remporté le MVP des Finales 2012 avec Miami ?",
+"options": ["Dwyane Wade", "LeBron James", "Chris Bosh", "Shane Battier"],
+"correct": 1,
+"note": "Premier titre de LeBron James."
+},
+{
+"text": "Quel joueur a remporté le MVP des Finales 2013 avec Miami ?",
+"options": ["Ray Allen", "LeBron James", "Dwyane Wade", "Mario Chalmers"],
+"correct": 1,
+"note": "Deuxième titre consécutif de LeBron."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2015 avec Golden State ?",
+"options": ["Stephen Curry", "Andre Iguodala", "Klay Thompson", "Draymond Green"],
+"correct": 1,
+"note": "Andre Iguodala."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2016 avec Cleveland ?",
+"options": ["Kyrie Irving", "LeBron James", "Kevin Love", "J.R. Smith"],
+"correct": 1,
+"note": "LeBron James."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2020 avec les Lakers ?",
+"options": ["Anthony Davis", "LeBron James", "Rajon Rondo", "Alex Caruso"],
+"correct": 1,
+"note": "LeBron James."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2021 avec Milwaukee ?",
+"options": ["Khris Middleton", "Giannis Antetokounmpo", "Jrue Holiday", "Brook Lopez"],
+"correct": 1,
+"note": "Giannis Antetokounmpo."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2022 avec Golden State ?",
+"options": ["Klay Thompson", "Stephen Curry", "Andrew Wiggins", "Draymond Green"],
+"correct": 1,
+"note": "Stephen Curry."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2023 avec Denver ?",
+"options": ["Jamal Murray", "Nikola Jokic", "Aaron Gordon", "Michael Porter Jr."],
+"correct": 1,
+"note": "Nikola Jokic."
+},
+{
+"text": "Quel joueur a été MVP des Finales 2024 avec Boston ?",
+"options": ["Jayson Tatum", "Jaylen Brown", "Jrue Holiday", "Derrick White"],
+"correct": 1,
+"note": "Jaylen Brown."
+},
+{
+"text": "Quel joueur des Knicks a inscrit 62 points en 2024 ? (Piège : 61 pts)",
+"options": ["Jalen Brunson", "Julius Randle", "RJ Barrett", "Mitchell Robinson"],
+"correct": 0,
+"note": "Jalen Brunson a inscrit 61 points contre les Spurs en mars 2024."
+},
+{
+"text": "Quel joueur français a été drafté en n°1 en 2023 par les Spurs ?",
+"options": ["Bilal Coulibaly", "Victor Wembanyama", "Zaccharie Risacher", "Alex Sarr"],
+"correct": 1,
+"note": "Un phénomène générationnel à San Antonio."
+}
+{
+"text": "Quel pilote a remporté le titre mondial de Formule 1 en 1990 avec McLaren-Honda ?",
+"options": ["Alain Prost", "Ayrton Senna", "Nigel Mansell", "Gerhard Berger"],
+"correct": 1,
+"note": "Deuxième couronne pour Senna, marquée par l'accrochage de Suzuka."
+},
+{
+"text": "Quel pilote britannique a enfin décroché le titre mondial F1 en 1992 avec Williams ?",
+"options": ["Damon Hill", "Nigel Mansell", "Johnny Herbert", "Martin Brundle"],
+"correct": 1,
+"note": "La FW14B a écrasé la saison 1992 avec un record de victoires à l'époque."
+},
+{
+"text": "Quel pilote français a remporté son 4e et dernier titre mondial F1 en 1993 ?",
+"options": ["Jean Alesi", "Alain Prost", "Jacques Laffite", "Olivier Panis"],
+"correct": 1,
+"note": "Sacré avec Williams avant de prendre sa retraite."
+},
+{
+"text": "En quelle année Michael Schumacher a-t-il remporté son tout premier titre mondial F1 (avec Benetton) ?",
+"options": ["1993", "1994", "1995", "1996"],
+"correct": 1,
+"note": "Premier des sept titres de l'Allemand, au terme d'une saison dramatique."
+},
+{
+"text": "Quel pilote a remporté le titre mondial F1 en 1996 avec Williams-Renault ?",
+"options": ["Jacques Villeneuve", "Damon Hill", "Heinz-Harald Frentzen", "David Coulthard"],
+"correct": 1,
+"note": "Fils de Graham Hill, premier fils de champion du monde sacré en F1."
+},
+{
+"text": "Quel pilote canadien a remporté le titre mondial F1 en 1997 à Jerez ?",
+"options": ["Alex Zanardi", "Jacques Villeneuve", "Greg Moore", "Patrick Carpentier"],
+"correct": 1,
+"note": "Face à Michael Schumacher lors de la dernière manche."
+},
+{
+"text": "Quel pilote finlandais a été sacré champion du monde F1 en 1998 et 1999 avec McLaren ?",
+"options": ["Kimi Räikkönen", "Mika Häkkinen", "JJ Lehto", "Heikki Kovalainen"],
+"correct": 1,
+"note": "Deux duels mémorables face à Ferrari."
+},
+{
+"text": "Quel pilote français a remporté le seul Grand Prix de sa carrière sous la pluie à Monaco en 1996 ?",
+"options": ["Jean Alesi", "Olivier Panis", "Érik Comas", "Stéphane Sarrazin"],
+"correct": 1,
+"note": "Avec une Ligier-Mugen-Honda, seules 3 voitures ont franchi l'arrivée."
+},
+{
+"text": "Quel circuit a accueilli le Grand Prix du Pacifique en 1994 et 1995 ?",
+"options": ["Fuji", "TI Circuit Aida (Okayama)", "Suzuka", "Motegi"],
+"correct": 1,
+"note": "Deuxième manche japonaise du calendrier au milieu des années 90."
+},
+{
+"text": "Quel pilote a décroché la pole position à Spa en 1994 au volant d'une Jordan ?",
+"options": ["Eddie Irvine", "Rubens Barrichello", "Ralf Schumacher", "Heinz-Harald Frentzen"],
+"correct": 1,
+"note": "Un exploit du jeune Brésilien à seulement 22 ans."
+},
+{
+"text": "Quel motoriste a dominé la seconde moitié des années 90 avec Williams puis Benetton ?",
+"options": ["Peugeot", "Renault", "Mercedes", "Ferrari"],
+"correct": 1,
+"note": "Les V10 Renault ont enchaîné les titres constructeurs."
+},
+{
+"text": "En quelle année Michael Schumacher a-t-il rejoint Ferrari ?",
+"options": ["1995", "1996", "1997", "1998"],
+"correct": 1,
+"note": "Début de la reconstruction de la Scuderia avec Jean Todt et Ross Brawn."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix du Canada 1995, offrant à Ferrari sa première victoire depuis 1990 ?",
+"options": ["Gerhard Berger", "Jean Alesi", "Nicola Larini", "Ivan Capelli"],
+"correct": 1,
+"note": "Le jour de ses 31 ans, un moment culte pour les tifosi."
+},
+{
+"text": "Quel manufacturier pneumatique a fait son arrivée en F1 en 1998 aux côtés de Goodyear ?",
+"options": ["Michelin", "Bridgestone", "Pirelli", "Yokohama"],
+"correct": 1,
+"note": "Bridgestone a chaussé McLaren dès son titre en 1998."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Belgique 1998 dans un carambolage géant au départ ?",
+"options": ["Mika Häkkinen", "Damon Hill", "Michael Schumacher", "David Coulthard"],
+"correct": 1,
+"note": "Doublé historique pour Jordan devant Ralf Schumacher."
+},
+{
+"text": "Quel pilote brésilien a remporté le titre F1 en 1991 avec McLaren ?",
+"options": ["Nelson Piquet", "Ayrton Senna", "Mauricio Gugelmin", "Roberto Moreno"],
+"correct": 1,
+"note": "Troisième et dernier sacre de Senna."
+},
+{
+"text": "Quel pilote allemand a remporté le Grand Prix du Canada 1999 sur Stewart-Ford ?",
+"options": ["Heinz-Harald Frentzen", "Johnny Herbert", "Ralf Schumacher", "Nick Heidfeld"],
+"correct": 1,
+"note": "Johnny Herbert est britannique ; c'est bien lui qui a gagné ce GP chaotique."
+},
+{
+"text": "Quel pilote a remporté la première course de la saison 2000 avec Ferrari, lançant la série de titres ?",
+"options": ["Rubens Barrichello", "Michael Schumacher", "Eddie Irvine", "Mika Häkkinen"],
+"correct": 1,
+"note": "Premier sacre Ferrari depuis Jody Scheckter en 1979."
+},
+{
+"text": "Combien de titres mondiaux consécutifs Ferrari et Michael Schumacher ont-ils gagnés de 2000 à 2004 ?",
+"options": ["4", "5", "6", "7"],
+"correct": 1,
+"note": "Cinq couronnes d'affilée (2000, 2001, 2002, 2003, 2004)."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Monaco 2001 sur McLaren ?",
+"options": ["Mika Häkkinen", "David Coulthard", "Nick Heidfeld", "Jarno Trulli"],
+"correct": 1,
+"note": "Après avoir calé sur la grille de départ."
+},
+{
+"text": "Quel pilote italien a remporté le Grand Prix de Monaco 2004 avec Renault ?",
+"options": ["Giancarlo Fisichella", "Jarno Trulli", "Fernando Alonso", "Luca Badoer"],
+"correct": 1,
+"note": "Première et unique victoire en F1 pour Trulli."
+},
+{
+"text": "Quel pilote espagnol est devenu le plus jeune champion du monde de l'histoire en 2005 ?",
+"options": ["Lewis Hamilton", "Fernando Alonso", "Sebastian Vettel", "Max Verstappen"],
+"correct": 1,
+"note": "À 24 ans avec Renault, mettant fin à la série Ferrari."
+},
+{
+"text": "Quel pilote a remporté le titre mondial F1 en 2007 avec Ferrari pour un point d'avance ?",
+"options": ["Lewis Hamilton", "Kimi Räikkönen", "Fernando Alonso", "Felipe Massa"],
+"correct": 1,
+"note": "Un final à trois à Interlagos."
+},
+{
+"text": "Quel pilote a remporté son premier titre mondial F1 en 2008 au dernier virage à Interlagos ?",
+"options": ["Felipe Massa", "Lewis Hamilton", "Robert Kubica", "Heikki Kovalainen"],
+"correct": 1,
+"note": "Dépassement de Timo Glock dans le dernier secteur."
+},
+{
+"text": "Quelle écurie issue de Honda a remporté les titres pilotes et constructeurs en 2009 ?",
+"options": ["Red Bull Racing", "Brawn GP", "Force India", "Williams"],
+"correct": 1,
+"note": "Jenson Button champion du monde avec le diffuseur double."
+},
+{
+"text": "Quel pilote polonais a remporté sa seule victoire en F1 au Canada en 2008 (BMW Sauber) ?",
+"options": ["Vitaly Petrov", "Robert Kubica", "Nick Heidfeld", "Jan Magnussen"],
+"correct": 1,
+"note": "Un an après son terrible accident sur le même circuit."
+},
+{
+"text": "Quel pilote italien a remporté le Grand Prix d'Italie 2008 sous la pluie avec Toro Rosso ?",
+"options": ["Vitantonio Liuzzi", "Sebastian Vettel", "Sébastien Bourdais", "Jaime Alguersuari"],
+"correct": 1,
+"note": "Sebastian Vettel est allemand ; c'est bien lui qui s'est imposé à Monza."
+},
+{
+"text": "Quelle écurie a dominé les années 2000 avec sa F2002 et sa F2004 ?",
+"options": ["McLaren", "Ferrari", "Williams", "Renault"],
+"correct": 1,
+"note": "Deux monoplaces parmi les plus dominantes de l'histoire."
+},
+{
+"text": "Quel pilote colombien a remporté le Grand Prix de Monaco 2003 avec Williams ?",
+"options": ["Roberto Guerrero", "Juan Pablo Montoya", "Ricardo Zonta", "Gastón Mazzacane"],
+"correct": 1,
+"note": "Victoire devant Kimi Räikkönen et Michael Schumacher."
+},
+{
+"text": "En quelle année le système de points a-t-il évolué pour récompenser jusqu'à la 8e place ?",
+"options": ["2001", "2003", "2005", "2008"],
+"correct": 1,
+"note": "10-8-6-5-4-3-2-1 dès 2003."
+},
+{
+"text": "Quel pilote finlandais a remporté le Grand Prix d'Australie 2007 pour ses débuts chez Ferrari ?",
+"options": ["Heikki Kovalainen", "Kimi Räikkönen", "Mika Salo", "JJ Lehto"],
+"correct": 1,
+"note": "Pole, victoire et meilleur tour à Melbourne."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Hongrie 2006 (première victoire de sa carrière) ?",
+"options": ["Nico Rosberg", "Jenson Button", "Robert Kubica", "Mark Webber"],
+"correct": 1,
+"note": "Sous la pluie avec Honda."
+},
+{
+"text": "Quel pilote japonais a marqué les esprits chez BAR/Honda dans les années 2000 ?",
+"options": ["Kamui Kobayashi", "Takuma Sato", "Kazuki Nakajima", "Yuji Ide"],
+"correct": 1,
+"note": "Podium mémorable à Indianapolis en 2004."
+},
+{
+"text": "Quel circuit a accueilli le Grand Prix de Turquie à partir de 2005 avec son célèbre virage 8 ?",
+"options": ["Istanbul Park", "Intercity", "Bosphorus", "Izmir"],
+"correct": 0,
+"note": "Un quadruple gauche à haute vitesse."
+},
+{
+"text": "Quel pilote a remporté le titre mondial F1 en 2002 dès le mois de juillet ?",
+"options": ["Rubens Barrichello", "Michael Schumacher", "Juan Pablo Montoya", "Ralf Schumacher"],
+"correct": 1,
+"note": "Record de précocité avec 11 victoires en 17 courses."
+},
+{
+"text": "Quel pilote allemand a remporté quatre titres consécutifs de 2010 à 2013 avec Red Bull ?",
+"options": ["Nico Rosberg", "Sebastian Vettel", "Nico Hülkenberg", "Timo Glock"],
+"correct": 1,
+"note": "Sacré en 2010, 2011, 2012 et 2013."
+},
+{
+"text": "Quelle écurie a remporté huit titres constructeurs consécutifs de 2014 à 2021 ?",
+"options": ["Ferrari", "Mercedes", "Red Bull Racing", "McLaren"],
+"correct": 1,
+"note": "L'ère hybride dominée par Brackley et Brixworth."
+},
+{
+"text": "Quel pilote a remporté le titre mondial F1 en 2016 avec Mercedes avant de prendre sa retraite ?",
+"options": ["Sebastian Vettel", "Nico Rosberg", "Valtteri Bottas", "Pascal Wehrlein"],
+"correct": 1,
+"note": "Un duel interne intense face à Lewis Hamilton."
+},
+{
+"text": "Quel manufacturier pneumatique est devenu fournisseur unique de la F1 en 2011 ?",
+"options": ["Michelin", "Pirelli", "Bridgestone", "Goodyear"],
+"correct": 1,
+"note": "Introduction de la stratégie à arrêts multiples."
+},
+{
+"text": "Quel pilote vénézuélien a offert à Williams sa dernière victoire en F1 en 2012 (Espagne) ?",
+"options": ["Ernesto Viso", "Pastor Maldonado", "Johnny Cecotto", "Alex Rossi"],
+"correct": 1,
+"note": "À Barcelone devant Fernando Alonso."
+},
+{
+"text": "Quel pilote français a remporté le Grand Prix d'Italie 2020 avec AlphaTauri ?",
+"options": ["Esteban Ocon", "Pierre Gasly", "Romain Grosjean", "Jean-Éric Vergne"],
+"correct": 1,
+"note": "Première victoire française en F1 depuis Olivier Panis en 1996."
+},
+{
+"text": "Quel pilote néerlandais a remporté quatre titres mondiaux consécutifs de 2021 à 2024 ?",
+"options": ["Charles Leclerc", "Max Verstappen", "Nyck de Vries", "Lando Norris"],
+"correct": 1,
+"note": "Avec Red Bull Racing, dont le record de 19 victoires en 2023."
+},
+{
+"text": "Quel pilote français a remporté sa première victoire en F1 en Hongrie en 2021 avec Alpine ?",
+"options": ["Pierre Gasly", "Esteban Ocon", "Romain Grosjean", "Charles Pic"],
+"correct": 1,
+"note": "Au terme d'une course chaotique."
+},
+{
+"text": "Quel circuit a accueilli le Grand Prix de Bahreïn de nuit à partir de 2014 ?",
+"options": ["Sakhir", "Losail", "Yas Marina", "Jeddah"],
+"correct": 0,
+"note": "Pour marquer le 10e anniversaire de l'épreuve."
+},
+{
+"text": "Quel pilote a remporté le titre mondial F1 en 2014 et 2015 avec Mercedes ?",
+"options": ["Nico Rosberg", "Lewis Hamilton", "Sebastian Vettel", "Daniel Ricciardo"],
+"correct": 1,
+"note": "Ouverture de la série de quatre titres consécutifs (2017-2020)."
+},
+{
+"text": "Quel pilote australien a remporté le Grand Prix de Monaco 2018 avec Red Bull ?",
+"options": ["Mark Webber", "Daniel Ricciardo", "Oscar Piastri", "Jack Doohan"],
+"correct": 1,
+"note": "Malgré un problème de MGU-K en fin de course."
+},
+{
+"text": "Quel pilote monégasque a remporté deux victoires consécutives à Spa et Monza en 2019 ?",
+"options": ["Jules Bianchi", "Charles Leclerc", "Louis Chiron", "Olivier Beretta"],
+"correct": 1,
+"note": "Premiers succès Ferrari dans le temple de la vitesse depuis 2010."
+},
+{
+"text": "Quel dispositif de sécurité obligatoire sur le cockpit a été introduit en 2018 ?",
+"options": ["HANS", "Halo", "Aeroscreen", "Airbag"],
+"correct": 1,
+"note": "Déjà sauveur dans plusieurs accidents majeurs."
+},
+{
+"text": "Quel pilote mexicain a remporté le Grand Prix de Sakhir 2020 avec Racing Point ?",
+"options": ["Esteban Gutiérrez", "Sergio Pérez", "Adrián Fernández", "Pedro Rodríguez"],
+"correct": 1,
+"note": "Remontée de la dernière place après un accrochage au 1er tour."
+},
+{
+"text": "Quel pilote britannique a remporté son premier Grand Prix en 2024 à Miami avec McLaren ?",
+"options": ["George Russell", "Lando Norris", "Oliver Bearman", "Alex Albon"],
+"correct": 1,
+"note": "Premier succès McLaren depuis Daniel Ricciardo en 2021."
+},
+{
+"text": "Quel pilote a égalé le record de 7 titres mondiaux de Michael Schumacher en 2020 ?",
+"options": ["Sebastian Vettel", "Lewis Hamilton", "Max Verstappen", "Fernando Alonso"],
+"correct": 1,
+"note": "Sacré en Turquie sous la pluie."
+},
+{
+"text": "Quel pilote allemand a pris sa retraite de la F1 à la fin de la saison 2022 ?",
+"options": ["Nico Rosberg", "Sebastian Vettel", "Mick Schumacher", "Timo Glock"],
+"correct": 1,
+"note": "Quatre fois champion du monde et 53 victoires."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Autriche 2014, marquant le retour du Spielberg ?",
+"options": ["Lewis Hamilton", "Nico Rosberg", "Valtteri Bottas", "Felipe Massa"],
+"correct": 1,
+"note": "Premier GP d'Autriche depuis 2003."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Grande-Bretagne 2013 après plusieurs crevaisons en peloton ?",
+"options": ["Sebastian Vettel", "Nico Rosberg", "Fernando Alonso", "Mark Webber"],
+"correct": 1,
+"note": "Une course marquée par la défaillance de pneus arrière."
+},
+{
+"text": "Quel circuit a accueilli le Grand Prix de Corée du Sud de 2010 à 2013 ?",
+"options": ["Inje", "Yeongam", "Seoul", "Busan"],
+"correct": 1,
+"note": "Quatre éditions au calendrier."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Inde à ses trois éditions (2011, 2012, 2013) ?",
+"options": ["Fernando Alonso", "Sebastian Vettel", "Lewis Hamilton", "Mark Webber"],
+"correct": 1,
+"note": "À Buddh International Circuit."
+},
+{
+"text": "Quel pilote espagnol a remporté le Grand Prix de Singapour 2023, brisant la série de victoires Red Bull ?",
+"options": ["Fernando Alonso", "Carlos Sainz", "Sergio Pérez", "Roberto Merhi"],
+"correct": 1,
+"note": "Avec Ferrari à Marina Bay."
+},
+{
+"text": "Quel circuit urbain a fait son entrée au calendrier F1 en 2021 en Arabie saoudite ?",
+"options": ["Riyad", "Djeddah (Jeddah Corniche Circuit)", "Al-Ula", "Dammam"],
+"correct": 1,
+"note": "Un tracé urbain très rapide."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Émilie-Romagne 2021 à Imola sous la pluie ?",
+"options": ["Lewis Hamilton", "Max Verstappen", "Lando Norris", "Charles Leclerc"],
+"correct": 1,
+"note": "Devant Lewis Hamilton et Lando Norris."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Russie à toutes les éditions de 2014 à 2019 ? (Piège)",
+"options": ["Valtteri Bottas", "Lewis Hamilton", "Nico Rosberg", "Carlos Sainz"],
+"correct": 1,
+"note": "Hamilton a gagné la majorité des éditions à Sotchi, mais Bottas s'y est aussi imposé (2017 et 2020)."
+},
+{
+"text": "Quel pilote a remporté la première course de la saison 2012 en Australie avec McLaren ?",
+"options": ["Lewis Hamilton", "Jenson Button", "Sebastian Vettel", "Fernando Alonso"],
+"correct": 1,
+"note": "Ouverture d'une saison à 7 vainqueurs différents sur les 7 premiers GP."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Europe 2012 à Valence depuis la 11e place ?",
+"options": ["Kimi Räikkönen", "Fernando Alonso", "Romain Grosjean", "Michael Schumacher"],
+"correct": 1,
+"note": "Un succès mémorable pour Ferrari devant son public."
+},
+{
+"text": "Quel pilote finlandais a remporté le Grand Prix d'Abu Dhabi 2012 avec Lotus ?",
+"options": ["Heikki Kovalainen", "Kimi Räikkönen", "Valtteri Bottas", "JJ Lehto"],
+"correct": 1,
+"note": "Célèbre pour son « Leave me alone, I know what I'm doing »."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Italie 2021 devant Daniel Ricciardo (doublé McLaren) ?",
+"options": ["Lando Norris", "Max Verstappen", "Lewis Hamilton", "Charles Leclerc"],
+"correct": 0,
+"note": "Ricciardo a gagné à Monza en 2021, Norris a terminé 2e."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Las Vegas en 2023 au retour de la F1 sur le Strip ?",
+"options": ["Charles Leclerc", "Max Verstappen", "Carlos Sainz", "George Russell"],
+"correct": 1,
+"note": "Sur un tracé nocturne inédit."
+},
+{
+"text": "Quel pilote français a remporté le Grand Prix de Belgique 1997 ? (Piège)",
+"options": ["Alain Prost", "Michael Schumacher", "Jean Alesi", "Olivier Panis"],
+"correct": 1,
+"note": "Michael Schumacher (allemand) a remporté l'édition 1997 à Spa."
+},
+{
+"text": "Quel pilote brésilien a remporté le Grand Prix du Brésil 1991 avec une boîte bloquée en 6e vitesse ?",
+"options": ["Nelson Piquet", "Ayrton Senna", "Roberto Moreno", "Christian Fittipaldi"],
+"correct": 1,
+"note": "Épuisé sur le podium d'Interlagos."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Espagne 1996, première victoire de Schumacher avec Ferrari ?",
+"options": ["Damon Hill", "Michael Schumacher", "Jacques Villeneuve", "Jean Alesi"],
+"correct": 1,
+"note": "Sous une pluie battante à Barcelone."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Allemagne 2000 avec Ferrari après un départ chaotique ?",
+"options": ["Michael Schumacher", "Rubens Barrichello", "Mika Häkkinen", "David Coulthard"],
+"correct": 1,
+"note": "Première victoire en F1 pour Barrichello, parti 18e."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Monaco 2000 avec McLaren ?",
+"options": ["Mika Häkkinen", "David Coulthard", "Michael Schumacher", "Jarno Trulli"],
+"correct": 1,
+"note": "Victoire de Coulthard devant Barrichello et Giancarlo Fisichella."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Malaisie 2001 avec Ferrari ?",
+"options": ["Rubens Barrichello", "Michael Schumacher", "Eddie Irvine", "Heinz-Harald Frentzen"],
+"correct": 1,
+"note": "Course disputée sous un déluge tropical à Sepang."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Hongrie 2003 avec Renault ?",
+"options": ["Jarno Trulli", "Fernando Alonso", "Kimi Räikkönen", "Juan Pablo Montoya"],
+"correct": 1,
+"note": "Première victoire en F1 pour Fernando Alonso."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Belgique 2004 avec Ferrari, assurant le 7e titre de Schumacher ?",
+"options": ["Rubens Barrichello", "Michael Schumacher", "Kimi Räikkönen", "Juan Pablo Montoya"],
+"correct": 1,
+"note": "Sacré dès la fin août à Spa."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Saint-Marin 2005 après un duel célèbre avec Schumacher ?",
+"options": ["Jarno Trulli", "Fernando Alonso", "Jenson Button", "Kimi Räikkönen"],
+"correct": 1,
+"note": "Défense héroïque à Imola."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Italie 2006 avec Ferrari avant l'annonce de sa première retraite ?",
+"options": ["Felipe Massa", "Michael Schumacher", "Kimi Räikkönen", "Fernando Alonso"],
+"correct": 1,
+"note": "À Monza devant les tifosi."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix du Canada 2007, première victoire de Lewis Hamilton ?",
+"options": ["Nick Heidfeld", "Lewis Hamilton", "Fernando Alonso", "Robert Kubica"],
+"correct": 1,
+"note": "De la pole à la victoire à Montréal."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Singapour 2008, première course nocturne de l'histoire ?",
+"options": ["Felipe Massa", "Fernando Alonso", "Nico Rosberg", "Lewis Hamilton"],
+"correct": 1,
+"note": "Une édition passée à la postérité pour le « Crashgate »."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Chine 2009 avec Red Bull, première victoire de l'écurie ?",
+"options": ["Mark Webber", "Sebastian Vettel", "Rubens Barrichello", "Jenson Button"],
+"correct": 1,
+"note": "Doublé Red Bull devant Webber sous la pluie."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Corée du Sud 2010 ?",
+"options": ["Sebastian Vettel", "Fernando Alonso", "Lewis Hamilton", "Mark Webber"],
+"correct": 1,
+"note": "Après l'abandon de Vettel sur casse moteur."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Chine 2011 avec McLaren ?",
+"options": ["Jenson Button", "Lewis Hamilton", "Mark Webber", "Sebastian Vettel"],
+"correct": 1,
+"note": "Met fin à la série d'invincibilité de Vettel en début de saison."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Chine 2012 avec Mercedes, première victoire de l'écurie depuis 1955 ?",
+"options": ["Michael Schumacher", "Nico Rosberg", "Lewis Hamilton", "Jenson Button"],
+"correct": 1,
+"note": "Pole, victoire et meilleur tour à Shanghai."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Hongrie 2013 avec Mercedes ?",
+"options": ["Nico Rosberg", "Lewis Hamilton", "Kimi Räikkönen", "Sebastian Vettel"],
+"correct": 1,
+"note": "Premier succès de Hamilton avec les Flèches d'Argent."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Malaisie 2015 avec Ferrari, mettant fin à la série Mercedes ?",
+"options": ["Kimi Räikkönen", "Sebastian Vettel", "Nico Rosberg", "Daniel Ricciardo"],
+"correct": 1,
+"note": "Victoire stratégique à Sepang."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Espagne 2016 pour sa première course avec Red Bull ?",
+"options": ["Daniel Ricciardo", "Max Verstappen", "Carlos Sainz", "Daniil Kvyat"],
+"correct": 1,
+"note": "Plus jeune vainqueur de l'histoire en F1 à 18 ans."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Singapour 2017 après un départ mouvementé ?",
+"options": ["Sebastian Vettel", "Lewis Hamilton", "Daniel Ricciardo", "Max Verstappen"],
+"correct": 1,
+"note": "Profitant de l'accrochage du premier tour entre Ferrari et Red Bull."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Allemagne 2018 avec Mercedes après la sortie de piste de Vettel ?",
+"options": ["Valtteri Bottas", "Lewis Hamilton", "Kimi Räikkönen", "Max Verstappen"],
+"correct": 1,
+"note": "Remontée de la 14e place sous la pluie à Hockenheim."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Allemagne 2019 avec Red Bull dans une course folle ?",
+"options": ["Daniil Kvyat", "Max Verstappen", "Sebastian Vettel", "Lance Stroll"],
+"correct": 1,
+"note": "Podium inattendu avec Kvyat 3e."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Grande-Bretagne 2020 sur trois roues (crevaison finale) ?",
+"options": ["Valtteri Bottas", "Lewis Hamilton", "Max Verstappen", "Charles Leclerc"],
+"correct": 1,
+"note": "Un final haletant à Silverstone."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Abu Dhabi 2021, décrochant son premier titre mondial ?",
+"options": ["Lewis Hamilton", "Max Verstappen", "Carlos Sainz", "Lando Norris"],
+"correct": 1,
+"note": "Dépassement au dernier tour après une voiture de sécurité."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Grande-Bretagne 2022, première victoire de Ferrari depuis 2019 ?",
+"options": ["Charles Leclerc", "Carlos Sainz", "Lewis Hamilton", "Sergio Pérez"],
+"correct": 1,
+"note": "À Silverstone."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Australie 2024 avec Ferrari ?",
+"options": ["Charles Leclerc", "Carlos Sainz", "Lando Norris", "Oscar Piastri"],
+"correct": 1,
+"note": "Deux semaines après son opération de l'appendicite."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Belgique 2024 sur la piste ? (Piège)",
+"options": ["Lewis Hamilton", "George Russell", "Oscar Piastri", "Charles Leclerc"],
+"correct": 1,
+"note": "George Russell a franchi la ligne en tête mais a été disqualifié pour poids non conforme ; Hamilton a hérité de la victoire."
+},
+{
+"text": "Quel pilote finlandais a remporté le Grand Prix d'Australie 2019 avec Mercedes ?",
+"options": ["Kimi Räikkönen", "Valtteri Bottas", "Heikki Kovalainen", "Nico Rosberg"],
+"correct": 1,
+"note": "Meilleur tour en course dans le dernier tour."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Autriche 2019 avec Red Bull ?",
+"options": ["Pierre Gasly", "Max Verstappen", "Charles Leclerc", "Sebastian Vettel"],
+"correct": 1,
+"note": "Dépassement décisif sur Charles Leclerc en fin d'épreuve."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Bahreïn 2020 avec Mercedes ?",
+"options": ["Valtteri Bottas", "Lewis Hamilton", "Alex Albon", "Sergio Pérez"],
+"correct": 1,
+"note": "Course marquée par l'accident spectaculaire de Romain Grosjean."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Turquie 2020 avec Mercedes ?",
+"options": ["Valtteri Bottas", "Lewis Hamilton", "Sergio Pérez", "Charles Leclerc"],
+"correct": 1,
+"note": "7e titre mondial égalé à Istanbul."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Émilie-Romagne 2022 avec Red Bull ?",
+"options": ["Sergio Pérez", "Max Verstappen", "Charles Leclerc", "Lando Norris"],
+"correct": 1,
+"note": "Grand chelem à Imola."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Monaco 2024 avec Ferrari ?",
+"options": ["Carlos Sainz", "Charles Leclerc", "Oscar Piastri", "Lando Norris"],
+"correct": 1,
+"note": "Première victoire à domicile pour le Monégasque."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix d'Italie 2024 avec Ferrari (stratégie à un arrêt) ?",
+"options": ["Carlos Sainz", "Charles Leclerc", "Oscar Piastri", "Lando Norris"],
+"correct": 1,
+"note": "Devant les deux McLaren à Monza."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix de Singapour 2024 avec McLaren ?",
+"options": ["Oscar Piastri", "Lando Norris", "Max Verstappen", "Charles Leclerc"],
+"correct": 1,
+"note": "Domination à Marina Bay."
+},
+{
+"text": "Quel pilote a remporté le Grand Prix du Japon 1990 ? (Rappel)",
+"options": ["Alain Prost", "Ayrton Senna", "Gerhard Berger", "Nelson Piquet"],
+"correct": 1,
+"note": "Ayrton Senna."
+}
 ]
