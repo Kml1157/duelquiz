@@ -70,5 +70,4056 @@
 "options": ["Enterprise", "Faucon Millenium", "X-Wing", "Nostromo"],
 "correct": 1,
 "note": "Il a fait le raid de Kessel en moins de 12 parsecs !"
+},
+{
+"text": "Dans « Game of Thrones », quelle est la devise de la maison Stark ?",
+"options": ["Le feu et le sang", "L’hiver vient", "Entends-moi rugir", "Nous ne semons pas"],
+"correct": 1,
+"note": "Winter is coming."
+},
+{
+"text": "Quel film de 1997 de James Cameron détient longtemps le record du plus gros succès au box-office ?",
+"options": ["Avatar", "Titanic", "Terminator 2", "Aliens"],
+"correct": 1,
+"note": "Avec Leonardo DiCaprio et Kate Winslet."
+},
+{
+"text": "Dans « Friends », comment s’appelle le café où se retrouvent les six amis ?",
+"options": ["MacLaren’s", "Central Perk", "Luke’s Diner", "Monk’s"],
+"correct": 1,
+"note": "Avec le célèbre canapé orange."
+},
+{
+"text": "Qui joue Tony Stark / Iron Man dans l’univers Marvel ?",
+"options": ["Chris Evans", "Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo"],
+"correct": 1,
+"note": "Il lance le MCU en 2008."
+},
+{
+"text": "Dans « Le Seigneur des Anneaux », comment s’appelle le magicien gris ?",
+"options": ["Saroumane", "Gandalf", "Radagast", "Dumbledore"],
+"correct": 1,
+"note": "Vous ne passerez pas !"
+},
+{
+"text": "Quel film d’animation Pixar raconte l’histoire d’un rat qui rêve de devenir chef cuisinier à Paris ?",
+"options": ["Ratatouille", "Là-haut", "Wall-E", "Vice-Versa"],
+"correct": 0,
+"note": "Rémy, inspiré par le chef Gusteau."
+},
+{
+"text": "Dans « The Office » (US), qui est le directeur régional de Dunder Mifflin à Scranton ?",
+"options": ["Dwight Schrute", "Michael Scott", "Jim Halpert", "Andy Bernard"],
+"correct": 1,
+"note": "Interprété par Steve Carell."
+},
+{
+"text": "Quel réalisateur français a signé « Le Fabuleux Destin d’Amélie Poulain » ?",
+"options": ["Luc Besson", "Jean-Pierre Jeunet", "Michel Gondry", "Cédric Klapisch"],
+"correct": 1,
+"note": "Avec Audrey Tautou à Montmartre."
+},
+{
+"text": "Dans « Harry Potter », quel est le prénom du meilleur ami roux de Harry ?",
+"options": ["Neville", "Ron", "Fred", "Drago"],
+"correct": 1,
+"note": "Ron Weasley."
+},
+{
+"text": "Quelle série suit les aventures d’un avocat véreux nommé Jimmy McGill ?",
+"options": ["Suits", "Better Call Saul", "Boston Justice", "How to Get Away with Murder"],
+"correct": 1,
+"note": "Le préquel acclamé de Breaking Bad."
+},
+{
+"text": "Quel film de 1994 met en scène John Travolta et Samuel L. Jackson en tueurs à gages ?",
+"options": ["Reservoir Dogs", "Pulp Fiction", "Jackie Brown", "Kill Bill"],
+"correct": 1,
+"note": "Réalisé par Quentin Tarantino."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le nom du chef de la famille Shelby ?",
+"options": ["Arthur", "Tommy", "John", "Finn"],
+"correct": 1,
+"note": "Interprété par Cillian Murphy."
+},
+{
+"text": "Quel film de science-fiction de Denis Villeneuve adapte le roman de Frank Herbert ?",
+"options": ["Blade Runner 2049", "Dune", "Premier Contact", "Interstellar"],
+"correct": 1,
+"note": "Sur la planète désertique Arrakis."
+},
+{
+"text": "Dans « Shrek », quel animal accompagne l’ogre vert dans toutes ses aventures ?",
+"options": ["Un cheval", "Un âne", "Un chat", "Un chien"],
+"correct": 1,
+"note": "L’Âne, doublé par Eddie Murphy en VO."
+},
+{
+"text": "Quel acteur incarne le Joker dans « The Dark Knight » (2008) ?",
+"options": ["Jack Nicholson", "Heath Ledger", "Joaquin Phoenix", "Jared Leto"],
+"correct": 1,
+"note": "Récompensé par un Oscar posthume."
+},
+{
+"text": "Dans « Narcos », quel narcotrafiquant colombien est traqué dans les deux premières saisons ?",
+"options": ["El Chapo", "Pablo Escobar", "Felix Gallardo", "Amado Carrillo"],
+"correct": 1,
+"note": "À Medellín."
+},
+{
+"text": "Quel film français de 2002 met en scène Astérix et Obélix en Égypte ?",
+"options": ["Astérix contre César", "Mission Cléopâtre", "Les Douze Travaux", "Aux Jeux olympiques"],
+"correct": 1,
+"note": "Réalisé par Alain Chabat."
+},
+{
+"text": "Dans « Squid Game », combien de joueurs participent au début de la première saison ?",
+"options": ["100", "456", "256", "500"],
+"correct": 1,
+"note": "Le numéro 456 est Seong Gi-hun."
+},
+{
+"text": "Quel réalisateur a créé la trilogie « Le Parrain » ?",
+"options": ["Martin Scorsese", "Francis Ford Coppola", "Brian De Palma", "Stanley Kubrick"],
+"correct": 1,
+"note": "Avec Marlon Brando et Al Pacino."
+},
+{
+"text": "Dans « Toy Story », comment s’appelle le cow-boy en peluche ?",
+"options": ["Buzz", "Woody", "Rex", "Andy"],
+"correct": 1,
+"note": "Il y a un serpent dans ma botte !"
+},
+{
+"text": "Quelle série française raconte l’histoire d’un gentleman cambrioleur incarné par Omar Sy ?",
+"options": ["Engrenages", "Lupin", "Dix pour cent", "Le Bureau des légendes"],
+"correct": 1,
+"note": "Assane Diop, inspiré par Arsène Lupin."
+},
+{
+"text": "Dans « Retour vers le futur », quelle marque de voiture est transformée en machine à voyager dans le temps ?",
+"options": ["Ferrari", "DeLorean", "Porsche", "Chevrolet"],
+"correct": 1,
+"note": "À 88 miles à l’heure !"
+},
+{
+"text": "Quel film d’animation de Disney se passe à La Nouvelle-Orléans avec une princesse transformée en grenouille ?",
+"options": ["Raiponce", "La Princesse et la Grenouille", "Vaiana", "Rebelle"],
+"correct": 1,
+"note": "Tiana et le prince Naveen."
+},
+{
+"text": "Dans « The Walking Dead », quel est le nom de la batte de baseball de Negan ?",
+"options": ["Barbara", "Lucille", "Brenda", "Maggie"],
+"correct": 1,
+"note": "Entourée de fil barbelé."
+},
+{
+"text": "Quel acteur joue Forrest Gump ?",
+"options": ["Tom Hanks", "Robin Williams", "Kevin Costner", "Harrison Ford"],
+"correct": 0,
+"note": "Oscar du meilleur acteur en 1995."
+},
+{
+"text": "Dans « Les Simpson », comment s’appelle le bar tenu par Moe ?",
+"options": ["Moe’s Tavern", "Duff Bar", "Krusty Burger", "Springfield Pub"],
+"correct": 0,
+"note": "La taverne de Moe."
+},
+{
+"text": "Quel film de 1999 de M. Night Shyamalan a un twist légendaire avec un enfant qui voit des morts ?",
+"options": ["Incassable", "Sixième Sens", "Signes", "Le Village"],
+"correct": 1,
+"note": "Avec Bruce Willis et Haley Joel Osment."
+},
+{
+"text": "Dans « Vikings », comment s’appelle le héros principal au début de la série ?",
+"options": ["Bjorn", "Ragnar Lothbrok", "Ivar", "Floki"],
+"correct": 1,
+"note": "Interprété par Travis Fimmel."
+},
+{
+"text": "Quel studio japonais a produit « Le Voyage de Chihiro » et « Mon voisin Totoro » ?",
+"options": ["Toei Animation", "Studio Ghibli", "Madhouse", "Mappa"],
+"correct": 1,
+"note": "Fondé par Hayao Miyazaki et Isao Takahata."
+},
+{
+"text": "Dans « Kaamelott », quel est le nom du roi de Bretagne ?",
+"options": ["Lancelot", "Arthur", "Léodagan", "Perceval"],
+"correct": 1,
+"note": "Interprété et créé par Alexandre Astier."
+},
+{
+"text": "Quel film de 2019 a remporté l’Oscar du meilleur film en devenant le premier film non anglophone à le gagner ?",
+"options": ["Roma", "Parasite", "1917", "Joker"],
+"correct": 1,
+"note": "Réalisé par Bong Joon-ho."
+},
+{
+"text": "Dans « Jurassic Park », quel parc est rempli de dinosaures clonés ?",
+"options": ["Isla Sorna", "Isla Nublar", "Skull Island", "Monster Island"],
+"correct": 1,
+"note": "Au large du Costa Rica."
+},
+{
+"text": "Quelle série raconte le quotidien de médecins à l’hôpital Seattle Grace ?",
+"options": ["Urgences", "Grey’s Anatomy", "Dr House", "The Good Doctor"],
+"correct": 1,
+"note": "Avec Meredith Grey."
+},
+{
+"text": "Quel acteur incarne Gladiator (Maximus) dans le film de Ridley Scott ?",
+"options": ["Mel Gibson", "Russell Crowe", "Gerard Butler", "Joaquin Phoenix"],
+"correct": 1,
+"note": "Sorti en 2000."
+},
+{
+"text": "Dans « Star Wars », quelle est la couleur du sabre laser de Mace Windu ?",
+"options": ["Bleu", "Violet", "Vert", "Rouge"],
+"correct": 1,
+"note": "Demandée spécialement par Samuel L. Jackson."
+},
+{
+"text": "Quel film français culte de 1973 met en scène Louis de Funès en rabbin par accident ?",
+"options": ["La Grande Vadrouille", "Les Aventures de Rabbi Jacob", "Le Gendarme de Saint-Tropez", "La Folie des grandeurs"],
+"correct": 1,
+"note": "La scène de la danse est mythique."
+},
+{
+"text": "Dans « Sherlock » (BBC), qui joue le rôle de Sherlock Holmes ?",
+"options": ["Martin Freeman", "Benedict Cumberbatch", "Matt Smith", "David Tennant"],
+"correct": 1,
+"note": "Aux côtés de Martin Freeman en Dr Watson."
+},
+{
+"text": "Quel film de 2010 raconte la création de Facebook par Mark Zuckerberg ?",
+"options": ["Steve Jobs", "The Social Network", "Moneyball", "Her"],
+"correct": 1,
+"note": "Réalisé par David Fincher."
+},
+{
+"text": "Dans « Avatar », comment s’appelle le peuple bleu qui vit sur Pandora ?",
+"options": ["Les Kree", "Les Na’vi", "Les Ewoks", "Les Asgard"],
+"correct": 1,
+"note": "Dirigés par la famille Sully et Neytiri."
+},
+{
+"text": "Quelle série espagnole suit des adolescents dans le lycée privé Las Encinas ?",
+"options": ["La Casa de Papel", "Élite", "Vis a Vis", "Valeria"],
+"correct": 1,
+"note": "Un énorme succès Netflix."
+},
+{
+"text": "Quel film de 2014 de Damien Chazelle met en scène un batteur de jazz et un professeur tyrannique ?",
+"options": ["La La Land", "Whiplash", "First Man", "Babylon"],
+"correct": 1,
+"note": "Avec J.K. Simmons en professeur Fletcher."
+},
+{
+"text": "Dans « Le Labyrinthe », comment s’appellent les créatures qui rôdent la nuit ?",
+"options": ["Les Traqueurs", "Les Griffeurs", "Les Détraqueurs", "Les Démogorgons"],
+"correct": 1,
+"note": "Dans le Bloc."
+},
+{
+"text": "Quel acteur incarne Jack Dawson dans « Titanic » ?",
+"options": ["Brad Pitt", "Leonardo DiCaprio", "Matt Damon", "Ethan Hawke"],
+"correct": 1,
+"note": "Je suis le roi du monde !"
+},
+{
+"text": "Dans « Prison Break », sur quelle partie de son corps Michael Scofield a-t-il tatoué les plans de la prison ?",
+"options": ["Les jambes", "Le torse, les bras et le dos", "Le cou", "Les mains"],
+"correct": 1,
+"note": "Pour faire évader son frère Lincoln."
+},
+{
+"text": "Quel film de 2001 suit une bande de braqueurs menés par Danny Ocean à Las Vegas ?",
+"options": ["Heat", "Ocean’s Eleven", "Casino", "Braquage à l’italienne"],
+"correct": 1,
+"note": "Avec George Clooney et Brad Pitt."
+},
+{
+"text": "Dans « Moi, moche et méchant », comment s’appellent les petites créatures jaunes ?",
+"options": ["Les Lapins crétins", "Les Minions", "Les Schtroumpfs", "Les Ewoks"],
+"correct": 1,
+"note": "Banana !"
+},
+{
+"text": "Quelle série culte des années 2000 suit les survivants du vol Oceanic 815 sur une île mystérieuse ?",
+"options": ["Heroes", "Lost : Les Disparus", "Fringe", "Alias"],
+"correct": 1,
+"note": "4, 8, 15, 16, 23, 42."
+},
+{
+"text": "Quel réalisateur a signé « Django Unchained » et « Inglourious Basterds » ?",
+"options": ["Martin Scorsese", "Quentin Tarantino", "Guy Ritchie", "Ridley Scott"],
+"correct": 1,
+"note": "Connus pour leurs dialogues percutants."
+},
+{
+"text": "Dans « Batman », quelle est la ville fictive protégée par le Chevalier Noir ?",
+"options": ["Metropolis", "Gotham City", "Central City", "Star City"],
+"correct": 1,
+"note": "Metropolis est celle de Superman."
+},
+{
+"text": "Quel film français de 1966 avec Bourvil et Louis de Funès est resté longtemps le plus vu en France ?",
+"options": ["Le Corniaud", "La Grande Vadrouille", "Les Tontons flingueurs", "Oscar"],
+"correct": 1,
+"note": "Plus de 17 millions d’entrées."
+},
+{
+"text": "Dans « How I Met Your Mother », quel personnage est connu pour son « Bro Code » ?",
+"options": ["Ted Mosby", "Barney Stinson", "Marshall Eriksen", "Robin Scherbatsky"],
+"correct": 1,
+"note": "Legen… wait for it… dary !"
+},
+{
+"text": "Quel film de 1995 de John Lasseter se déroule dans une chambre d’enfant ?",
+"options": ["Monstres & Cie", "Toy Story", "Les Indestructibles", "Cars"],
+"correct": 1,
+"note": "Le premier long-métrage entièrement en 3D."
+},
+{
+"text": "Dans « The Witcher », comment s’appelle le sorceleur aux cheveux blancs ?",
+"options": ["Dandelion", "Geralt de Riv", "Vesemir", "Eskel"],
+"correct": 1,
+"note": "Incarné par Henry Cavill dans les 3 premières saisons."
+},
+{
+"text": "Quel film de 2016 avec Ryan Gosling et Emma Stone rend hommage aux comédies musicales ?",
+"options": ["Moulin Rouge", "La La Land", "The Greatest Showman", "Chicago"],
+"correct": 1,
+"note": "Se déroulant à Los Angeles."
+},
+{
+"text": "Dans « Black Mirror », quel est le thème principal de chaque épisode ?",
+"options": ["Le surnaturel", "Les dérives de la technologie", "Les enquêtes policières", "La politique médiévale"],
+"correct": 1,
+"note": "Une anthologie britannique créée par Charlie Brooker."
+},
+{
+"text": "Quel acteur joue Indiana Jones ?",
+"options": ["Tom Selleck", "Harrison Ford", "Mel Gibson", "Sean Connery"],
+"correct": 1,
+"note": "Avec son fouet et son chapeau."
+},
+{
+"text": "Dans « Hunger Games », quel est le prénom de l’héroïne du district 12 ?",
+"options": ["Primrose", "Katniss", "Tris", "Bella"],
+"correct": 1,
+"note": "Katniss Everdeen, le geai moqueur."
+},
+{
+"text": "Quel film de 1980 de Stanley Kubrick se passe dans l’hôtel Overlook en hiver ?",
+"options": ["Orange mécanique", "Shining", "2001", "Full Metal Jacket"],
+"correct": 1,
+"note": "Avec Jack Nicholson."
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », qui est le capitaine imperturbable du commissariat ?",
+"options": ["Jake Peralta", "Raymond Holt", "Terry Jeffords", "Charles Boyle"],
+"correct": 1,
+"note": "Interprété par Andre Braugher."
+},
+{
+"text": "Quel film d’animation Disney de 2013 a popularisé « Libérée, délivrée » ?",
+"options": ["Raiponce", "La Reine des Neiges", "Vaiana", "Encanto"],
+"correct": 1,
+"note": "Elsa et Anna d’Arendelle."
+},
+{
+"text": "Dans « Le Parrain », qui prononce la phrase « Je vais lui faire une offre qu’il ne pourra pas refuser » ?",
+"options": ["Michael Corleone", "Vito Corleone", "Sonny Corleone", "Tom Hagen"],
+"correct": 1,
+"note": "Interprété par Marlon Brando."
+},
+{
+"text": "Quelle série suit une famille de milliardaires propriétaires d’un empire médiatique ?",
+"options": ["Billions", "Succession", "Mad Men", "The Crown"],
+"correct": 1,
+"note": "La famille Roy."
+},
+{
+"text": "Quel film de 2023 réalisé par Christopher Nolan raconte la vie du père de la bombe atomique ?",
+"options": ["Tenet", "Oppenheimer", "Dunkerque", "Prestige"],
+"correct": 1,
+"note": "Avec Cillian Murphy dans le rôle-titre."
+},
+{
+"text": "Dans « Monstres & Cie », comment s’appelle la petite fille qui entre dans le monde des monstres ?",
+"options": ["Lilo", "Bouh", "Bonnie", "Violette"],
+"correct": 1,
+"note": "Sully et Bob doivent la ramener chez elle."
+},
+{
+"text": "Quel acteur incarne Walter White dans « Breaking Bad » ?",
+"options": ["Aaron Paul", "Bryan Cranston", "Bob Odenkirk", "Jonathan Banks"],
+"correct": 1,
+"note": "Il jouait aussi le père dans Malcolm !"
+},
+{
+"text": "Quel film de 2000 avec Russell Crowe se passe dans la Rome antique ?",
+"options": ["Troie", "Gladiator", "300", "Ben-Hur"],
+"correct": 1,
+"note": "Maximus Decimus Meridius."
+},
+{
+"text": "Dans « La Reine des Neiges », comment s’appelle le bonhomme de neige qui aime les gros câlins ?",
+"options": ["Sven", "Olaf", "Kristoff", "Hans"],
+"correct": 1,
+"note": "Créé par la magie d’Elsa."
+},
+{
+"text": "Quelle série britannique suit la famille royale d’Angleterre sous le règne d’Élisabeth II ?",
+"options": ["Downton Abbey", "The Crown", "Bridgerton", "Sherlock"],
+"correct": 1,
+"note": "Six saisons couvrant plusieurs décennies."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg a remporté 7 Oscars dont meilleur film ?",
+"options": ["Jurassic Park", "La Liste de Schindler", "E.T.", "Hook"],
+"correct": 1,
+"note": "Tourné en noir et blanc."
+},
+{
+"text": "Dans « Dexter », quel est le métier de Dexter Morgan le jour ?",
+"options": ["Avocat", "Expert en traces de sang", "Détective privé", "Médecin urgentiste"],
+"correct": 1,
+"note": "À la police de Miami."
+},
+{
+"text": "Quel film français de 2004 met en scène une chorale d’enfants dans un internat ?",
+"options": ["Être et avoir", "Les Choristes", "La Gloire de mon père", "Le Petit Nicolas"],
+"correct": 1,
+"note": "Avec Gérard Jugnot dans le rôle de Clément Mathieu."
+},
+{
+"text": "Dans « Spider-Man » (2002), quel acteur incarne Peter Parker ?",
+"options": ["Andrew Garfield", "Tobey Maguire", "Tom Holland", "Jake Gyllenhaal"],
+"correct": 1,
+"note": "Dans la trilogie de Sam Raimi."
+},
+{
+"text": "Quelle série animée japonaise suit Monkey D. Luffy à la recherche d’un trésor légendaire ?",
+"options": ["Naruto", "One Piece", "Bleach", "Fairy Tail"],
+"correct": 1,
+"note": "Le roi des pirates !"
+},
+{
+"text": "Quel film de 2019 raconte l’histoire d’Arthur Fleck avant de devenir le Joker ?",
+"options": ["Suicide Squad", "Joker", "The Batman", "Birds of Prey"],
+"correct": 1,
+"note": "Avec Joaquin Phoenix, Oscar du meilleur acteur."
+},
+{
+"text": "Dans « Fast & Furious », quel acteur joue Dominic Toretto ?",
+"options": ["Dwayne Johnson", "Vin Diesel", "Paul Walker", "Jason Statham"],
+"correct": 1,
+"note": "La famille avant tout !"
+},
+{
+"text": "Quel film de 1982 met en scène un petit extraterrestre qui veut « téléphoner maison » ?",
+"options": ["Rencontres du troisième type", "E.T. l’extra-terrestre", "Gremlins", "Les Goonies"],
+"correct": 1,
+"note": "Réalisé par Steven Spielberg."
+},
+{
+"text": "Dans « House of the Dragon », quelle maison possède les dragons ?",
+"options": ["Lannister", "Targaryen", "Baratheon", "Stark"],
+"correct": 1,
+"note": "Cheveux argentés et feu et sang."
+},
+{
+"text": "Quel film d’animation de 2015 se passe dans la tête d’une petite fille avec ses émotions ?",
+"options": ["Soul", "Vice-Versa", "Coco", "En avant"],
+"correct": 1,
+"note": "Joie, Tristesse, Colère, Peur et Dégoût."
+},
+{
+"text": "Dans « John Wick », quel événement déclenche la vengeance du héros ?",
+"options": ["Un braquage", "Le vol de sa voiture et la mort de son chien", "L’enlèvement de sa sœur", "La perte de son travail"],
+"correct": 1,
+"note": "Le dernier cadeau de sa femme."
+},
+{
+"text": "Quel acteur joue le rôle de Neo dans « Matrix » ?",
+"options": ["Will Smith", "Keanu Reeves", "Brad Pitt", "Tom Cruise"],
+"correct": 1,
+"note": "Will Smith avait refusé le rôle pour faire Wild Wild West."
+},
+{
+"text": "Dans « The Mandalorian », quel est le surnom donné par les fans à Grogu ?",
+"options": ["Mini Luke", "Bébé Yoda", "Petit Obi", "Mini Vader"],
+"correct": 1,
+"note": "Il adore les grenouilles et la Force."
+},
+{
+"text": "Quel film de 2006 met en scène Leonardo DiCaprio et Matt Damon dans la police et la mafia de Boston ?",
+"options": ["Shutter Island", "Les Infiltrés", "Aviator", "Attrape-moi si tu peux"],
+"correct": 1,
+"note": "Réalisé par Martin Scorsese."
+},
+{
+"text": "Dans « Coco » (Pixar), pendant quelle fête mexicaine se déroule l’histoire ?",
+"options": ["Cinco de Mayo", "El Día de los Muertos", "La Semaine sainte", "Le Carnaval"],
+"correct": 1,
+"note": "Le jeune Miguel rêve de devenir musicien."
+},
+{
+"text": "Quelle série française suit des agents de la DGSE sous couverture ?",
+"options": ["Braquo", "Le Bureau des légendes", "Baron noir", "HPI"],
+"correct": 1,
+"note": "Avec Mathieu Kassovitz (Malotru)."
+},
+{
+"text": "Quel film de 1998 avec Jim Carrey le place à son insu dans une émission de télé-réalité géante ?",
+"options": ["The Mask", "The Truman Show", "Bruce tout-puissant", "Eternal Sunshine"],
+"correct": 1,
+"note": "Réalisé par Peter Weir."
+},
+{
+"text": "Dans « Alien » (1979), comment s’appelle l’héroïne incarnée par Sigourney Weaver ?",
+"options": ["Sarah Connor", "Ellen Ripley", "Leia Organa", "Clarice Starling"],
+"correct": 1,
+"note": "À bord du vaisseau Nostromo."
+},
+{
+"text": "Quel film de 2023 réalisé par Greta Gerwig met en scène Margot Robbie en poupée célèbre ?",
+"options": ["Cruella", "Barbie", "Wonka", "Mean Girls"],
+"correct": 1,
+"note": "Avec Ryan Gosling en Ken."
+},
+{
+"text": "Dans « The Last of Us », quel est le prénom de la jeune fille immunisée ?",
+"options": ["Abby", "Ellie", "Tess", "Dina"],
+"correct": 1,
+"note": "Accompagnée de Joel."
+},
+{
+"text": "Quel film de 1991 met en scène Hannibal Lecter et l’agent Clarice Starling ?",
+"options": ["Seven", "Le Silence des agneaux", "Psychose", "Zodiac"],
+"correct": 1,
+"note": "Avec Anthony Hopkins et Jodie Foster."
+}
+{
+"text": "Quel film de 1991 met en scène Hannibal Lecter et l’agent Clarice Starling ?",
+"options": ["Seven", "Le Silence des agneaux", "Psychose", "Zodiac"],
+"correct": 1,
+"note": "Avec Anthony Hopkins et Jodie Foster."
+},
+{
+"text": "Dans « Scarface » (1983), qui interprète Tony Montana ?",
+"options": ["Robert De Niro", "Al Pacino", "Joe Pesci", "Ray Liotta"],
+"correct": 1,
+"note": "Réalisé par Brian De Palma."
+},
+{
+"text": "Quelle série d’animation américaine met en scène Rick Sanchez et son petit-fils Morty ?",
+"options": ["Futurama", "Rick et Morty", "South Park", "BoJack Horseman"],
+"correct": 1,
+"note": "Wubba Lubba Dub-Dub !"
+},
+{
+"text": "Quel film de 2004 avec Jim Carrey et Kate Winslet parle d’effacer des souvenirs amoureux ?",
+"options": ["Eternal Sunshine of the Spotless Mind", "The Truman Show", "Her", "Lost in Translation"],
+"correct": 0,
+"note": "Réalisé par Michel Gondry."
+},
+{
+"text": "Dans « The Boys », quel est le surnom du super-héros patriotique leader des Sept ?",
+"options": ["Soldier Boy", "Le Protecteur (Homelander)", "A-Train", "Black Noir"],
+"correct": 1,
+"note": "Incarné par Antony Starr."
+},
+{
+"text": "Quel réalisateur a signé « Le Prestige », « Memento » et « Dunkerque » ?",
+"options": ["David Fincher", "Christopher Nolan", "Sam Mendes", "Denis Villeneuve"],
+"correct": 1,
+"note": "Un habitué des narrations non linéaires."
+},
+{
+"text": "Dans « La Haine » (1995), quels sont les prénoms des trois amis ?",
+"options": ["Vinz, Hubert et Saïd", "Driss, Philippe et Bakari", "Karim, Samir et Julien", "Rico, Tony et Manu"],
+"correct": 0,
+"note": "Réalisé par Mathieu Kassovitz."
+},
+{
+"text": "Quel film d’animation Disney de 1992 met en scène un singe nommé Abu ?",
+"options": ["Aladdin", "Le Livre de la Jungle", "Tarzan", "Le Roi Lion"],
+"correct": 0,
+"note": "Le fidèle compagnon d’Aladdin."
+},
+{
+"text": "Quelle série de 2016 suit des robots conscients dans un parc d’attractions style Far West ?",
+"options": ["Westworld", "Black Mirror", "Severance", "Devs"],
+"correct": 0,
+"note": "Produite par Jonathan Nolan et Lisa Joy."
+},
+{
+"text": "Dans « Kill Bill », quel est le surnom de l’héroïne jouée par Uma Thurman ?",
+"options": ["La Mariée (Black Mamba)", "La Vipère", "La Veuve Noire", "La Reine"],
+"correct": 0,
+"note": "Beatrix Kiddo."
+},
+{
+"text": "Quel acteur incarne Rocky Balboa et John Rambo ?",
+"options": ["Arnold Schwarzenegger", "Sylvester Stallone", "Jean-Claude Van Damme", "Bruce Willis"],
+"correct": 1,
+"note": "Deux sagas cultes des années 70-80."
+},
+{
+"text": "Dans « South Park », quel personnage meurt très souvent dans les premières saisons ?",
+"options": ["Cartman", "Kenny", "Kyle", "Stan"],
+"correct": 1,
+"note": "Oh mon Dieu, ils ont tué Kenny !"
+},
+{
+"text": "Quel film de 2014 de Wes Anderson se déroule dans un hôtel européen fictif ?",
+"options": ["The Grand Budapest Hotel", "Moonrise Kingdom", "La Famille Tenenbaum", "À bord du Darjeeling Limited"],
+"correct": 0,
+"note": "Avec Ralph Fiennes en M. Gustave."
+},
+{
+"text": "Dans « The Bear », quel métier exerce Carmy Berzatto ?",
+"options": ["Chef cuisinier", "Journaliste", "Médecin", "Avocat"],
+"correct": 0,
+"note": "Dans une sandwicherie de Chicago."
+},
+{
+"text": "Quel film de 1995 de Michael Mann réunit Al Pacino et Robert De Niro dans une scène de café mythique ?",
+"options": ["Heat", "Casino", "Les Affranchis", "Collateral"],
+"correct": 0,
+"note": "Le braquage de banque en plein Los Angeles est culte."
+},
+{
+"text": "Dans « Les Visiteurs » (1993), qui joue Jacquouille la Fripouille ?",
+"options": ["Jean Reno", "Christian Clavier", "Didier Bourdon", "Gérard Jugnot"],
+"correct": 1,
+"note": "Okayyyy !"
+},
+{
+"text": "Quelle série suit les aventures de Geralt de Riv, Ciri et Yennefer ?",
+"options": ["The Witcher", "Shadow and Bone", "La Roue du temps", "Merlin"],
+"correct": 0,
+"note": "Adaptée des romans d’Andrzej Sapkowski."
+},
+{
+"text": "Quel film de 1999 avec Keanu Reeves et Laurence Fishburne a révolutionné les effets spéciaux ?",
+"options": ["Matrix", "Blade", "Dark City", "eXistenZ"],
+"correct": 0,
+"note": "Réalisé par les sœurs Wachowski."
+},
+{
+"text": "Dans « Les Indestructibles », quel est le prénom du bébé aux multiples pouvoirs ?",
+"options": ["Flash", "Jack-Jack", "Bob", "Max"],
+"correct": 1,
+"note": "Le plus petit de la famille Parr."
+},
+{
+"text": "Quel acteur incarne Jack Torrance dans « Shining » (1980) ?",
+"options": ["Anthony Hopkins", "Jack Nicholson", "Robert De Niro", "Al Pacino"],
+"correct": 1,
+"note": "Here’s Johnny !"
+},
+{
+"text": "Dans « Desperate Housewives », comment s’appelle la rue où vivent les quatre amies ?",
+"options": ["Wisteria Lane", "Maple Street", "Elm Street", "Sunset Boulevard"],
+"correct": 0,
+"note": "Dans la ville fictive de Fairview."
+},
+{
+"text": "Quel film de 2013 de Martin Scorsese suit le courtier en bourse Jordan Belfort ?",
+"options": ["Le Loup de Wall Street", "The Big Short", "Wall Street", "Margin Call"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio et Margot Robbie."
+},
+{
+"text": "Dans « One Piece », quel fruit du démon a mangé Monkey D. Luffy ?",
+"options": ["Le Gum-Gum Fruit (Gomu Gomu no Mi)", "Le Fruit du Feu", "Le Fruit de la Foudre", "Le Fruit de la Glace"],
+"correct": 0,
+"note": "Son corps est élastique comme du caoutchouc."
+},
+{
+"text": "Quel film de 2003 avec Bill Murray et Scarlett Johansson se passe à Tokyo ?",
+"options": ["Lost in Translation", "Her", "Marie-Antoinette", "Babel"],
+"correct": 0,
+"note": "Réalisé par Sofia Coppola."
+},
+{
+"text": "Dans « The Crown », quel acteur incarne le prince Philip dans les deux premières saisons ?",
+"options": ["Matt Smith", "Tobias Menzies", "Jonathan Pryce", "Dominic West"],
+"correct": 0,
+"note": "Aux côtés de Claire Foy en reine Élisabeth II."
+},
+{
+"text": "Quel film français de 1963 met en scène Lino Ventura et Bernard Blier dans une comédie de gangsters ?",
+"options": ["Les Tontons flingueurs", "Le Cave se rebiffe", "Mélodie en sous-sol", "Faut pas prendre les enfants du bon Dieu"],
+"correct": 0,
+"note": "Les dialogues cultes de Michel Audiard."
+},
+{
+"text": "Dans « Naruto », quel démon est scellé dans le corps de Naruto Uzumaki ?",
+"options": ["Kurama (le démon renard à neuf queues)", "Shukaku", "Gyuki", "Matatabi"],
+"correct": 0,
+"note": "Kyûbi."
+},
+{
+"text": "Quel film de 1990 de Martin Scorsese raconte l’ascension d’Henry Hill dans la mafia ?",
+"options": ["Les Affranchis", "Casino", "Le Parrain", "Mean Streets"],
+"correct": 0,
+"note": "Avec Ray Liotta, Robert De Niro et Joe Pesci."
+},
+{
+"text": "Dans « Suits », quel est le secret de Mike Ross ?",
+"options": ["Il n’a jamais fait d’études de droit", "Il est un agent du FBI", "Il est le fils caché de Harvey", "Il est daltonien"],
+"correct": 0,
+"note": "Mais il a une mémoire photographique."
+},
+{
+"text": "Quel film d’animation de 2018 met en scène Miles Morales en Spider-Man ?",
+"options": ["Spider-Man: New Generation", "Spider-Man: Homecoming", "Venom", "Les Nouveaux Héros"],
+"correct": 0,
+"note": "Oscar du meilleur film d’animation."
+},
+{
+"text": "Dans « L’Attaque des Titans », quel est le prénom du héros principal ?",
+"options": ["Eren", "Armin", "Livai", "Reiner"],
+"correct": 0,
+"note": "Eren Jäger."
+},
+{
+"text": "Quel acteur incarne Maximus dans « Gladiator » (2000) et le père de Superman dans « Man of Steel » ?",
+"options": ["Russell Crowe", "Gerard Butler", "Mel Gibson", "Kevin Costner"],
+"correct": 0,
+"note": "Un acteur néo-zélandais incontournable."
+},
+{
+"text": "Dans « The Big Bang Theory », quel est le prénom de la voisine blonde en face de Sheldon et Leonard ?",
+"options": ["Penny", "Bernadette", "Amy", "Leslie"],
+"correct": 0,
+"note": "Interprétée par Kaley Cuoco."
+},
+{
+"text": "Quel film de 2001 réalisé par Peter Jackson ouvre la trilogie du Seigneur des Anneaux ?",
+"options": ["La Communauté de l’Anneau", "Les Deux Tours", "Le Retour du Roi", "Un voyage inattendu"],
+"correct": 0,
+"note": "Sorti en décembre 2001."
+},
+{
+"text": "Dans « Dragon Ball Z », qui est le rival saiyan de Son Goku ?",
+"options": ["Vegeta", "Piccolo", "Freezer", "Broly"],
+"correct": 0,
+"note": "Le prince des Saiyans."
+},
+{
+"text": "Quel film de 2017 de Jordan Peele mélange horreur et satire sociale ?",
+"options": ["Get Out", "Us", "Nope", "Hérédité"],
+"correct": 0,
+"note": "Oscar du meilleur scénario original."
+},
+{
+"text": "Dans « Ted Lasso », quel sport entraîne Ted alors qu’il n’y connaît rien au début ?",
+"options": ["Le football (soccer)", "Le basket-ball", "Le rugby", "Le hockey"],
+"correct": 0,
+"note": "À la tête de l’AFC Richmond."
+},
+{
+"text": "Quel film de 1995 de David Fincher met en scène deux détectives sur la piste des sept péchés capitaux ?",
+"options": ["Seven", "Zodiac", "Fight Club", "The Game"],
+"correct": 0,
+"note": "Avec Brad Pitt et Morgan Freeman."
+},
+{
+"text": "Dans « Death Note », comment s’appelle le dieu de la mort qui accompagne Light Yagami ?",
+"options": ["Ryuk", "Rem", "L", "Misa"],
+"correct": 0,
+"note": "Il adore les pommes !"
+},
+{
+"text": "Quel acteur français incarne OSS 117 dans les deux premiers volets de Michel Hazanavicius ?",
+"options": ["Jean Dujardin", "Gilles Lellouche", "Vincent Cassel", "Pierre Niney"],
+"correct": 0,
+"note": "Hubert Bonisseur de La Bath."
+},
+{
+"text": "Dans « Severance », quelle entreprise sépare les souvenirs professionnels et personnels de ses employés ?",
+"options": ["Lumon Industries", "Massive Dynamic", "Cyberdyne", "Tyrell Corporation"],
+"correct": 0,
+"note": "Avec Adam Scott dans le rôle de Mark."
+},
+{
+"text": "Quel film de 1975 de Steven Spielberg terrorise les baigneurs avec un grand requin blanc ?",
+"options": ["Les Dents de la mer", "E.T.", "Rencontres du troisième type", "Jurassic Park"],
+"correct": 0,
+"note": "La musique culte de John Williams."
+},
+{
+"text": "Dans « Ratatouille », quel est le nom du célèbre critique gastronomique sévère ?",
+"options": ["Anton Ego", "Chef Skinner", "Auguste Gusteau", "Linguini"],
+"correct": 0,
+"note": "Qui retrouve son enfance en goûtant la ratatouille."
+},
+{
+"text": "Quelle série de 2019 suit une jeune femme au sens de l’humour grinçant à Londres, jouée par Phoebe Waller-Bridge ?",
+"options": ["Fleabag", "Killing Eve", "The Crown", "Normal People"],
+"correct": 0,
+"note": "Connue pour briser le quatrième mur."
+},
+{
+"text": "Quel film de 2008 des studios Pixar met en scène un petit robot nettoyeur sur une Terre désertée ?",
+"options": ["WALL-E", "Là-haut", "Volt", "Robots"],
+"correct": 0,
+"note": "Et sa rencontre avec EVE."
+},
+{
+"text": "Dans « Squid Game », quel jeu est le tout premier de la série ?",
+"options": ["Un, deux, trois, soleil", "Le tir à la corde", "Les billes", "Le pont de verre"],
+"correct": 0,
+"note": "Avec la poupée géante."
+},
+{
+"text": "Quel film de 2012 de Quentin Tarantino suit un ancien esclave devenu chasseur de primes ?",
+"options": ["Django Unchained", "Les Huit Salopards", "Inglourious Basterds", "Kill Bill"],
+"correct": 0,
+"note": "Avec Jamie Foxx et Christoph Waltz."
+},
+{
+"text": "Dans « House of Cards », quel acteur joue Frank Underwood dans les premières saisons ?",
+"options": ["Kevin Spacey", "Bryan Cranston", "Jon Hamm", "Mads Mikkelsen"],
+"correct": 0,
+"note": "À la Maison-Blanche."
+},
+{
+"text": "Quel film de 2009 de James Cameron se déroule sur la lune Pandora ?",
+"options": ["Avatar", "Interstellar", "Dune", "Gravity"],
+"correct": 0,
+"note": "Plus gros succès au box-office mondial."
+},
+{
+"text": "Dans « Pokémon », comment s’appelle la ville natale de Sacha ?",
+"options": ["Bourg Palette", "Argenta", "Azuria", "Safrania"],
+"correct": 0,
+"note": "Là où vit le Professeur Chen."
+},
+{
+"text": "Quel film de 1984 de Ivan Reitman met en scène des chasseurs de fantômes à New York ?",
+"options": ["S.O.S. Fantômes (Ghostbusters)", "Beetlejuice", "Les Goonies", "Gremlins"],
+"correct": 0,
+"note": "Who you gonna call ?"
+},
+{
+"text": "Dans « The Handmaid’s Tale », quelle est la couleur de la cape des servantes ?",
+"options": ["Rouge", "Bleue", "Verte", "Noire"],
+"correct": 0,
+"note": "Avec une coiffe blanche."
+},
+{
+"text": "Quel film de 2016 de Denis Villeneuve met en scène une linguiste qui tente de communiquer avec des extraterrestres ?",
+"options": ["Premier Contact (Arrival)", "Dune", "Blade Runner 2049", "Contact"],
+"correct": 0,
+"note": "Avec Amy Adams."
+},
+{
+"text": "Dans « Malcolm », quel est le prénom du petit frère génie de la famille ?",
+"options": ["Malcolm", "Dewey", "Reese", "Francis"],
+"correct": 0,
+"note": "Oui, la vie est injuste."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg met en scène le T-Rex et les vélociraptors ?",
+"options": ["Jurassic Park", "Godzilla", "Le Monde perdu", "King Kong"],
+"correct": 0,
+"note": "Bienvenu à Jurassic Park !"
+},
+{
+"text": "Dans « Dark » (Netflix), dans quelle ville allemande fictive disparaissent les enfants ?",
+"options": ["Winden", "Berlin", "Munich", "Hambourg"],
+"correct": 0,
+"note": "Une série complexe sur le voyage dans le temps."
+},
+{
+"text": "Quel film de 2004 réalisé par Edgar Wright est une comédie de zombies britannique culte ?",
+"options": ["Shaun of the Dead", "Hot Fuzz", "Bienvenue à Zombieland", "28 jours plus tard"],
+"correct": 0,
+"note": "Avec Simon Pegg et Nick Frost."
+},
+{
+"text": "Dans « Mercredi » (Netflix), qui joue le rôle de Mercredi Addams ?",
+"options": ["Jenna Ortega", "Christina Ricci", "Millie Bobby Brown", "Anya Taylor-Joy"],
+"correct": 0,
+"note": "Réalisée en partie par Tim Burton."
+},
+{
+"text": "Quel film de 2019 de Todd Phillips a offert l’Oscar du meilleur acteur à Joaquin Phoenix ?",
+"options": ["Joker", "The Master", "Her", "Gladiator"],
+"correct": 0,
+"note": "Sur les célèbres marches du Bronx."
+},
+{
+"text": "Dans « Mindhunter », quel organisme américain développent Holden Ford et Bill Tench ?",
+"options": ["L’unité des sciences du comportement du FBI", "La CIA", "La DEA", "Interpol"],
+"correct": 0,
+"note": "En interrogeant des tueurs en série."
+},
+{
+"text": "Quel film d’animation de 2009 de Pixar fait s’envoler une maison avec des milliers de ballons ?",
+"options": ["Là-haut", "Wall-E", "Soul", "Vice-Versa"],
+"correct": 0,
+"note": "Carl Fredricksen et le petit scout Russell."
+},
+{
+"text": "Dans « Succession », quel est le nom du patriarche de la famille Roy ?",
+"options": ["Logan Roy", "Kendall Roy", "Roman Roy", "Connor Roy"],
+"correct": 0,
+"note": "Interprété par Brian Cox."
+},
+{
+"text": "Quel film de 1994 avec Bruce Willis et John Travolta suit des malfrats à Los Angeles ?",
+"options": ["Pulp Fiction", "Reservoir Dogs", "True Romance", "Jackie Brown"],
+"correct": 0,
+"note": "Avec le fameux Royale with Cheese."
+},
+{
+"text": "Dans « Demon Slayer », comment s’appelle la sœur de Tanjiro transformée en démon ?",
+"options": ["Nezuko", "Shinobu", "Kanao", "Mitsuri"],
+"correct": 0,
+"note": "Elle porte un bâillon en bambou."
+},
+{
+"text": "Quel acteur incarne Walter White dans « Breaking Bad » et Hal dans « Malcolm » ?",
+"options": ["Bryan Cranston", "Aaron Paul", "Bob Odenkirk", "Giancarlo Esposito"],
+"correct": 0,
+"note": "Un grand écart de jeu légendaire."
+},
+{
+"text": "Dans « Avatar : Le dernier maître de l’air », quel élément maîtrise Aang en premier ?",
+"options": ["L’air", "L’eau", "La terre", "Le feu"],
+"correct": 0,
+"note": "Le dernier nomade de l’air."
+},
+{
+"text": "Quel film de 2010 de Christopher Nolan explore les rêves dans les rêves ?",
+"options": ["Inception", "Interstellar", "Tenet", "Memento"],
+"correct": 0,
+"note": "Avec la toupie qui tourne."
+},
+{
+"text": "Dans « Bref », quel est le numéro de l’épisode sur les entretiens d’embauche ou le métro ?",
+"options": ["Des épisodes de moins de 2 minutes", "Des épisodes de 20 minutes", "Des épisodes d’une heure", "Des épisodes de 45 minutes"],
+"correct": 0,
+"note": "Créé par Kyan Khojandi et Navo."
+},
+{
+"text": "Quel film de 1985 de Robert Zemeckis met en scène Marty McFly et Doc Brown ?",
+"options": ["Retour vers le futur", "Les Goonies", "Gremlins", "Blade Runner"],
+"correct": 0,
+"note": "Nom de Zeus !"
+},
+{
+"text": "Dans « Fargo » (le film des frères Coen), qui joue la chef de police enceinte Marge Gunderson ?",
+"options": ["Frances McDormand", "Meryl Streep", "Julianne Moore", "Holly Hunter"],
+"correct": 0,
+"note": "Oscar de la meilleure actrice."
+},
+{
+"text": "Quel film français de 2008 avec Dany Boon et Kad Merad a dépassé les 20 millions d’entrées ?",
+"options": ["Bienvenue chez les Ch’tis", "Intouchables", "Qu’est-ce qu’on a fait au Bon Dieu ?", "Astérix : Mission Cléopâtre"],
+"correct": 0,
+"note": "Dans le Nord, à Bergues."
+},
+{
+"text": "Dans « Mad Men », quel est le métier de Don Draper ?",
+"options": ["Publicitaire", "Avocat", "Banquier", "Architecte"],
+"correct": 0,
+"note": "À New York dans les années 60."
+},
+{
+"text": "Quel film de 2000 de Christopher Nolan se déroule en sens inverse ?",
+"options": ["Memento", "Insomnia", "Le Prestige", "Following"],
+"correct": 0,
+"note": "Avec Guy Pearce atteint d’amnésie antérograde."
+},
+{
+"text": "Dans « Les Simpson », quelle est la couleur de la robe habituelle de Marge Simpson ?",
+"options": ["Verte", "Rouge", "Bleue", "Jaune"],
+"correct": 0,
+"note": "Et un collier de perles rouges."
+},
+{
+"text": "Quel film de 1998 avec Matt Damon raconte le sauvetage d’un soldat après le Débarquement ?",
+"options": ["Il faut sauver le soldat Ryan", "Dunkerque", "1917", "Fury"],
+"correct": 0,
+"note": "Réalisé par Steven Spielberg."
+},
+{
+"text": "Dans « Arcane », quelles sont les deux sœurs au cœur de l’histoire ?",
+"options": ["Vi et Jinx", "Caitlyn et Mel", "Jinx et Lux", "Vi et Leona"],
+"correct": 0,
+"note": "Dans l’univers de League of Legends."
+},
+{
+"text": "Quel film de 2013 d’Alfonso Cuarón suit une astronaute perdue dans l’espace avec Sandra Bullock ?",
+"options": ["Gravity", "Interstellar", "Seul sur Mars", "First Man"],
+"correct": 0,
+"note": "7 Oscars dont meilleur réalisateur."
+},
+{
+"text": "Dans « Chernobyl » (HBO), quelle catastrophe de 1986 est racontée ?",
+"options": ["L’explosion de la centrale nucléaire en Ukraine", "Le naufrage du Koursk", "Un séisme en Arménie", "Une panne de barrage"],
+"correct": 0,
+"note": "Une mini-série acclamée par la critique."
+},
+{
+"text": "Quel film de 2015 de George Miller relance la saga post-apocalyptique avec Tom Hardy et Charlize Theron ?",
+"options": ["Mad Max: Fury Road", "Dune", "Book of Eli", "Blade Runner 2049"],
+"correct": 0,
+"note": "Imperator Furiosa."
+},
+{
+"text": "Dans « The Last of Us » (série HBO), qui joue Joel ?",
+"options": ["Pedro Pascal", "Oscar Isaac", "Hugh Jackman", "Josh Brolin"],
+"correct": 0,
+"note": "Aux côtés de Bella Ramsey en Ellie."
+},
+{
+"text": "Quel film de 1979 de Francis Ford Coppola raconte la guerre du Vietnam sur fond de « La Chevauchée des Walkyries » ?",
+"options": ["Apocalypse Now", "Platoon", "Full Metal Jacket", "Voyage au bout de l’enfer"],
+"correct": 0,
+"note": "J’aime l’odeur du napalm au petit matin."
+},
+{
+"text": "Dans « Le Bureau des légendes », quel est le surnom du personnage joué par Mathieu Kassovitz ?",
+"options": ["Malotru", "Phénomène", "Sisteron", "Cyclone"],
+"correct": 0,
+"note": "Guillaume Debailly."
+},
+{
+"text": "Quel film de 2021 réalisé par Denis Villeneuve adapte le premier tome de « Dune » ?",
+"options": ["Dune", "Blade Runner 2049", "Premier Contact", "Sicario"],
+"correct": 0,
+"note": "Avec Timothée Chalamet en Paul Atréides."
+},
+{
+"text": "Dans « Twin Peaks », quel est le plat/boisson préféré de l’agent Dale Cooper ?",
+"options": ["Le café noir et la tarte aux cerises", "Le thé vert et les scones", "La bière et les bretzels", "Le vin rouge et le fromage"],
+"correct": 0,
+"note": "A damn fine cup of coffee !"
+},
+{
+"text": "Quel film d’animation de 2001 de Hayao Miyazaki suit une fillette dans un monde d’esprits et de bains ?",
+"options": ["Le Voyage de Chihiro", "Princesse Mononoké", "Le Château ambulant", "Mon voisin Totoro"],
+"correct": 0,
+"note": "Sans-Visage et Haku."
+},
+{
+"text": "Dans « Stranger Things », quel jeu de rôle jouent les garçons dans le sous-sol de Mike ?",
+"options": ["Donjons & Dragons", "Magic: The Gathering", "Warhammer", "Risk"],
+"correct": 0,
+"note": "D’où les noms Demogorgon et Vecna."
+},
+{
+"text": "Quel film de 2006 de Martin Scorsese a enfin offert l’Oscar du meilleur réalisateur à son auteur ?",
+"options": ["Les Infiltrés", "Taxi Driver", "Les Affranchis", "Casino"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio, Matt Damon et Jack Nicholson."
+},
+{
+"text": "Dans « Lupin », de quel écrivain s’inspire Assane Diop ?",
+"options": ["Maurice Leblanc", "Alexandre Dumas", "Victor Hugo", "Émile Zola"],
+"correct": 0,
+"note": "Le créateur d’Arsène Lupin."
+},
+{
+"text": "Quel film de 1997 de Roberto Benigni raconte la vie d’un père et son fils dans un camp pendant la guerre ?",
+"options": ["La Vie est belle", "La Liste de Schindler", "Le Pianiste", "Au revoir les enfants"],
+"correct": 0,
+"note": "Oscar du meilleur film étranger."
+},
+{
+"text": "Dans « House of the Dragon », quelle est la couleur des cheveux des Targaryen ?",
+"options": ["Blond platine / argenté", "Noir corbeau", "Roux flamboyant", "Châtain clair"],
+"correct": 0,
+"note": "Une caractéristique emblématique de leur maison."
+},
+{
+"text": "Quel film de 2022 avec Michelle Yeoh explore le multivers et les doigts en saucisse ?",
+"options": ["Everything Everywhere All at Once", "Doctor Strange", "Spider-Man: No Way Home", "Inception"],
+"correct": 0,
+"note": "Grand gagnant des Oscars 2023."
+},
+{
+"text": "Dans « The Wire », dans quelle ville américaine se déroule la série ?",
+"options": ["Baltimore", "Chicago", "Los Angeles", "Miami"],
+"correct": 0,
+"note": "Considérée comme l’une des meilleures séries policières."
+},
+{
+"text": "Quel film de 1986 de Tony Scott met en scène Tom Cruise en pilote de chasse ?",
+"options": ["Top Gun", "Days of Thunder", "Rain Man", "Mission: Impossible"],
+"correct": 0,
+"note": "Maverick et Goose."
+},
+{
+"text": "Dans « HPI », quel acteur/actrice incarne Morgane Alvaro ?",
+"options": ["Audrey Fleurot", "Virginie Efira", "Camille Cottin", "Laure Calamy"],
+"correct": 0,
+"note": "Consultante pour la police judiciaire de Lille."
+},
+{
+"text": "Quel film de 2015 de Alejandro G. Iñárritu a offert son premier Oscar à Leonardo DiCaprio ?",
+"options": ["The Revenant", "Le Loup de Wall Street", "Django Unchained", "Inception"],
+"correct": 0,
+"note": "La célèbre scène avec l’ours."
+},
+{
+"text": "Dans « Black Mirror », comment s’appelle l’épisode interactif sorti en 2018 ?",
+"options": ["Bandersnatch", "San Junipero", "Nosedive", "White Bear"],
+"correct": 0,
+"note": "Le spectateur choisissait les décisions du héros."
+},
+{
+"text": "Quel film français de 1998 d’Alain Chabat ? (Piège : Astérix Mission Cléopâtre sort en...)",
+"options": ["2002", "1998", "1999", "2005"],
+"correct": 0,
+"note": "Astérix & Obélix : Mission Cléopâtre est sorti en janvier 2002."
+},
+{
+"text": "Dans « Better Call Saul », comment s’appelle la compagne et avocate de Jimmy McGill ?",
+"options": ["Kim Wexler", "Skyler White", "Marie Schrader", "Jane Margolis"],
+"correct": 0,
+"note": "Interprétée par Rhea Seehorn."
+},
+{
+"text": "Quel film de 2001 avec Audrey Tautou se passe dans le quartier de Montmartre à Paris ?",
+"options": ["Le Fabuleux Destin d’Amélie Poulain", "Un long dimanche de fiançailles", "L’Auberge espagnole", "Coco avant Chanel"],
+"correct": 0,
+"note": "Musique inoubliable de Yann Tiersen."
+},
+{
+"text": "Dans « Star Wars », quel est le prénom du chasseur de primes mandalorien connu sous le nom de « Mando » ?",
+"options": ["Din Djarin", "Boba Fett", "Jango Fett", "Cassian Andor"],
+"correct": 0,
+"note": "Telle est la voie."
+}
+{
+"text": "Dans « Star Wars », quel est le prénom du chasseur de primes mandalorien connu sous le nom de « Mando » ?",
+"options": ["Din Djarin", "Boba Fett", "Jango Fett", "Cassian Andor"],
+"correct": 0,
+"note": "Telle est la voie."
+},
+{
+"text": "Dans « Game of Thrones », quel est le prénom du loup géant de Jon Snow ?",
+"options": ["Fantôme", "Vent Gris", "Nymeria", "Été"],
+"correct": 0,
+"note": "Ghost en VO, un loup blanc albinos."
+},
+{
+"text": "Quel film de 1994 de Tim Burton raconte la vie d’un célèbre réalisateur de série B ?",
+"options": ["Ed Wood", "Beetlejuice", "Mars Attacks!", "Big Fish"],
+"correct": 0,
+"note": "Avec Johnny Depp dans le rôle-titre."
+},
+{
+"text": "Dans « The Office » (US), quel est le nom de l’entreprise de papier où travaillent les employés ?",
+"options": ["Dunder Mifflin", "Wernham Hogg", "Vance Refrigeration", "Sabre"],
+"correct": 0,
+"note": "Basée à Scranton, en Pennsylvanie."
+},
+{
+"text": "Quel acteur incarne Indiana Jones ?",
+"options": ["Harrison Ford", "Tom Selleck", "Sean Connery", "Kurt Russell"],
+"correct": 0,
+"note": "Il joue aussi Han Solo dans Star Wars."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le prénom du chef de la famille Shelby ?",
+"options": ["Thomas", "Arthur", "John", "Finn"],
+"correct": 0,
+"note": "Interprété par Cillian Murphy."
+},
+{
+"text": "Quel film français de 2001 met en scène des éleveurs de poulets et un chef d’entreprise à la campagne ?",
+"options": ["Le Fabuleux Destin d’Amélie Poulain", "Le Diner de cons", "Tanguy", "Le Bonheur est dans le pré"],
+"correct": 3,
+"note": "Avec Michel Serrault et Eddy Mitchell (sorti en 1995)."
+},
+{
+"text": "Dans « Friends », quel est le métier de Ross Geller ?",
+"options": ["Paléontologue", "Acteur", "Chef cuisinier", "Masseur"],
+"correct": 0,
+"note": "Il travaille au musée d’histoire naturelle."
+},
+{
+"text": "Quel film d’animation de 2010 de DreamWorks suit un jeune Viking et son dragon Krokmou ?",
+"options": ["Dragons", "Shrek", "Kung Fu Panda", "Madagascar"],
+"correct": 0,
+"note": "Harold et Krokmou (Toothless)."
+},
+{
+"text": "Dans « How I Met Your Mother », quel est le nom du bar où se retrouvent les amis ?",
+"options": ["MacLaren’s", "Central Perk", "Moe’s", "Paddy’s Pub"],
+"correct": 0,
+"note": "Situé sous l’appartement de Ted et Marshall."
+},
+{
+"text": "Quel réalisateur a signé « E.T. », « Jurassic Park » et « Indiana Jones » ?",
+"options": ["Steven Spielberg", "George Lucas", "James Cameron", "Robert Zemeckis"],
+"correct": 0,
+"note": "Un des cinéastes les plus influents de l’histoire."
+},
+{
+"text": "Dans « Kaamelott », qui joue le roi Arthur ?",
+"options": ["Alexandre Astier", "Franck Pitiot", "Jean-Christophe Hembert", "Lionnel Astier"],
+"correct": 0,
+"note": "C’est lui qui a aussi créé et écrit la série."
+},
+{
+"text": "Quel film de 2000 de Ridley Scott se passe dans la Rome antique avec Maximus ?",
+"options": ["Gladiator", "Troie", "300", "Ben-Hur"],
+"correct": 0,
+"note": "Russell Crowe y remporte l’Oscar du meilleur acteur."
+},
+{
+"text": "Dans « Vikings », comment s’appelle le guerrier incarné par Travis Fimmel ?",
+"options": ["Ragnar Lothbrok", "Björn Côtes-de-Fer", "Ivar le Désossé", "Floki"],
+"correct": 0,
+"note": "Le héros des quatre premières saisons."
+},
+{
+"text": "Quel film de 1997 avec Roberto Benigni a gagné l’Oscar du meilleur film étranger ?",
+"options": ["La Vie est belle", "Le Facteur", "Cinema Paradiso", "Gomorra"],
+"correct": 0,
+"note": "Un mélange bouleversant d’humour et de tragédie."
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », qui est le capitaine imperturbable du 99e district ?",
+"options": ["Raymond Holt", "Jake Peralta", "Terry Jeffords", "Charles Boyle"],
+"correct": 0,
+"note": "Interprété par Andre Braugher."
+},
+{
+"text": "Quel acteur incarne Wolverine dans les films « X-Men » ?",
+"options": ["Hugh Jackman", "Ryan Reynolds", "Christian Bale", "Chris Hemsworth"],
+"correct": 0,
+"note": "Un rôle qu’il a tenu pendant plus de 20 ans."
+},
+{
+"text": "Dans « Sherlock » (BBC), quel acteur joue Sherlock Holmes ?",
+"options": ["Benedict Cumberbatch", "Martin Freeman", "Robert Downey Jr.", "Henry Cavill"],
+"correct": 0,
+"note": "Aux côtés de Martin Freeman en Dr Watson."
+},
+{
+"text": "Quel film de 1991 de James Cameron met en scène un robot T-800 revenu du futur ?",
+"options": ["Terminator 2", "Aliens", "Abyss", "True Lies"],
+"correct": 0,
+"note": "Un monument des effets spéciaux."
+},
+{
+"text": "Dans « Prison Break », quel est le prénom du frère tatoué qui veut faire évader Lincoln ?",
+"options": ["Michael Scofield", "Theodore Bagwell", "Fernando Sucre", "Alexander Mahone"],
+"correct": 0,
+"note": "Les plans de la prison sont cachés dans ses tatouages."
+},
+{
+"text": "Quel film d’animation de 2016 de Pixar met en scène un poisson bleu amnésique ?",
+"options": ["Le Monde de Dory", "Le Monde de Nemo", "Luca", "Vaiana"],
+"correct": 0,
+"note": "La suite directe du Monde de Nemo."
+},
+{
+"text": "Dans « Lost », quel est le numéro du vol qui s’écrase sur l’île ?",
+"options": ["Oceanic 815", "Ajira 316", "Pan Am 103", "Flight 42"],
+"correct": 0,
+"note": "Les chiffres maudits : 4, 8, 15, 16, 23, 42."
+},
+{
+"text": "Quel réalisateur a signé « Le Parrain » et « Apocalypse Now » ?",
+"options": ["Francis Ford Coppola", "Martin Scorsese", "Brian De Palma", "Stanley Kubrick"],
+"correct": 0,
+"note": "Un maître du Nouvel Hollywood."
+},
+{
+"text": "Dans « Dexter », quel est le métier de jour du héros ?",
+"options": ["Expert en projections de sang", "Chirurgien", "Avocat pénaliste", "Journaliste"],
+"correct": 0,
+"note": "À la police scientifique de Miami."
+},
+{
+"text": "Quel film français de 1998 avec Jacques Villeret et Thierry Lhermitte se passe autour d’un dîner ?",
+"options": ["Le Dîner de cons", "Le Placard", "Tais-toi !", "La Chèvre"],
+"correct": 0,
+"note": "Il est mignon monsieur Pignon, il est méchant monsieur Brochant."
+},
+{
+"text": "Dans « The Walking Dead », quel est le nom du shérif qui mène le groupe au début ?",
+"options": ["Rick Grimes", "Daryl Dixon", "Negan", "Glenn Rhee"],
+"correct": 0,
+"note": "Interprété par Andrew Lincoln."
+},
+{
+"text": "Quel film de 2004 avec Brad Pitt raconte la guerre de Troie ?",
+"options": ["Troie", "300", "Gladiator", "Alexandre"],
+"correct": 0,
+"note": "Il y incarne Achille."
+},
+{
+"text": "Dans « Grey’s Anatomy », comment s’appelle l’hôpital principal de la série ?",
+"options": ["Grey Sloan Memorial", "Princeton-Plainsboro", "Cook County", "Sacred Heart"],
+"correct": 0,
+"note": "Anciennement Seattle Grace Hospital."
+},
+{
+"text": "Quel acteur incarne Iron Man dans l’univers Marvel (MCU) ?",
+"options": ["Robert Downey Jr.", "Chris Evans", "Mark Ruffalo", "Jeremy Renner"],
+"correct": 0,
+"note": "Lancé en 2008 avec le premier Iron Man."
+},
+{
+"text": "Dans « Dr House », quel symptôme pousse le médecin à boiter et prendre de la Vicodin ?",
+"options": ["Un infarctus musculaire à la jambe", "Un accident de moto", "Une blessure de guerre", "Une chute d’escalade"],
+"correct": 0,
+"note": "Et ce n’est jamais un lupus !"
+},
+{
+"text": "Quel film de 1980 de Stanley Kubrick se déroule dans l’hôtel Overlook isolé par la neige ?",
+"options": ["Shining", "Orange mécanique", "Full Metal Jacket", "Eyes Wide Shut"],
+"correct": 0,
+"note": "Adapté du roman de Stephen King."
+},
+{
+"text": "Dans « Scandal », quel est le métier d’Olivia Pope ?",
+"options": ["Spécialiste en gestion de crise", "Procureure", "Sénatrice", "Médecin légiste"],
+"correct": 0,
+"note": "À Washington D.C."
+},
+{
+"text": "Quel film d’animation de 2015 de Pixar explore les émotions dans la tête d’une fillette ?",
+"options": ["Vice-Versa", "Soul", "Élémentaire", "Coco"],
+"correct": 0,
+"note": "Joie, Tristesse, Colère, Peur et Dégoût."
+},
+{
+"text": "Dans « Buffy contre les vampires », comment s’appelle la ville où vit Buffy ?",
+"options": ["Sunnydale", "Mystic Falls", "Beacon Hills", "Hawkins"],
+"correct": 0,
+"note": "Construite juste au-dessus de la Bouche de l’Enfer."
+},
+{
+"text": "Quel film de 2001 avec Russell Crowe raconte la vie du mathématicien John Nash ?",
+"options": ["Un homme d’exception", "Will Hunting", "Imitation Game", "Une merveilleuse histoire du temps"],
+"correct": 0,
+"note": "Oscar du meilleur film."
+},
+{
+"text": "Dans « Modern Family », quel est le prénom du patriarche remarié à Gloria ?",
+"options": ["Jay Pritchett", "Phil Dunphy", "Cameron Tucker", "Mitchell Pritchett"],
+"correct": 0,
+"note": "Interprété par Ed O’Neill."
+},
+{
+"text": "Quel acteur incarne Deadpool ?",
+"options": ["Ryan Reynolds", "Hugh Jackman", "Chris Pratt", "Paul Rudd"],
+"correct": 0,
+"note": "Connu pour briser constamment le quatrième mur."
+},
+{
+"text": "Dans « Narcos », quel trafiquant colombien est au cœur des deux premières saisons ?",
+"options": ["Pablo Escobar", "El Chapo", "Félix Gallardo", "Amado Carrillo"],
+"correct": 0,
+"note": "À la tête du cartel de Medellín."
+},
+{
+"text": "Quel film de 1994 avec Morgan Freeman et Tim Robbins se déroule à la prison de Shawshank ?",
+"options": ["Les Évadés", "La Ligne verte", "Le Fugitif", "Vol au-dessus d’un nid de coucou"],
+"correct": 0,
+"note": "Classé n°1 sur IMDb depuis des années."
+},
+{
+"text": "Dans « Blacklist », quel est le nom du fugitif le plus recherché qui se rend au FBI ?",
+"options": ["Raymond Reddington", "Harold Cooper", "Tom Keen", "Donald Ressler"],
+"correct": 0,
+"note": "Interprété par James Spader."
+},
+{
+"text": "Quel film de 2014 de Damien Chazelle oppose un jeune batteur de jazz et un professeur tyrannique ?",
+"options": ["Whiplash", "La La Land", "First Man", "Babylon"],
+"correct": 0,
+"note": "Avec Miles Teller et J.K. Simmons."
+},
+{
+"text": "Dans « The Mentalist », quel est le surnom du tueur en série qui obsède Patrick Jane ?",
+"options": ["John le Rouge", "Le Zodiac", "Le Boucher", "Le Caméléon"],
+"correct": 0,
+"note": "Red John en VO."
+},
+{
+"text": "Quel film de 1997 de Gus Van Sant met en scène Matt Damon en génie des maths à Boston ?",
+"options": ["Will Hunting", "Le Cercle des poètes disparus", "À la rencontre de Forrester", "Elephant"],
+"correct": 0,
+"note": "Robin Williams y gagne l’Oscar du meilleur second rôle."
+},
+{
+"text": "Dans « Homeland », quel agent de la CIA est interprété par Claire Danes ?",
+"options": ["Carrie Mathison", "Nicholas Brody", "Saul Berenson", "Peter Quinn"],
+"correct": 0,
+"note": "Une série d’espionnage haletante."
+},
+{
+"text": "Quel film d’animation de 2017 de Pixar célèbre la fête des morts au Mexique ?",
+"options": ["Coco", "Encanto", "La Légende de Manolo", "Soul"],
+"correct": 0,
+"note": "Miguel et la chanson Remember Me."
+},
+{
+"text": "Dans « Twin Peaks », qui a été assassinée au début de la série ?",
+"options": ["Laura Palmer", "Donna Hayward", "Audrey Horne", "Shelly Johnson"],
+"correct": 0,
+"note": "Qui a tué Laura Palmer ?"
+},
+{
+"text": "Quel film de 2006 de Christopher Nolan met en scène une rivalité entre deux magiciens ?",
+"options": ["Le Prestige", "L’Illusionniste", "Insaisissables", "Memento"],
+"correct": 0,
+"note": "Avec Hugh Jackman et Christian Bale."
+},
+{
+"text": "Dans « Six Feet Under », quelle est l’activité familiale des Fisher ?",
+"options": ["Une entreprise de pompes funèbres", "Un restaurant", "Un cabinet d’avocats", "Un garage"],
+"correct": 0,
+"note": "Chaque épisode s’ouvre sur un décès."
+},
+{
+"text": "Quel acteur incarne Maximus dans « Gladiator » ?",
+"options": ["Russell Crowe", "Joaquin Phoenix", "Gerard Butler", "Brad Pitt"],
+"correct": 0,
+"note": "Force et honneur."
+},
+{
+"text": "Dans « Les Soprano », quel est le prénom du parrain de la mafia du New Jersey ?",
+"options": ["Tony Soprano", "Silvio Dante", "Paulie Gualtieri", "Christopher Moltisanti"],
+"correct": 0,
+"note": "Interprété par James Gandolfini."
+},
+{
+"text": "Quel film de 2010 de David Fincher raconte la création de Facebook ?",
+"options": ["The Social Network", "Jobs", "Steve Jobs", "Silicon Valley"],
+"correct": 0,
+"note": "Avec Jesse Eisenberg en Mark Zuckerberg."
+},
+{
+"text": "Dans « Oz », dans quel type d’établissement se déroule la série ?",
+"options": ["Une prison de haute sécurité", "Un hôpital psychiatrique", "Un lycée", "Un sous-marin"],
+"correct": 0,
+"note": "L’une des premières grandes séries dramatiques de HBO."
+},
+{
+"text": "Quel film de 2019 de Bong Joon-ho a remporté la Palme d’or et l’Oscar du meilleur film ?",
+"options": ["Parasite", "Memories of Murder", "Snowpiercer", "Old Boy"],
+"correct": 0,
+"note": "Un thriller social sud-coréen brillant."
+},
+{
+"text": "Dans « Banshee », quelle identité usurpe le héros en arrivant en ville ?",
+"options": ["Celle du shérif", "Celle du maire", "Celle d’un médecin", "Celle d’un pasteur"],
+"correct": 0,
+"note": "Interprété par Antony Starr."
+},
+{
+"text": "Quel film français de 1981 de Gérard Oury ? (Piège : La Grande Vadrouille sort en...)",
+"options": ["1966", "1974", "1981", "1959"],
+"correct": 0,
+"note": "Avec Bourvil et Louis de Funès."
+},
+{
+"text": "Dans « The Leftovers », quel pourcentage de la population mondiale disparaît soudainement ?",
+"options": ["2 %", "10 %", "50 %", "1 %"],
+"correct": 0,
+"note": "Environ 140 millions de personnes."
+},
+{
+"text": "Quel film de 2016 de Mel Gibson raconte l’histoire vraie d’un médecin objecteur de conscience à Okinawa ?",
+"options": ["Tu ne tueras point", "Dunkerque", "1917", "Fury"],
+"correct": 0,
+"note": "Andrew Garfield y joue Desmond Doss."
+},
+{
+"text": "Dans « True Detective » (saison 1), quel duo d’acteurs incarne les deux inspecteurs ?",
+"options": ["Matthew McConaughey et Woody Harrelson", "Colin Farrell et Vince Vaughn", "Mahershala Ali et Stephen Dorff", "Brad Pitt et Morgan Freeman"],
+"correct": 0,
+"note": "En Louisiane."
+},
+{
+"text": "Quel film de 2013 de Denis Villeneuve met en scène Hugh Jackman cherchant sa fille disparue ?",
+"options": ["Prisoners", "Sicario", "Enemy", "Incendies"],
+"correct": 0,
+"note": "Avec aussi Jake Gyllenhaal en inspecteur."
+},
+{
+"text": "Dans « Gomorra », dans quelle ville italienne se déroule principalement la série ?",
+"options": ["Naples", "Palerme", "Rome", "Milan"],
+"correct": 0,
+"note": "Autour de la Camorra."
+},
+{
+"text": "Quel film de 2003 de Quentin Tarantino met en scène un sabre forgé par Hattori Hanzo ?",
+"options": ["Kill Bill : Volume 1", "Pulp Fiction", "Inglourious Basterds", "Django Unchained"],
+"correct": 0,
+"note": "La combinaison jaune est culte."
+},
+{
+"text": "Dans « The Shield », quel est le prénom du policier corrompu incarné par Michael Chiklis ?",
+"options": ["Vic Mackey", "Shane Vendrell", "David Aceveda", "Claudette Wyms"],
+"correct": 0,
+"note": "À la tête de la Strike Team."
+},
+{
+"text": "Quel film de 2009 de Quentin Tarantino se déroule pendant l’occupation allemande en France ?",
+"options": ["Inglourious Basterds", "Django Unchained", "Les Huit Salopards", "La Liste de Schindler"],
+"correct": 0,
+"note": "Christoph Waltz y est inoubliable en Hans Landa."
+},
+{
+"text": "Dans « Sons of Anarchy », comment s’appelle le club de motards ?",
+"options": ["SAMCRO", "The Angels", "Mayans", "Lost MC"],
+"correct": 0,
+"note": "Sons of Anarchy Motorcycle Club, Redwood Original."
+},
+{
+"text": "Quel film de 1995 de Terry Gilliam met en scène Bruce Willis et Brad Pitt ?",
+"options": ["L’Armée des 12 singes", "Brazil", "Le Cinquième Élément", "Pulp Fiction"],
+"correct": 0,
+"note": "Un classique de science-fiction."
+},
+{
+"text": "Dans « Boardwalk Empire », quelle ville est au cœur de la Prohibition ?",
+"options": ["Atlantic City", "Chicago", "New York", "Las Vegas"],
+"correct": 0,
+"note": "Avec Steve Buscemi en Nucky Thompson."
+},
+{
+"text": "Quel film de 2004 de Clint Eastwood met en scène Hilary Swank en boxeuse ?",
+"options": ["Million Dollar Baby", "Gran Torino", "Mystic River", "Invictus"],
+"correct": 0,
+"note": "4 Oscars dont meilleur film."
+},
+{
+"text": "Dans « Rome » (HBO), quels sont les deux soldats au cœur de l’histoire ?",
+"options": ["Lucius Vorenus et Titus Pullo", "Marc Antoine et César", "Brutus et Octave", "Maximus et Commode"],
+"correct": 0,
+"note": "Une série historique spectaculaire."
+},
+{
+"text": "Quel film de 2008 de Clint Eastwood se concentre sur un vétéran grincheux et sa voiture ?",
+"options": ["Gran Torino", "La Mule", "Impardonnables", "Sur la route de Madison"],
+"correct": 0,
+"note": "Dégagez de ma pelouse !"
+},
+{
+"text": "Dans « Justified », quel est le prénom du marshal incarné par Timothy Olyphant ?",
+"options": ["Raylan Givens", "Boyd Crowder", "Art Mullen", "Tim Gutterson"],
+"correct": 0,
+"note": "Un chapeau de cow-boy et une répartie tranchante."
+},
+{
+"text": "Quel film de 2007 des frères Coen met en scène Javier Bardem en tueur au pistolet d’abattage ?",
+"options": ["No Country for Old Men", "Fargo", "The Big Lebowski", "True Grit"],
+"correct": 0,
+"note": "Anton Chigurh."
+},
+{
+"text": "Dans « The Americans », de quel pays sont les deux espions infiltrés aux États-Unis ?",
+"options": ["URSS (Union soviétique)", "Allemagne de l’Est", "Chine", "Cuba"],
+"correct": 0,
+"note": "Pendant la guerre froide."
+},
+{
+"text": "Quel film de 2007 de Paul Thomas Anderson met en scène Daniel Day-Lewis en magnat du pétrole ?",
+"options": ["There Will Be Blood", "No Country for Old Men", "Gangs of New York", "Phantom Thread"],
+"correct": 0,
+"note": "I drink your milkshake !"
+},
+{
+"text": "Dans « Luther », qui incarne l’inspecteur londonien John Luther ?",
+"options": ["Idris Elba", "Tom Hardy", "Benedict Cumberbatch", "Chiwetel Ejiofor"],
+"correct": 0,
+"note": "Un policier aux méthodes expéditives."
+},
+{
+"text": "Quel film de 2011 de Nicolas Winding Refn met en scène Ryan Gosling en cascadeur et chauffeur ?",
+"options": ["Drive", "Only God Forgives", "Blade Runner 2049", "The Place Beyond the Pines"],
+"correct": 0,
+"note": "Le blouson au scorpion est mythique."
+},
+{
+"text": "Dans « Broadchurch », quel duo d’acteurs enquête sur le meurtre du petit Danny ?",
+"options": ["David Tennant et Olivia Colman", "Benedict Cumberbatch et Martin Freeman", "Idris Elba et Ruth Wilson", "Gillian Anderson et Jamie Dornan"],
+"correct": 0,
+"note": "Sur la côte anglaise."
+},
+{
+"text": "Quel film de 2014 de David Fincher adapte le roman « Les Apparences » ?",
+"options": ["Gone Girl", "Zodiac", "Millénium", "Panic Room"],
+"correct": 0,
+"note": "Avec Ben Affleck et Rosamund Pike."
+},
+{
+"text": "Dans « The Fall », quelle actrice joue la commissaire Stella Gibson ?",
+"options": ["Gillian Anderson", "Olivia Colman", "Claire Foy", "Kate Winslet"],
+"correct": 0,
+"note": "Face à Jamie Dornan en tueur en série."
+},
+{
+"text": "Quel film de 2015 de Tom McCarthy suit les journalistes du Boston Globe enquêtant sur l’Église ?",
+"options": ["Spotlight", "Les Hommes du président", "Pentagon Papers", "Zodiac"],
+"correct": 0,
+"note": "Oscar du meilleur film."
+},
+{
+"text": "Dans « Mare of Easttown », quelle actrice incarne la détective Mare Sheehan ?",
+"options": ["Kate Winslet", "Nicole Kidman", "Reese Witherspoon", "Amy Adams"],
+"correct": 0,
+"note": "Dans une petite ville de Pennsylvanie."
+},
+{
+"text": "Quel film de 2017 de Martin McDonagh met en scène Frances McDormand affichant trois panneaux ?",
+"options": ["Three Billboards : Les Panneaux de la vengeance", "Fargo", "Nomadland", "Lady Bird"],
+"correct": 0,
+"note": "Dans la ville fictive d’Ebbing."
+},
+{
+"text": "Dans « Big Little Lies », quelle ville côtière de Californie sert de décor à la série ?",
+"options": ["Monterey", "Santa Barbara", "Malibu", "Carmel"],
+"correct": 0,
+"note": "Avec Nicole Kidman, Reese Witherspoon et Shailene Woodley."
+},
+{
+"text": "Quel film de 2019 de Sam Mendes est monté pour ressembler à un seul plan-séquence ?",
+"options": ["1917", "Dunkerque", "Birdman", "Gravity"],
+"correct": 0,
+"note": "Pendant la Première Guerre mondiale."
+},
+{
+"text": "Dans « Sharp Objects », quelle actrice joue la journaliste Camille Preaker ?",
+"options": ["Amy Adams", "Jessica Chastain", "Emily Blunt", "Charlize Theron"],
+"correct": 0,
+"note": "D’après le roman de Gillian Flynn."
+},
+{
+"text": "Quel film de 2020 de Thomas Vinterberg met en scène Mads Mikkelsen testant un taux d’alcoolémie constant ?",
+"options": ["Drunk", "La Chasse", "Casino Royale", "Polar"],
+"correct": 0,
+"note": "Oscar du meilleur film international."
+},
+{
+"text": "Dans « The Night Of », de quoi est accusé Nasir Khan ?",
+"options": ["Du meurtre d’une jeune femme", "D’un braquage de banque", "D’espionnage", "D’escroquerie"],
+"correct": 0,
+"note": "Une mini-série judiciaire haletante."
+},
+{
+"text": "Quel film de 2016 de Kenneth Lonergan met en scène Casey Affleck en homme brisé par un drame ?",
+"options": ["Manchester by the Sea", "La La Land", "Moonlight", "Fences"],
+"correct": 0,
+"note": "Casey Affleck y remporte l’Oscar du meilleur acteur."
+},
+{
+"text": "Dans « Unbelievable », de quoi traite l’enquête menée par deux inspectrices ?",
+"options": ["D’une série d’agressions sexuelles", "D’un vol de tableau", "D’un trafic de drogue", "D’un incendie criminel"],
+"correct": 0,
+"note": "Inspiré d’une histoire vraie."
+},
+{
+"text": "Quel film de 2016 de Barry Jenkins a remporté l’Oscar du meilleur film après un célèbre quiproquo ?",
+"options": ["Moonlight", "La La Land", "Arrival", "Lion"],
+"correct": 0,
+"note": "Lors de la cérémonie des Oscars 2017."
+},
+{
+"text": "Dans « Ozark », quelle famille blanchit de l’argent pour un cartel mexicain ?",
+"options": ["La famille Byrde", "La famille Shelby", "La famille Roy", "La famille Lannister"],
+"correct": 0,
+"note": "Avec Jason Bateman et Laura Linney."
+},
+{
+"text": "Quel film de 2018 de Alfonso Cuarón suit une employée de maison à Mexico dans les années 70 ?",
+"options": ["Roma", "Gravity", "Les Fils de l’homme", "Y tu mamá también"],
+"correct": 0,
+"note": "Tourné en noir et blanc."
+},
+{
+"text": "Dans « Yellowstone », qui incarne le patriarche John Dutton ?",
+"options": ["Kevin Costner", "Harrison Ford", "Sam Elliott", "Jeff Bridges"],
+"correct": 0,
+"note": "À la tête du plus grand ranch du Montana."
+},
+{
+"text": "Quel film de 2019 de Quentin Tarantino se déroule à Hollywood en 1969 ?",
+"options": ["Once Upon a Time... in Hollywood", "Inglourious Basterds", "Pulp Fiction", "Les Huit Salopards"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio et Brad Pitt."
+},
+{
+"text": "Dans « Severance », comment appelle-t-on la procédure qui sépare les souvenirs du bureau et de la maison ?",
+"options": ["La dissociation (severance)", "L’amnésie", "Le transfert", "La purge"],
+"correct": 0,
+"note": "Une des meilleures séries de science-fiction récentes."
+},
+{
+"text": "Quel film de 2023 de Christopher Nolan raconte la vie du père de la bombe atomique ?",
+"options": ["Oppenheimer", "Tenet", "Dunkerque", "Interstellar"],
+"correct": 0,
+"note": "Cillian Murphy y remporte l’Oscar du meilleur acteur."
+},
+{
+"text": "Dans « Silo », où vit ce qui reste de l’humanité ?",
+"options": ["Dans un immense silo souterrain", "Sous l’océan", "Dans une station spatiale", "En haut des montagnes"],
+"correct": 0,
+"note": "Avec Rebecca Ferguson."
+},
+{
+"text": "Quel film de 2023 de Greta Gerwig met en scène Margot Robbie dans un monde tout rose ?",
+"options": ["Barbie", "La La Land", "Clueless", "Mean Girls"],
+"correct": 0,
+"note": "Un phénomène mondial au box-office."
+},
+{
+"text": "Dans « Shōgun » (2024), quel navigateur anglais arrive au Japon au XVIIe siècle ?",
+"options": ["John Blackthorne", "James Cook", "Francis Drake", "Jack Sparrow"],
+"correct": 0,
+"note": "Une fresque historique acclamée."
+},
+{
+"text": "Quel film français de 2023 de Justine Triet a remporté la Palme d’or à Cannes ?",
+"options": ["Anatomie d’une chute", "La Vie d’Adèle", "Titane", "Entre les murs"],
+"correct": 0,
+"note": "Avec Sandra Hüller."
+},
+{
+"text": "Dans « Fallout » (la série), quel est le numéro de l’abri d’où sort Lucy ?",
+"options": ["Abri 33", "Abri 101", "Abri 111", "Abri 13"],
+"correct": 0,
+"note": "Adaptée de la célèbre saga de jeux vidéo."
+}
+{
+"text": "Dans « Fallout » (la série), quel est le numéro de l’abri d’où sort Lucy ?",
+"options": ["Abri 33", "Abri 101", "Abri 111", "Abri 13"],
+"correct": 0,
+"note": "Adaptée de la célèbre saga de jeux vidéo."
+},
+{
+"text": "Quel film de 1975 de Steven Spielberg a rendu les gens méfiants face à l’océan ?",
+"options": ["Les Dents de la mer", "Orca", "Abyss", "Piranhas"],
+"correct": 0,
+"note": "Le thème musical de John Williams est instantanément reconnaissable."
+},
+{
+"text": "Dans « Better Call Saul », quel est le vrai nom de Saul Goodman ?",
+"options": ["Jimmy McGill", "Howard Hamlin", "Chuck McGill", "Mike Ehrmantraut"],
+"correct": 0,
+"note": "Interprété par Bob Odenkirk."
+},
+{
+"text": "Quel acteur joue le rôle de Forrest Gump ?",
+"options": ["Tom Hanks", "Bill Murray", "Sean Penn", "Kevin Costner"],
+"correct": 0,
+"note": "Deuxième Oscar du meilleur acteur consécutif pour Tom Hanks."
+},
+{
+"text": "Dans « Stranger Things », quel est le plat préféré d’Eleven ?",
+"options": ["Les gaufres Eggo", "Les pancakes", "Les donuts", "Les crêpes"],
+"correct": 0,
+"note": "Un clin d’œil permanent tout au long de la série."
+},
+{
+"text": "Quel réalisateur a signé « Parasite » en 2019 ?",
+"options": ["Bong Joon-ho", "Park Chan-wook", "Yeon Sang-ho", "Kim Jee-woon"],
+"correct": 0,
+"note": "Premier film non anglophone à décrocher l’Oscar du meilleur film."
+},
+{
+"text": "Dans « Game of Thrones », quel est le surnom de Jaime Lannister ?",
+"options": ["Le Régicide", "La Vipère", "Le Limier", "La Montagne"],
+"correct": 0,
+"note": "Pour avoir tué le roi Aerys II Targaryen."
+},
+{
+"text": "Quel film d’animation de 2007 de Pixar met en scène un rat cuisinier à Paris ?",
+"options": ["Ratatouille", "WALL-E", "Là-haut", "Cars"],
+"correct": 0,
+"note": "Rémy aux commandes d’Anton Ego."
+},
+{
+"text": "Dans « Friends », quel est le prénom du singe de Ross dans la saison 1 ?",
+"options": ["Marcel", "Mojo", "César", "Banane"],
+"correct": 0,
+"note": "Il adore écouter « The Lion Sleeps Tonight »."
+},
+{
+"text": "Quel film de 1994 de Quentin Tarantino se termine dans un diner ?",
+"options": ["Pulp Fiction", "Reservoir Dogs", "Jackie Brown", "Kill Bill"],
+"correct": 0,
+"note": "Avec Jules et Honey Bunny."
+},
+{
+"text": "Dans « The Witcher », quel acteur a incarné Geralt de Riv sur les trois premières saisons ?",
+"options": ["Henry Cavill", "Liam Hemsworth", "Orlando Bloom", "Viggo Mortensen"],
+"correct": 0,
+"note": "Le Sorceleur de Blaviken."
+},
+{
+"text": "Quel film français de 2008 avec Kad Merad et Dany Boon a battu des records d’entrées ?",
+"options": ["Bienvenue chez les Ch’tis", "Rien à déclarer", "Supercondriaque", "La Vie scolaire"],
+"correct": 0,
+"note": "Plus de 20 millions d’entrées en salles en France."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du hibou blanc de Harry ?",
+"options": ["Hedwige", "Pattenrond", "Croûtard", "Fumseck"],
+"correct": 0,
+"note": "Offerte par Hagrid pour ses 11 ans."
+},
+{
+"text": "Quel film de 2008 de Christopher Nolan a révélé Heath Ledger en Joker ?",
+"options": ["The Dark Knight", "Batman Begins", "The Dark Knight Rises", "Memento"],
+"correct": 0,
+"note": "Oscar posthume du meilleur second rôle."
+},
+{
+"text": "Dans « Peaky Blinders », quelle est la devise gravée dans les casquettes ?",
+"options": ["Aucune, ce sont des lames de rasoir", "By order of the Peaky Blinders", "No f***ing fighting", "Blood and gold"],
+"correct": 0,
+"note": "Leur signature venait des lames cousues dans la visière."
+},
+{
+"text": "Quel film d’animation de 2009 de Pixar raconte l’histoire d’un vieil homme et de ballons ?",
+"options": ["Là-haut", "WALL-E", "Coco", "Soul"],
+"correct": 0,
+"note": "Carl Fredricksen et Russell."
+},
+{
+"text": "Dans « Dark », combien y a-t-il de cycles temporels principaux ?",
+"options": ["33 ans", "12 ans", "50 ans", "100 ans"],
+"correct": 0,
+"note": "Tout est connecté à Winden."
+},
+{
+"text": "Quel acteur incarne Neo dans « Matrix » ?",
+"options": ["Keanu Reeves", "Brad Pitt", "Tom Cruise", "Matt Damon"],
+"correct": 0,
+"note": "Thomas Anderson."
+},
+{
+"text": "Dans « Breaking Bad », quel est le surnom de Mike Ehrmantraut ?",
+"options": ["Le Nettoyeur", "L’Avocat", "Le Chimiste", "Le Fantôme"],
+"correct": 0,
+"note": "Ancien policier devenu homme de main."
+},
+{
+"text": "Quel film de 1985 de Robert Zemeckis met en scène une DeLorean ?",
+"options": ["Retour vers le futur", "SOS Fantômes", "Blade Runner", "Tron"],
+"correct": 0,
+"note": "1,21 gigowatts !"
+},
+{
+"text": "Dans « Squid Game », quel jeu est le premier à éliminer des joueurs ?",
+"options": ["1, 2, 3 Soleil", "La corde à sauter", "Le tir à la corde", "Les billes"],
+"correct": 0,
+"note": "Sous le regard de la poupée géante."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg se déroule dans un parc de dinosaures ?",
+"options": ["Jurassic Park", "King Kong", "Godzilla", "Congo"],
+"correct": 0,
+"note": "Bienvenue à Jurassic Park."
+},
+{
+"text": "Dans « Sherlock », quel est le prénom du frère aîné de Sherlock Holmes ?",
+"options": ["Mycroft", "Eurus", "Moriarty", "Greg"],
+"correct": 0,
+"note": "Un personnage très haut placé au gouvernement britannique."
+},
+{
+"text": "Quel film de 2012 de Joss Whedon réunit les héros du MCU pour la première fois ?",
+"options": ["Avengers", "Civil War", "Age of Ultron", "Infinity War"],
+"correct": 0,
+"note": "Face à Loki et l’armée Chitauri."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom du patron de Dunder Mifflin Scranton ?",
+"options": ["Michael Scott", "Dwight Schrute", "Jim Halpert", "Stanley Hudson"],
+"correct": 0,
+"note": "Interprété par Steve Carell."
+},
+{
+"text": "Quel film de 1979 de Ridley Scott se passe à bord du Nostromo ?",
+"options": ["Alien", "Blade Runner", "Prometheus", "Sunshine"],
+"correct": 0,
+"note": "Dans l’espace, personne ne vous entend crier."
+},
+{
+"text": "Dans « Lost », quel est le nom du mystérieux groupe local ?",
+"options": ["Les Autres", "La Dharma", "Les Survivants", "Les Gardiens"],
+"correct": 0,
+"note": "Menés un temps par Benjamin Linus."
+},
+{
+"text": "Quel film français de 2001 de Jean-Pierre Jeunet se passe à Montmartre ?",
+"options": ["Le Fabuleux Destin d’Amélie Poulain", "Delicatessen", "Un long dimanche de fiançailles", "Micmacs"],
+"correct": 0,
+"note": "Avec Audrey Tautou."
+},
+{
+"text": "Dans « Narcos », quelle agence américaine traque Pablo Escobar ?",
+"options": ["La DEA", "La CIA", "Le MI6", "Interpol"],
+"correct": 0,
+"note": "Avec les agents Murphy et Peña."
+},
+{
+"text": "Quel film de 2001 de Peter Jackson ouvre la trilogie « Le Seigneur des Anneaux » ?",
+"options": ["La Communauté de l’Anneau", "Les Deux Tours", "Le Retour du Roi", "Un voyage inattendu"],
+"correct": 0,
+"note": "De la Comté jusqu’au Mordor."
+},
+{
+"text": "Dans « Dexter », quel est le prénom de la sœur de Dexter Morgan ?",
+"options": ["Debra", "Rita", "Hannah", "Maria"],
+"correct": 0,
+"note": "Inspectrice à Miami Metro."
+},
+{
+"text": "Quel film de 1995 de David Fincher met en scène deux détectives face à sept péchés capitaux ?",
+"options": ["Seven", "Zodiac", "Fight Club", "Panic Room"],
+"correct": 0,
+"note": "Brad Pitt et Morgan Freeman."
+},
+{
+"text": "Dans « Kaamelott », quel est le titre de Perceval ?",
+"options": ["Chevalier de Galles", "Roi de Bretagne", "Duc d’Aquitaine", "Comte de Carmélide"],
+"correct": 0,
+"note": "C’est pas faux."
+},
+{
+"text": "Quel film d’animation de 2003 de Pixar suit un poisson-clown ?",
+"options": ["Le Monde de Nemo", "Monstres & Cie", "Cars", "Toy Story 2"],
+"correct": 0,
+"note": "Marin traverse l’océan pour retrouver son fils."
+},
+{
+"text": "Dans « The Walking Dead », quelle arme iconique utilise Daryl Dixon ?",
+"options": ["Une arbalète", "Un katana", "Une batte barbelée", "Un fusil à pompe"],
+"correct": 0,
+"note": "Un personnage devenu pilier de la série."
+},
+{
+"text": "Quel film de 2010 de Christopher Nolan joue avec les niveaux de rêves ?",
+"options": ["Inception", "Tenet", "Interstellar", "Dunkerque"],
+"correct": 0,
+"note": "Dom Cobb et sa toupie."
+},
+{
+"text": "Dans « How I Met Your Mother », quel objet bleu Ted vole-t-il lors du premier rendez-vous ?",
+"options": ["Un cor d’harmonie bleu", "Un parapluie jaune", "Une cravate canard", "Un vinyle"],
+"correct": 0,
+"note": "Qu’il finit par offrir à Robin."
+},
+{
+"text": "Quel film de 1997 de James Cameron raconte le naufrage du RMS Titanic ?",
+"options": ["Titanic", "Abyss", "Poséidon", "Master and Commander"],
+"correct": 0,
+"note": "Jack et Rose."
+},
+{
+"text": "Dans « Vikings », quel est le nom du bateau-dragon de Ragnar ?",
+"options": ["Un drakkar", "Une caravelle", "Une galère", "Un galion"],
+"correct": 0,
+"note": "Les navires emblématiques des Vikings."
+},
+{
+"text": "Quel film de 2014 de Wes Anderson se passe dans un hôtel alpin ?",
+"options": ["The Grand Budapest Hotel", "Moonrise Kingdom", "French Dispatch", "Asteroid City"],
+"correct": 0,
+"note": "Avec Gustave H. et Zéro."
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », quel est le surnom de Jake Peralta ?",
+"options": ["Le génie du 99", "Le capitaine", "Le sergent", "Le doyen"],
+"correct": 0,
+"note": "Toujours prêt pour le braquage d’Halloween."
+},
+{
+"text": "Quel film de 1982 de Ridley Scott se déroule dans un Los Angeles futuriste et pluvieux ?",
+"options": ["Blade Runner", "Alien", "Dune", "Brazil"],
+"correct": 0,
+"note": "Rick Deckard et les réplicants."
+},
+{
+"text": "Dans « Prison Break », quel est le prénom du frère aîné de Michael ?",
+"options": ["Lincoln Burrows", "Fernando Sucre", "Theodore Bagwell", "Brad Bellick"],
+"correct": 0,
+"note": "Condamné à mort à tort."
+},
+{
+"text": "Quel film de 2001 de Hayao Miyazaki suit Chihiro dans un monde d’esprits ?",
+"options": ["Le Voyage de Chihiro", "Princesse Mononoké", "Totoro", "Kiki"],
+"correct": 0,
+"note": "Les bains de Yubaba."
+},
+{
+"text": "Dans « Grey’s Anatomy », quel est le surnom de Meredith Grey ?",
+"options": ["La Méduse", "La Tornade", "La Princesse", "La Chirurgienne"],
+"correct": 0,
+"note": "Un surnom donné par Cristina Yang."
+},
+{
+"text": "Quel film de 1994 de Luc Besson suit un tueur à gages et une fillette ?",
+"options": ["Léon", "Nikita", "Taxi", "Le Cinquième Élément"],
+"correct": 0,
+"note": "Avec Jean Reno et Natalie Portman."
+},
+{
+"text": "Dans « Dr House », quel est le prénom du meilleur ami oncologue de House ?",
+"options": ["James Wilson", "Eric Foreman", "Robert Chase", "Chris Taub"],
+"correct": 0,
+"note": "Interprété par Robert Sean Leonard."
+},
+{
+"text": "Quel film de 2016 de Denis Villeneuve met en scène des vaisseaux extraterrestres ovales ?",
+"options": ["Premier Contact (Arrival)", "Blade Runner 2049", "Dune", "Sicario"],
+"correct": 0,
+"note": "Avec Amy Adams en linguiste."
+},
+{
+"text": "Dans « Modern Family », quel est le prénom du père de famille fan de magie ?",
+"options": ["Phil Dunphy", "Jay Pritchett", "Mitchell Pritchett", "Cameron Tucker"],
+"correct": 0,
+"note": "Agent immobilier au grand cœur."
+},
+{
+"text": "Quel film de 2021 de Denis Villeneuve adapte le roman de Frank Herbert ?",
+"options": ["Dune", "Fondation", "Solaris", "Matrix Resurrections"],
+"correct": 0,
+"note": "Sur la planète Arrakis."
+},
+{
+"text": "Dans « Buffy », quel est le nom du vampire qui a une âme et aide Buffy ?",
+"options": ["Angel", "Dracula", "Lestat", "Nosferatu"],
+"correct": 0,
+"note": "Il a même eu sa propre série dérivée."
+}
+{
+"text": "Dans « Buffy », quel est le nom du vampire qui a une âme et aide Buffy ?",
+"options": ["Angel", "Dracula", "Lestat", "Nosferatu"],
+"correct": 0,
+"note": "Il a même eu sa propre série dérivée."
+},
+{
+"text": "Dans « Pulp Fiction », quel est le contenu de la mallette dorée ?",
+"options": ["Rien de précisé à l’écran", "Des lingots d’or", "Les diamants de Reservoir Dogs", "Le passeport de Vincent"],
+"correct": 0,
+"note": "Le mystère reste entier pour laisser libre cours aux théories."
+},
+{
+"text": "Quel film d’animation de 2016 de Disney met en scène un lapin policier et un renard ?",
+"options": ["Zootopie", "Vaiana", "Coco", "Encanto"],
+"correct": 0,
+"note": "Judy Hopps et Nick Wilde."
+},
+{
+"text": "Dans « Game of Thrones », quelle est la devise de la maison Stark ?",
+"options": ["L’hiver vient", "Je suis le sang et le feu", "Écoute-moi rugir", "Nous ne semons pas"],
+"correct": 0,
+"note": "Winter is coming."
+},
+{
+"text": "Quel acteur joue le rôle de Tony Montana dans « Scarface » (1983) ?",
+"options": ["Al Pacino", "Robert De Niro", "Joe Pesci", "Harvey Keitel"],
+"correct": 0,
+"note": "Réalisé par Brian De Palma."
+},
+{
+"text": "Dans « Friends », quel est le métier de Joey Tribbiani ?",
+"options": ["Acteur", "Chef cuisinier", "Paléontologue", "Journaliste"],
+"correct": 0,
+"note": "Célèbre pour son rôle du Dr Drake Ramoray."
+},
+{
+"text": "Quel film de 2000 de Ridley Scott a valu l’Oscar à Russell Crowe ?",
+"options": ["Gladiator", "American Gangster", "Robin des Bois", "Mensonges d’État"],
+"correct": 0,
+"note": "Maximus Decimus Meridius."
+},
+{
+"text": "Dans « Breaking Bad », quelle est la couleur de la méthamphétamine produite par Walter ?",
+"options": ["Bleue", "Verte", "Rouge", "Blanche"],
+"correct": 0,
+"note": "Sa signature visuelle dans toute la série."
+},
+{
+"text": "Quel film de 1984 de James Cameron a lancé la saga « Terminator » ?",
+"options": ["Terminator", "Aliens", "Predator", "Robocop"],
+"correct": 0,
+"note": "Avec Arnold Schwarzenegger en cyborg."
+},
+{
+"text": "Dans « Harry Potter », quel est le prénom du directeur de Poudlard ?",
+"options": ["Albus", "Severus", "Remus", "Gellert"],
+"correct": 0,
+"note": "Albus Percival Wulfric Brian Dumbledore."
+},
+{
+"text": "Quel réalisateur a signé « Les Affranchis » (1990) ?",
+"options": ["Martin Scorsese", "Francis Ford Coppola", "Brian De Palma", "Sidney Lumet"],
+"correct": 0,
+"note": "Avec Ray Liotta, Robert De Niro et Joe Pesci."
+},
+{
+"text": "Dans « Stranger Things », quel est le nom du monstre principal de la saison 1 ?",
+"options": ["Le Démogorgon", "Vecna", "Le Flagelleur mental", "Le Wendigo"],
+"correct": 0,
+"note": "Venue du Monde à l’Envers."
+},
+{
+"text": "Quel film d’animation de 2001 de Pixar suit deux monstres dans une usine à cris ?",
+"options": ["Monstres & Cie", "Toy Story 2", "Cars", "Ratatouille"],
+"correct": 0,
+"note": "Sulli et Bob Razowski."
+},
+{
+"text": "Dans « The Boys », quel est le nom du chef des Sept ?",
+"options": ["Le Protecteur (Homelander)", "Black Noir", "Protecteur", "Le Profond"],
+"correct": 0,
+"note": "Interprété par Antony Starr."
+},
+{
+"text": "Quel film de 1972 de Francis Ford Coppola suit la famille Corleone ?",
+"options": ["Le Parrain", "Scarface", "Il était une fois en Amérique", "Casino"],
+"correct": 0,
+"note": "Avec Marlon Brando et Al Pacino."
+},
+{
+"text": "Dans « Sherlock Holmes », quel est le nom de son fidèle compagnon médecin ?",
+"options": ["John Watson", "Mycroft", "Lestrade", "Moriarty"],
+"correct": 0,
+"note": "Élémentaire, mon cher Watson."
+},
+{
+"text": "Quel film de 2014 de Damien Chazelle suit un jeune batteur de jazz ?",
+"options": ["Whiplash", "La La Land", "Babylon", "First Man"],
+"correct": 0,
+"note": "Face au professeur Terence Fletcher."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le prénom du chef de famille ?",
+"options": ["Thomas", "Arthur", "John", "Michael"],
+"correct": 0,
+"note": "Tommy Shelby, joué par Cillian Murphy."
+},
+{
+"text": "Quel film d’animation de 1995 de Disney raconte l’histoire d’une princesse amérindienne ?",
+"options": ["Pocahontas", "Mulan", "Hercule", "Tarzan"],
+"correct": 0,
+"note": "Avec l’air « L’Air du vent »."
+},
+{
+"text": "Dans « Squid Game », quel est le numéro du joueur principal Gi-hun ?",
+"options": ["456", "001", "218", "067"],
+"correct": 0,
+"note": "Le dernier joueur de la liste."
+},
+{
+"text": "Quel film de 1999 de M. Night Shyamalan se termine par « Je vois des gens qui sont morts » ?",
+"options": ["Sixième Sens", "Incassable", "Signes", "Le Village"],
+"correct": 0,
+"note": "Avec Bruce Willis et Haley Joel Osment."
+},
+{
+"text": "Dans « The Mandalorian », quel est le surnom donné à Grogu par les fans ?",
+"options": ["Baby Yoda", "Mini Grogu", "Petit Jedi", "Yoda Jr."],
+"correct": 0,
+"note": "Devenu un phénomène mondial dès 2019."
+},
+{
+"text": "Quel film français de 2011 de Michel Hazanavicius est muet et en noir et blanc ?",
+"options": ["The Artist", "OSS 117", "La Classe américaine", "Le Hazanavicius"],
+"correct": 0,
+"note": "Oscar du meilleur film en 2012."
+},
+{
+"text": "Dans « Dexter », dans quelle ville travaille le héros ?",
+"options": ["Miami", "Chicago", "Seattle", "Boston"],
+"correct": 0,
+"note": "À la police scientifique de Miami Metro."
+},
+{
+"text": "Quel film de 1988 de Hayao Miyazaki met en scène deux sœurs et un esprit de la forêt ?",
+"options": ["Mon voisin Totoro", "Kiki la petite sorcière", "Ponyo", "Porco Rosso"],
+"correct": 0,
+"note": "Un classique absolu du studio Ghibli."
+},
+{
+"text": "Dans « How I Met Your Mother », quel est le métier de Barney Stinson ?",
+"options": ["Il travaille dans une banque (détails flous)", "Barman", "Architecte", "Avocat"],
+"correct": 0,
+"note": "« S’il te plaît » et « Légendaire »."
+},
+{
+"text": "Quel film de 2004 de Michel Gondry explore l’effacement des souvenirs amoureux ?",
+"options": ["Eternal Sunshine of the Spotless Mind", "La Science des rêves", "Soyez sympas, rembobinez", "Mood Indigo"],
+"correct": 0,
+"note": "Avec Jim Carrey et Kate Winslet."
+},
+{
+"text": "Dans « Vikings », quel est le prénom du fils aîné de Ragnar Lothbrok ?",
+"options": ["Bjorn", "Ivar", "Ubbe", "Hvitserk"],
+"correct": 0,
+"note": "Bjorn Côtes-de-Fer."
+},
+{
+"text": "Quel film de 1977 de George Lucas a lancé « Star Wars » ?",
+"options": ["Un nouvel espoir", "L’Empire contre-attaque", "Le Retour du Jedi", "La Menace fantôme"],
+"correct": 0,
+"note": "Épisode IV."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom de la réceptionniste ?",
+"options": ["Pam Beesly", "Angela Martin", "Kelly Kapoor", "Holly Flax"],
+"correct": 0,
+"note": "Interprétée par Jenna Fischer."
+},
+{
+"text": "Quel film de 2013 d’Alfonso Cuarón se déroule dans l’espace après un accident de navette ?",
+"options": ["Gravity", "Interstellar", "Seul sur Mars", "Ad Astra"],
+"correct": 0,
+"note": "Avec Sandra Bullock et George Clooney."
+},
+{
+"text": "Dans « Narcos », quel cartel est au centre de la saison 3 ?",
+"options": ["Le cartel de Cali", "Le cartel de Juárez", "Le cartel du Golfe", "Le cartel de Sinaloa"],
+"correct": 0,
+"note": "Après la chute de Medellín."
+},
+{
+"text": "Quel film de 1990 de Martin Scorsese suit Henry Hill dans la mafia ?",
+"options": ["Les Affranchis", "Casino", "Mean Streets", "The Irishman"],
+"correct": 0,
+"note": "Goodfellas."
+},
+{
+"text": "Dans « Friends », quel est le nom du café où les amis se retrouvent ?",
+"options": ["Central Perk", "Molly’s", "MacLaren’s", "Luke’s"],
+"correct": 0,
+"note": "Avec le célèbre canapé orange."
+},
+{
+"text": "Quel film de 2017 de Jordan Peele est un thriller horrifique sur le racisme ?",
+"options": ["Get Out", "Us", "Nope", "Candyman"],
+"correct": 0,
+"note": "Oscar du meilleur scénario original."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom du loup géant de Jon Snow ?",
+"options": ["Fantôme", "Été", "Nymeria", "Vent Gris"],
+"correct": 0,
+"note": "Un loup albinos silencieux."
+},
+{
+"text": "Quel film de 1980 de Stanley Kubrick se déroule dans un hôtel isolé ?",
+"options": ["Shining", "Orange mécanique", "Full Metal Jacket", "Eyes Wide Shut"],
+"correct": 0,
+"note": "« Voici Johnny ! »"
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom de la femme de Walter White ?",
+"options": ["Skyler", "Marie", "Jane", "Andrea"],
+"correct": 0,
+"note": "Interprétée par Anna Gunn."
+},
+{
+"text": "Quel film d’animation de 2008 de Pixar met en scène un petit robot nettoyeur ?",
+"options": ["WALL-E", "Ratatouille", "Là-haut", "Cars"],
+"correct": 0,
+"note": "Sur une Terre abandonnée."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du train qui mène à Poudlard ?",
+"options": ["Poudlard Express", "Hogwarts Flyer", "Express de Londres", "Night Bus"],
+"correct": 0,
+"note": "Il part de la voie 9 ¾."
+},
+{
+"text": "Quel film de 1994 de Robert Zemeckis met en scène un banc public célèbre ?",
+"options": ["Forrest Gump", "Cast Away", "Contact", "Beowulf"],
+"correct": 0,
+"note": "« La vie, c’est comme une boîte de chocolats. »"
+},
+{
+"text": "Dans « Stranger Things », quel est le prénom du shérif de Hawkins ?",
+"options": ["Jim Hopper", "Bob Newby", "Murray Bauman", "Sam Owens"],
+"correct": 0,
+"note": "Interprété par David Harbour."
+},
+{
+"text": "Quel film de 2006 de Christopher Nolan suit deux magiciens rivaux ?",
+"options": ["Le Prestige", "L’Illusionniste", "Insomnia", "Memento"],
+"correct": 0,
+"note": "Avec Hugh Jackman et Christian Bale."
+},
+{
+"text": "Dans « The Walking Dead », quel est le nom du groupe de Rick au début ?",
+"options": ["Les Survivants d’Atlanta", "Les Sauveurs", "La Colline", "Le Royaume"],
+"correct": 0,
+"note": "Avant de s’installer à Alexandria."
+},
+{
+"text": "Quel film français de 1998 de Gérard Pirès a lancé une saga de courses de taxi ?",
+"options": ["Taxi", "Yamakasi", "Banlieue 13", "Coursier"],
+"correct": 0,
+"note": "Avec Samy Naceri et Frédéric Diefenthal."
+},
+{
+"text": "Dans « Lost », quels sont les célèbres chiffres maudits ?",
+"options": ["4, 8, 15, 16, 23, 42", "1, 2, 3, 4, 5, 6", "7, 14, 21, 28, 35, 42", "3, 6, 9, 12, 15, 18"],
+"correct": 0,
+"note": "À entrer dans l’ordinateur toutes les 108 minutes."
+},
+{
+"text": "Quel film de 2015 de George Miller est une course-poursuite post-apocalyptique ?",
+"options": ["Mad Max : Fury Road", "Book of Eli", "Snowpiercer", "Oblivion"],
+"correct": 0,
+"note": "Avec Charlize Theron et Tom Hardy."
+},
+{
+"text": "Dans « Dark », quel est le prénom du protagoniste principal ?",
+"options": ["Jonas Kahnwald", "Ulrich Nielsen", "Mikkel Nielsen", "Peter Doppler"],
+"correct": 0,
+"note": "Au cœur de la boucle temporelle."
+},
+{
+"text": "Quel film d’animation de 2017 de Pixar se passe pendant Día de los Muertos ?",
+"options": ["Coco", "Encanto", "Luca", "Soul"],
+"correct": 0,
+"note": "Miguel et sa guitare."
+},
+{
+"text": "Dans « Better Call Saul », quel est le prénom de l’avocate compagne de Jimmy ?",
+"options": ["Kim Wexler", "Skyler White", "Fran Fine", "Robin Scherbatsky"],
+"correct": 0,
+"note": "Interprétée par Rhea Seehorn."
+},
+{
+"text": "Quel film de 1991 de Jonathan Demme a valu l’Oscar à Anthony Hopkins ?",
+"options": ["Le Silence des agneaux", "Hannibal", "Dragon Rouge", "Seven"],
+"correct": 0,
+"note": "En Hannibal Lecter."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le surnom de la tante qui conseille la famille ?",
+"options": ["Tante Polly", "Tante Maggie", "Tante Grace", "Tante Ada"],
+"correct": 0,
+"note": "Polly Gray, jouée par Helen McCrory."
+},
+{
+"text": "Quel film de 2014 de Christopher Nolan envoie des astronautes à travers un trou de ver ?",
+"options": ["Interstellar", "Gravity", "Sunshine", "Moon"],
+"correct": 0,
+"note": "Cooper et Murph."
+},
+{
+"text": "Dans « Kaamelott », quel est le prénom de la femme d’Arthur ?",
+"options": ["Guenièvre", "Morgane", "Ygerne", "Demetra"],
+"correct": 0,
+"note": "La reine de Bretagne."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg a remporté 7 Oscars ?",
+"options": ["La Liste de Schindler", "Jurassic Park", "Il faut sauver le soldat Ryan", "Hook"],
+"correct": 0,
+"note": "Dont meilleur film et meilleur réalisateur."
+},
+{
+"text": "Dans « The Witcher », quel est le nom de la jument de Geralt ?",
+"options": ["Ablette (Roach)", "Ombregris", "Crinière", "Éclair"],
+"correct": 0,
+"note": "Il appelle toutes ses montures ainsi."
+},
+{
+"text": "Quel film de 2018 de Bradley Cooper met en scène Lady Gaga et un musicien ?",
+"options": ["A Star Is Born", "La La Land", "Bohemian Rhapsody", "Rocketman"],
+"correct": 0,
+"note": "Avec le tube « Shallow »."
+},
+{
+"text": "Dans « Grey’s Anatomy », quel est le nom de l’hôpital ?",
+"options": ["Grey Sloan Memorial", "Sacred Heart", "Princeton-Plainsboro", "County General"],
+"correct": 0,
+"note": "À Seattle."
+},
+{
+"text": "Quel film de 1997 de Roberto Benigni se déroule pendant la Seconde Guerre mondiale ?",
+"options": ["La Vie est belle", "Le Pianiste", "Zone d’intérêt", "Jojo Rabbit"],
+"correct": 0,
+"note": "Un père protège son fils par l’humour."
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », quel est le prénom du capitaine du commissariat ?",
+"options": ["Raymond Holt", "Terry Jeffords", "Charles Boyle", "Gina Linetti"],
+"correct": 0,
+"note": "Interprété par Andre Braugher."
+},
+{
+"text": "Quel film de 2002 de Roman Polanski raconte la survie d’un musicien à Varsovie ?",
+"options": ["Le Pianiste", "La Liste de Schindler", "Valkyrie", "Munich"],
+"correct": 0,
+"note": "Avec Adrien Brody."
+},
+{
+"text": "Dans « Modern Family », quel est le prénom de la femme colombienne de Jay ?",
+"options": ["Gloria", "Claire", "Haley", "Alex"],
+"correct": 0,
+"note": "Interprétée par Sofía Vergara."
+},
+{
+"text": "Quel film de 2019 de Todd Phillips suit Arthur Fleck ?",
+"options": ["Joker", "The Batman", "Birds of Prey", "Suicide Squad"],
+"correct": 0,
+"note": "Lion d’or à Venise."
+},
+{
+"text": "Dans « Prison Break », quel est le tatouage principal de Michael Scofield ?",
+"options": ["Les plans de la prison", "Une carte du monde", "Un dragon", "Un arbre généalogique"],
+"correct": 0,
+"note": "Dissimulé sur le torse et les bras."
+},
+{
+"text": "Quel film d’animation de 2012 de Disney suit une princesse écossaise archère ?",
+"options": ["Rebelle (Brave)", "Raiponce", "La Reine des neiges", "Vaiana"],
+"correct": 0,
+"note": "Mérida."
+},
+{
+"text": "Dans « Dr House », dans quel hôpital travaille le médecin ?",
+"options": ["Princeton-Plainsboro", "Seattle Grace", "Mass General", "St. Jude"],
+"correct": 0,
+"note": "Dans le New Jersey."
+},
+{
+"text": "Quel film de 2003 de Quentin Tarantino est divisé en chapitres d’arts martiaux ?",
+"options": ["Kill Bill : Volume 1", "Django Unchained", "Inglourious Basterds", "Jackie Brown"],
+"correct": 0,
+"note": "Avec Uma Thurman en Mariée."
+},
+{
+"text": "Dans « Vikings », quel est le nom de la première femme de Ragnar ?",
+"options": ["Lagertha", "Aslaug", "Helga", "Astrid"],
+"correct": 0,
+"note": "Une redoutable guerrière au bouclier."
+},
+{
+"text": "Quel film de 2011 de Nicolas Winding Refn met en scène Ryan Gosling en chauffeur ?",
+"options": ["Drive", "Nightcrawler", "Baby Driver", "Bullitt"],
+"correct": 0,
+"note": "Avec la veste à scorpion."
+},
+{
+"text": "Dans « Friends », quel est le prénom du frère jumeau de Phoebe ?",
+"options": ["Frank Jr.", "David", "Mike", "Richard"],
+"correct": 0,
+"note": "Interprété par Giovanni Ribisi."
+},
+{
+"text": "Quel film de 1995 de Michael Mann réunit Al Pacino et Robert De Niro ?",
+"options": ["Heat", "Ronin", "Collateral", "Public Enemies"],
+"correct": 0,
+"note": "La scène du café est restée mythique."
+},
+{
+"text": "Dans « Game of Thrones », qui forge l’épée Aiguille pour Arya ?",
+"options": ["Jon Snow", "Gendry", "Ned Stark", "Tywin Lannister"],
+"correct": 0,
+"note": "Un cadeau d’adieu avant de partir au Mur."
+},
+{
+"text": "Quel film d’animation de 2013 de Disney met en scène Elsa et Anna ?",
+"options": ["La Reine des neiges", "Raiponce", "Vaiana", "Encanto"],
+"correct": 0,
+"note": "Avec le bonhomme de neige Olaf."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom du partenaire de Walter ?",
+"options": ["Jesse Pinkman", "Todd Alquist", "Skinny Pete", "Combo"],
+"correct": 0,
+"note": "« Yeah, science ! »"
+},
+{
+"text": "Quel film de 1986 de Rob Reiner est un conte d’aventure culte ?",
+"options": ["Princess Bride", "Labyrinthe", "Legend", "Willow"],
+"correct": 0,
+"note": "« Bonjour. Je m’appelle Inigo Montoya. »"
+},
+{
+"text": "Dans « Stranger Things », quel est le nom de la petite sœur de Lucas ?",
+"options": ["Erica Sinclair", "Max Mayfield", "Robin Buckley", "Suzie"],
+"correct": 0,
+"note": "Réputée pour ses répliques assassines."
+},
+{
+"text": "Quel film de 2014 de Wes Anderson réunit un casting choral dans un hôtel ?",
+"options": ["The Grand Budapest Hotel", "Isle of Dogs", "Fantastic Mr. Fox", "Rushmore"],
+"correct": 0,
+"note": "Quatre Oscars techniques."
+},
+{
+"text": "Dans « The Boys », quel est le nom du leader des Boys ?",
+"options": ["Billy Butcher", "Hughie Campbell", "Mother’s Milk", "Frenchie"],
+"correct": 0,
+"note": "Interprété par Karl Urban."
+},
+{
+"text": "Quel film de 1976 de Martin Scorsese suit Travis Bickle à New York ?",
+"options": ["Taxi Driver", "Raging Bull", "New York, New York", "After Hours"],
+"correct": 0,
+"note": "Palme d’or à Cannes."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du professeur de potions ?",
+"options": ["Severus Rogue", "Horace Slughorn", "Filius Flitwick", "Sybill Trelawney"],
+"correct": 0,
+"note": "Interprété par Alan Rickman."
+},
+{
+"text": "Quel film de 2009 de James Cameron se déroule sur Pandora ?",
+"options": ["Avatar", "Abyss", "Alita", "Titanic"],
+"correct": 0,
+"note": "Avec les Na’vi."
+},
+{
+"text": "Dans « Sherlock », quel est le nom de l’ennemi juré de Sherlock ?",
+"options": ["Jim Moriarty", "Sebastian Moran", "Charles Magnussen", "Irene Adler"],
+"correct": 0,
+"note": "Consultant criminel."
+},
+{
+"text": "Quel film de 2019 de Sam Mendes est tourné comme un long plan-séquence ?",
+"options": ["1917", "Dunkerque", "Jarhead", "Les Sentiers de la gloire"],
+"correct": 0,
+"note": "Pendant la Première Guerre mondiale."
+},
+{
+"text": "Dans « Peaky Blinders », quelle ville anglaise est le fief du gang ?",
+"options": ["Birmingham", "Manchester", "Leeds", "Sheffield"],
+"correct": 0,
+"note": "Dans les années 1920."
+},
+{
+"text": "Quel film d’animation de 2004 de Pixar suit une famille de super-héros ?",
+"options": ["Les Indestructibles", "Cars", "Monstres & Cie", "WALL-E"],
+"correct": 0,
+"note": "Bob, Hélène, Violette, Flèche et Jack-Jack."
+},
+{
+"text": "Dans « Squid Game », quelle est la forme de l’épreuve du biscuit Dalgona ?",
+"options": ["Parapluie, étoile, cercle, triangle", "Carré, croix, rond, losange", "Cœur, pique, trèfle, carreau", "Lune, soleil, nuage, éclair"],
+"correct": 0,
+"note": "Il faut détourer le motif sans le casser."
+},
+{
+"text": "Quel film de 1998 de Joel et Ethan Coen suit un joueur de bowling ?",
+"options": ["The Big Lebowski", "Fargo", "No Country for Old Men", "Burn After Reading"],
+"correct": 0,
+"note": "Le Dude."
+},
+{
+"text": "Dans « The Mandalorian », quel est le nom du casque en beskar ?",
+"options": ["L’armure mandalorienne", "La coiffe de Boba", "Le heaume de Vader", "La couronne de Mandalore"],
+"correct": 0,
+"note": "Un métal extrêmement résistant."
+},
+{
+"text": "Quel film français de 2006 de Guillaume Canet met en scène François Cluzet ?",
+"options": ["Ne le dis à personne", "Les Petits Mouchoirs", "Tell No One", "Rock’n Roll"],
+"correct": 0,
+"note": "Un thriller adapté d’Harlan Coben."
+},
+{
+"text": "Dans « Dexter », quel est le surnom du tueur en série traqué dans la saison 1 ?",
+"options": ["Le Tueur de glace", "Le Boucher de Bay Harbor", "Trinity", "Le Brain Surgeon"],
+"correct": 0,
+"note": "Le frère caché de Dexter."
+},
+{
+"text": "Quel film de 1997 de Ridley Scott met en scène Demi Moore dans l’armée ?",
+"options": ["À armes égales (G.I. Jane)", "Soldat Jane", "Top Gun", "Platoon"],
+"correct": 0,
+"note": "Jordan O’Neil."
+},
+{
+"text": "Dans « How I Met Your Mother », quel est le nom du bar préféré de la bande ?",
+"options": ["MacLaren’s Pub", "Paddy’s Pub", "Cheers", "Moe’s"],
+"correct": 0,
+"note": "Juste en bas de l’appartement."
+},
+{
+"text": "Quel film de 2012 de Quentin Tarantino se déroule dans le Sud des États-Unis ?",
+"options": ["Django Unchained", "Les Huit Salopards", "Jackie Brown", "Pulp Fiction"],
+"correct": 0,
+"note": "Avec Jamie Foxx et Christoph Waltz."
+},
+{
+"text": "Dans « Vikings », quel est le prénom du frère de Ragnar ?",
+"options": ["Rollo", "Floki", "Athelstan", "Harald"],
+"correct": 0,
+"note": "Un personnage clé aux ambitions complexes."
+},
+{
+"text": "Quel film de 2001 de David Lynch est un puzzle surréaliste à Hollywood ?",
+"options": ["Mulholland Drive", "Lost Highway", "Blue Velvet", "Twin Peaks"],
+"correct": 0,
+"note": "Avec Naomi Watts et Laura Harring."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom du meilleur ami de Dwight ?",
+"options": ["Il n’en a pas vraiment (Mose est son cousin)", "Jim Halpert", "Kevin Malone", "Oscar Martinez"],
+"correct": 0,
+"note": "Sa relation avec Jim est un mélange permanent de rivalité et d’estime."
+},
+{
+"text": "Quel film de 2016 de Damien Chazelle se déroule à Los Angeles avec une chanson culte ?",
+"options": ["La La Land", "Whiplash", "Babylon", "Sing Street"],
+"correct": 0,
+"note": "Mia et Sebastian."
+},
+{
+"text": "Dans « Narcos », quel est le prénom de l’agent de la DEA narrateur ?",
+"options": ["Steve Murphy", "Javier Peña", "Horacio Carrillo", "Gustavo Gaviria"],
+"correct": 0,
+"note": "Avec Javier Peña."
+},
+{
+"text": "Quel film de 1994 de Frank Darabont est tiré d’une nouvelle de Stephen King ?",
+"options": ["Les Évadés", "La Ligne verte", "Stand by Me", "Misery"],
+"correct": 0,
+"note": "Shawshank."
+},
+{
+"text": "Dans « Friends », quel est le prénom de l’ex-fiancé de Rachel laissé à l’autel ?",
+"options": ["Barry Farber", "Paolo", "Tag", "Joshua"],
+"correct": 0,
+"note": "Un orthodontiste."
+},
+{
+"text": "Quel film de 2018 de Denis Villeneuve n’existe pas (piège) ?",
+"options": ["Dune (sorti en 2021)", "Blade Runner 2049 (2017)", "Premier Contact (2016)", "Sicario (2015)"],
+"correct": 0,
+"note": "Dune est bien sorti en 2021 (Partie 1) et 2024 (Partie 2)."
+}
+{
+"text": "Quel film de 1995 de David Fincher se déroule sous une pluie battante avec un tueur en série ?",
+"options": ["Seven", "Zodiac", "Panic Room", "The Game"],
+"correct": 0,
+"note": "Les sept péchés capitaux."
+},
+{
+"text": "Dans « Game of Thrones », quel est le vrai nom de Jon Snow ?",
+"options": ["Aegon Targaryen", "Brandon Stark", "Rhaegar Targaryen", "Eddard Stark"],
+"correct": 0,
+"note": "Révélé dans la saison 7."
+},
+{
+"text": "Quel film d’animation de 2016 de Makoto Shinkai raconte un échange de corps ?",
+"options": ["Your Name", "Weathering With You", "Suzume", "A Silent Voice"],
+"correct": 0,
+"note": "Taki et Mitsuha."
+},
+{
+"text": "Quel acteur joue le rôle de Léon dans le film de Luc Besson (1994) ?",
+"options": ["Jean Reno", "Gérard Depardieu", "Vincent Cassel", "Mathieu Kassovitz"],
+"correct": 0,
+"note": "Aux côtés de Natalie Portman."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom de la chaîne de fast-food de Gus Fring ?",
+"options": ["Los Pollos Hermanos", "El Camino Tacos", "Pollo Loco", "Casa Blanca"],
+"correct": 0,
+"note": "Une couverture parfaite pour son réseau."
+},
+{
+"text": "Quel film de 1982 de Ridley Scott se passe dans un Los Angeles futuriste ?",
+"options": ["Blade Runner", "Alien", "Dune", "Brazil"],
+"correct": 0,
+"note": "Avec Harrison Ford en Rick Deckard."
+},
+{
+"text": "Dans « Friends », quel est le nom du singe de Ross ?",
+"options": ["Marcel", "Charlie", "Hugo", "Bobo"],
+"correct": 0,
+"note": "Il adore écouter « The Lion Sleeps Tonight »."
+},
+{
+"text": "Quel réalisateur a signé « Parasite » (2019), Palme d’or à Cannes ?",
+"options": ["Bong Joon-ho", "Park Chan-wook", "Hirokazu Kore-eda", "Wong Kar-wai"],
+"correct": 0,
+"note": "Premier film non anglophone à gagner l’Oscar du meilleur film."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom de la banque des sorciers ?",
+"options": ["Gringotts", "Beauxbâtons", "Durmstrang", "Pré-au-Lard"],
+"correct": 0,
+"note": "Gardée par des gobelins."
+},
+{
+"text": "Quel film de 2008 de Christopher Nolan met en scène Heath Ledger en Joker ?",
+"options": ["The Dark Knight", "Batman Begins", "The Dark Knight Rises", "Watchmen"],
+"correct": 0,
+"note": "Oscar posthume du meilleur second rôle."
+},
+{
+"text": "Dans « Stranger Things », quel est le plat préféré d’Eleven ?",
+"options": ["Les gaufres Eggo", "Les pancakes", "Les donuts", "Les crêpes"],
+"correct": 0,
+"note": "Un classique de la série."
+},
+{
+"text": "Quel film français de 2001 avec Audrey Tautou se passe à Montmartre ?",
+"options": ["Le Fabuleux Destin d’Amélie Poulain", "Un long dimanche de fiançailles", "Hors de prix", "Coco avant Chanel"],
+"correct": 0,
+"note": "Réalisé par Jean-Pierre Jeunet."
+},
+{
+"text": "Dans « The Witcher », quel est le surnom de Geralt de Riv ?",
+"options": ["Le Loup blanc", "L’Ombre grise", "Le Faucon noir", "Le Corbeau"],
+"correct": 0,
+"note": "À cause de sa chevelure blanche."
+},
+{
+"text": "Quel film de 1994 de Robert Zemeckis met en scène un masque vert ?",
+"options": ["The Mask", "Ace Ventura", "Dumb & Dumber", "Bruce tout-puissant"],
+"correct": 0,
+"note": "Avec Jim Carrey."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le prénom du frère aîné de Tommy ?",
+"options": ["Arthur", "John", "Michael", "Finn"],
+"correct": 0,
+"note": "Interprété par Paul Anderson."
+},
+{
+"text": "Quel film d’animation de 2003 de Pixar suit un petit poisson-clown ?",
+"options": ["Le Monde de Nemo", "Luca", "Soul", "Cars"],
+"correct": 0,
+"note": "À la recherche de Nemo à Sydney."
+},
+{
+"text": "Dans « Sherlock », quel acteur britannique incarne le détective ?",
+"options": ["Benedict Cumberbatch", "Martin Freeman", "Andrew Scott", "Tom Hiddleston"],
+"correct": 0,
+"note": "Avec Martin Freeman en Watson."
+},
+{
+"text": "Quel film de 1979 de Ridley Scott a lancé une franchise culte de science-fiction ?",
+"options": ["Alien", "Star Trek", "Predator", "Tron"],
+"correct": 0,
+"note": "« Dans l’espace, personne ne vous entend crier. »"
+},
+{
+"text": "Dans « Squid Game », quelle est la couleur des combinaisons des gardes ?",
+"options": ["Rose", "Rouge", "Orange", "Violet"],
+"correct": 0,
+"note": "Avec des masques cercle, triangle ou carré."
+},
+{
+"text": "Quel film de 2010 de David Fincher raconte la création de Facebook ?",
+"options": ["The Social Network", "Steve Jobs", "Moneyball", "Margin Call"],
+"correct": 0,
+"note": "Avec Jesse Eisenberg."
+},
+{
+"text": "Dans « Kaamelott », quel est le nom de l’épée d’Arthur ?",
+"options": ["Excalibur", "Durandal", "Joyeuse", "Andúril"],
+"correct": 0,
+"note": "Dans la série, il ne réussit pas toujours à la sortir du rocher."
+},
+{
+"text": "Quel film de 1985 de Robert Zemeckis met en scène une DeLorean ?",
+"options": ["Retour vers le futur", "SOS Fantômes", "Goonies", "Gremlins"],
+"correct": 0,
+"note": "1,21 gigowatts !"
+},
+{
+"text": "Dans « Vikings », quel est le nom du constructeur de bateaux excentrique ?",
+"options": ["Floki", "Rollo", "Athelstan", "Harald"],
+"correct": 0,
+"note": "Il vénère les dieux avec passion."
+},
+{
+"text": "Quel film d’animation de 2009 de Pixar suit un vieil homme et sa maison volante ?",
+"options": ["Là-haut", "WALL-E", "Ratatouille", "Coco"],
+"correct": 0,
+"note": "Carl Fredricksen et Russell."
+},
+{
+"text": "Dans « How I Met Your Mother », quel est le prénom de la mère ?",
+"options": ["Tracy", "Robin", "Lily", "Victoria"],
+"correct": 0,
+"note": "Tracy McConnell."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg met en scène des dinosaures ?",
+"options": ["Jurassic Park", "King Kong", "Godzilla", "Congo"],
+"correct": 0,
+"note": "Sur Isla Nublar."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom du patron de Dunder Mifflin ?",
+"options": ["Michael Scott", "Dwight Schrute", "Jim Halpert", "Toby Flenderson"],
+"correct": 0,
+"note": "Interprété par Steve Carell."
+},
+{
+"text": "Quel film de 2001 de Peter Jackson ouvre la trilogie « Le Seigneur des Anneaux » ?",
+"options": ["La Communauté de l’Anneau", "Les Deux Tours", "Le Retour du Roi", "Un voyage inattendu"],
+"correct": 0,
+"note": "Premier volet de la trilogie."
+},
+{
+"text": "Dans « Dexter », quel est le prénom de la sœur de Dexter ?",
+"options": ["Debra", "Rita", "Hannah", "Lumen"],
+"correct": 0,
+"note": "Inspectrice à Miami Metro."
+},
+{
+"text": "Quel film de 1999 des Wachowski a popularisé le code vert qui tombe ?",
+"options": ["Matrix", "Equilibrium", "Dark City", "Johnny Mnemonic"],
+"correct": 0,
+"note": "Neo, Trinity et Morpheus."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom du continent principal où se déroule l’intrigue ?",
+"options": ["Westeros", "Essos", "Sothoryos", "Valyria"],
+"correct": 0,
+"note": "À l’ouest de la mer étroite."
+},
+{
+"text": "Quel film d’animation de 2007 de Pixar met en scène un rat cuisinier à Paris ?",
+"options": ["Ratatouille", "Les Indestructibles", "Cars", "Rebelle"],
+"correct": 0,
+"note": "Rémy et Linguini."
+},
+{
+"text": "Dans « Breaking Bad », quel est le surnom de l’avocat Saul Goodman ?",
+"options": ["Jimmy McGill", "Mike Ehrmantraut", "Skinny Pete", "Hector Salamanca"],
+"correct": 0,
+"note": "Héros de la série dérivée Better Call Saul."
+},
+{
+"text": "Quel film de 1994 de Quentin Tarantino se termine dans un diner ?",
+"options": ["Pulp Fiction", "Reservoir Dogs", "Jackie Brown", "Kill Bill"],
+"correct": 0,
+"note": "Avec Pumpkin et Honey Bunny."
+},
+{
+"text": "Dans « Stranger Things », quel est le prénom du meilleur ami de Mike disparu en saison 1 ?",
+"options": ["Will Byers", "Dustin Henderson", "Lucas Sinclair", "Jonathan Byers"],
+"correct": 0,
+"note": "À l’origine de l’enquête."
+},
+{
+"text": "Quel film de 1972 de Francis Ford Coppola est célèbre pour sa réplique sur une offre refusée ?",
+"options": ["Le Parrain", "Apocalypse Now", "Conversation secrète", "Scarface"],
+"correct": 0,
+"note": "« Je vais lui faire une offre qu’il ne pourra pas refuser. »"
+},
+{
+"text": "Dans « Friends », quel est le prénom de l’ex-mari de Ross qui est lesbienne ?",
+"options": ["Carol", "Susan", "Emily", "Janice"],
+"correct": 0,
+"note": "La mère de Ben."
+},
+{
+"text": "Quel film de 2019 de Todd Phillips se déroule à Gotham City ?",
+"options": ["Joker", "The Batman", "Batman v Superman", "Suicide Squad"],
+"correct": 0,
+"note": "Avec Joaquin Phoenix."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du hibou blanc d’Harry ?",
+"options": ["Hedwige", "Croûtard", "Pattenrond", "Fumseck"],
+"correct": 0,
+"note": "Un cadeau de Hagrid."
+},
+{
+"text": "Quel film de 1997 de James Cameron a remporté 11 Oscars ?",
+"options": ["Titanic", "Avatar", "Aliens", "Terminator 2"],
+"correct": 0,
+"note": "Égalant le record historique."
+},
+{
+"text": "Dans « The Boys », quel est le nom de la société qui gère les super-héros ?",
+"options": ["Vought International", "Stark Industries", "Wayne Enterprises", "Umbrella Corp"],
+"correct": 0,
+"note": "Une satire mordante du marketing."
+},
+{
+"text": "Quel film d’animation de 2001 de DreamWorks parodie les contes de fées ?",
+"options": ["Shrek", "Madagascar", "Kung Fu Panda", "Dragons"],
+"correct": 0,
+"note": "Avec l’Âne et Fiona."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le nom de la sœur de Tommy ?",
+"options": ["Ada Shelby", "Polly Gray", "Grace Burgess", "Lizzie Stark"],
+"correct": 0,
+"note": "Souvent en décalage avec les méthodes du gang."
+},
+{
+"text": "Quel film de 1984 de John Hughes réunit cinq lycéens en retenue le samedi ?",
+"options": ["Breakfast Club", "Ferris Bueller", "Seize Bougies", "Pretty in Pink"],
+"correct": 0,
+"note": "Un classique du cinéma adolescent."
+},
+{
+"text": "Dans « Lost », quel est le nom de l’avion qui s’écrase sur l’île ?",
+"options": ["Oceanic 815", "Ajira 316", "Air France 006", "Pacific 404"],
+"correct": 0,
+"note": "Entre Sydney et Los Angeles."
+},
+{
+"text": "Quel film de 2013 de Martin Scorsese met en scène Jordan Belfort ?",
+"options": ["Le Loup de Wall Street", "Shutter Island", "Hugo Cabret", "Casino"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio."
+},
+{
+"text": "Dans « Dark », quel est le nom de la ville allemande où se passe l’histoire ?",
+"options": ["Winden", "Berlin", "Munich", "Hambourg"],
+"correct": 0,
+"note": "Entourée d’une centrale nucléaire et d’une forêt."
+},
+{
+"text": "Quel film d’animation de 2010 de Disney suit une princesse aux longs cheveux dorés ?",
+"options": ["Raiponce", "La Reine des neiges", "Vaiana", "Rebelle"],
+"correct": 0,
+"note": "Avec Flynn Rider et Pascal."
+},
+{
+"text": "Dans « Better Call Saul », quel est le nom du frère aîné de Jimmy ?",
+"options": ["Chuck McGill", "Howard Hamlin", "Nacho Varga", "Lalo Salamanca"],
+"correct": 0,
+"note": "Avocat brillant atteint d’hypersensibilité électromagnétique."
+},
+{
+"text": "Quel film de 1995 de Michael Mann se conclut sur un duel nocturne à Los Angeles ?",
+"options": ["Heat", "Collateral", "Miami Vice", "Ali"],
+"correct": 0,
+"note": "Neil McCauley et Vincent Hanna."
+},
+{
+"text": "Dans « Vikings », quel est le nom du moine capturé par Ragnar ?",
+"options": ["Athelstan", "Floki", "Rollo", "Bjorn"],
+"correct": 0,
+"note": "Leur amitié traverse plusieurs saisons."
+},
+{
+"text": "Quel film de 2017 de Christopher Nolan raconte l’évacuation de 1940 ?",
+"options": ["Dunkerque", "1917", "Oppenheimer", "Tenet"],
+"correct": 0,
+"note": "Sur terre, sur mer et dans les airs."
+},
+{
+"text": "Dans « Grey’s Anatomy », quel est le prénom de l’héroïne ?",
+"options": ["Meredith Grey", "Cristina Yang", "Izzie Stevens", "Miranda Bailey"],
+"correct": 0,
+"note": "Interprétée par Ellen Pompeo."
+},
+{
+"text": "Quel film de 1998 de Joel et Ethan Coen se passe en Californie avec un tapis ?",
+"options": ["The Big Lebowski", "Fargo", "Barton Fink", "O’Brother"],
+"correct": 0,
+"note": "« Il liait vraiment la pièce. »"
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », quel est le prénom du détective excentrique ?",
+"options": ["Jake Peralta", "Charles Boyle", "Terry Jeffords", "Raymond Holt"],
+"correct": 0,
+"note": "Interprété par Andy Samberg."
+},
+{
+"text": "Quel film de 2003 de Peter Jackson conclut « Le Seigneur des Anneaux » ?",
+"options": ["Le Retour du Roi", "Les Deux Tours", "La Communauté de l’Anneau", "La Bataille des Cinq Armées"],
+"correct": 0,
+"note": "11 Oscars remportés."
+},
+{
+"text": "Dans « Modern Family », quel est le prénom du père de famille ?",
+"options": ["Phil Dunphy", "Jay Pritchett", "Mitchell Pritchett", "Cameron Tucker"],
+"correct": 0,
+"note": "Agent immobilier enthousiaste."
+},
+{
+"text": "Quel film de 2014 de Denis Villeneuve est un thriller avec Hugh Jackman ?",
+"options": ["Prisoners", "Sicario", "Enemy", "Incendies"],
+"correct": 0,
+"note": "Avec Jake Gyllenhaal."
+},
+{
+"text": "Dans « Prison Break », quel est le prénom du frère condamné à mort ?",
+"options": ["Lincoln Burrows", "Michael Scofield", "Fernando Sucre", "Theodore Bagwell"],
+"correct": 0,
+"note": "Piégé par une conspiration."
+},
+{
+"text": "Quel film d’animation de 2016 de Disney met en scène une navigatrice polynésienne ?",
+"options": ["Vaiana", "Encanto", "Raya", "Luca"],
+"correct": 0,
+"note": "Avec le demi-dieu Maui."
+},
+{
+"text": "Dans « Dr House », quel est le prénom du meilleur ami oncologue de House ?",
+"options": ["James Wilson", "Eric Foreman", "Robert Chase", "Allison Cameron"],
+"correct": 0,
+"note": "Interprété par Robert Sean Leonard."
+},
+{
+"text": "Quel film de 2009 de Quentin Tarantino se déroule pendant la Seconde Guerre mondiale ?",
+"options": ["Inglourious Basterds", "Django Unchained", "Once Upon a Time in Hollywood", "Jackie Brown"],
+"correct": 0,
+"note": "Avec Christoph Waltz en Hans Landa."
+},
+{
+"text": "Dans « Vikings », quel est le nom du fils de Ragnar qui devient roi de Kattegat ?",
+"options": ["Bjorn", "Ivar", "Ubbe", "Hvitserk"],
+"correct": 0,
+"note": "Bjorn Côtes-de-Fer."
+},
+{
+"text": "Quel film de 2015 de Ridley Scott suit un astronaute bloqué sur Mars ?",
+"options": ["Seul sur Mars", "Gravity", "Interstellar", "Sunshine"],
+"correct": 0,
+"note": "Mark Watney, cultivant des pommes de terre."
+},
+{
+"text": "Dans « Friends », quel est le métier de Ross Geller ?",
+"options": ["Paléontologue", "Chef cuisinier", "Acteur", "Journaliste"],
+"correct": 0,
+"note": "Passionné par les dinosaures."
+},
+{
+"text": "Quel film de 1991 de James Cameron est une suite culte de science-fiction ?",
+"options": ["Terminator 2 : Le Jugement dernier", "Aliens", "Predator 2", "Robocop 2"],
+"correct": 0,
+"note": "Avec le T-1000."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom de l’épée en acier valyrien de Ned Stark ?",
+"options": ["Glace", "Griffe", "Venin de Vipère", "Aiguille"],
+"correct": 0,
+"note": "Puis refondue en deux lames."
+},
+{
+"text": "Quel film d’animation de 2021 de Disney se passe en Colombie ?",
+"options": ["Encanto", "Luca", "Coco", "Soul"],
+"correct": 0,
+"note": "La famille Madrigal."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom de l’agent de la DEA beau-frère de Walter ?",
+"options": ["Hank Schrader", "Steve Gomez", "Mike Ehrmantraut", "Todd Alquist"],
+"correct": 0,
+"note": "Collectionneur de minéraux."
+},
+{
+"text": "Quel film de 1980 de Stanley Kubrick se déroule à l’hôtel Overlook ?",
+"options": ["Shining", "Orange mécanique", "Barry Lyndon", "Eyes Wide Shut"],
+"correct": 0,
+"note": "Jack Torrance et le labyrinthe."
+},
+{
+"text": "Dans « Stranger Things », quel est le nom du jeu de rôle de la bande ?",
+"options": ["Donjons & Dragons", "Warhammer", "Magic", "Catan"],
+"correct": 0,
+"note": "D’où viennent les surnoms des monstres."
+},
+{
+"text": "Quel film de 2020 de Christopher Nolan joue avec l’inversion du temps ?",
+"options": ["Tenet", "Inception", "Dunkerque", "Oppenheimer"],
+"correct": 0,
+"note": "Avec John David Washington et Robert Pattinson."
+},
+{
+"text": "Dans « The Boys », quel est le nom de la jeune recrue arrivée dans les Sept en saison 1 ?",
+"options": ["Stella / Starlight", "Maeve", "Stormfront", "Kimiko"],
+"correct": 0,
+"note": "Elle contrôle la lumière."
+},
+{
+"text": "Quel film de 1975 de Steven Spielberg a traumatisé les baigneurs ?",
+"options": ["Les Dents de la mer", "Rencontres du troisième type", "Duel", "Jurassic Park"],
+"correct": 0,
+"note": "Avec le thème musical de John Williams."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du professeur de botanique ?",
+"options": ["Pomona Chourave", "Minerva McGonagall", "Sybill Trelawney", "Rolanda Bibine"],
+"correct": 0,
+"note": "Spécialiste des mandragores."
+},
+{
+"text": "Quel film de 2012 de Joss Whedon réunit les Avengers au cinéma ?",
+"options": ["Avengers", "Iron Man 3", "Civil War", "Age of Ultron"],
+"correct": 0,
+"note": "Face à Loki et son armée."
+},
+{
+"text": "Dans « Sherlock », quel est le nom de l’adresse du détective à Londres ?",
+"options": ["221B Baker Street", "10 Downing Street", "4 Privet Drive", "742 Evergreen Terrace"],
+"correct": 0,
+"note": "Chez Mrs Hudson."
+},
+{
+"text": "Quel film de 2023 de Christopher Nolan retrace la création de la bombe atomique ?",
+"options": ["Oppenheimer", "Dunkerque", "Tenet", "Interstellar"],
+"correct": 0,
+"note": "Avec Cillian Murphy."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le nom du pub appartenant à la famille ?",
+"options": ["The Garrison", "The Red Lion", "The Crown", "The Queen’s Head"],
+"correct": 0,
+"note": "Lieu de rendez-vous et de règlements de comptes."
+},
+{
+"text": "Quel film d’animation de 2012 de Pixar se déroule en Écosse ?",
+"options": ["Rebelle", "Brave", "Coco", "Soul"],
+"correct": 0,
+"note": "Mérida et ses trois petits frères."
+},
+{
+"text": "Dans « Squid Game », quel est le nom de l’inspecteur qui infiltre l’organisation ?",
+"options": ["Hwang Jun-ho", "Cho Sang-woo", "Kang Sae-byeok", "Oh Il-nam"],
+"correct": 0,
+"note": "À la recherche de son frère."
+},
+{
+"text": "Quel film de 1994 de Frank Darabont se déroule en prison avec une affiche de Rita Hayworth ?",
+"options": ["Les Évadés", "La Ligne verte", "Papillon", "Alcatraz"],
+"correct": 0,
+"note": "Shawshank."
+},
+{
+"text": "Dans « The Mandalorian », quel est le nom du chasseur de primes droïde IG-11 ?",
+"options": ["Un droïde assassin reconverti en nounou", "Un droïde astromécano", "Un droïde protocolaire", "Un droïde médical"],
+"correct": 0,
+"note": "L’un des moments forts de la saison 1."
+},
+{
+"text": "Quel film français de 2011 d’Éric Toledano et Olivier Nakache a cartonné au box-office ?",
+"options": ["Intouchables", "Le Sens de la fête", "Samba", "Tellement proches"],
+"correct": 0,
+"note": "Plus de 19 millions d’entrées en France."
+},
+{
+"text": "Dans « Dexter », quel est le code moral transmis par son père adoptif ?",
+"options": ["Le code de Harry", "Le code de Miami", "La règle d’or", "Le pacte du sang"],
+"correct": 0,
+"note": "Pour encadrer ses pulsions."
+},
+{
+"text": "Quel film de 1997 de Luc Besson se passe dans un futur où l’élément clé est une jeune femme ?",
+"options": ["Le Cinquième Élément", "Léon", "Lucy", "Valérian"],
+"correct": 0,
+"note": "Leeloo et Korben Dallas."
+},
+{
+"text": "Dans « How I Met Your Mother », quelle est la réplique fétiche de Barney ?",
+"options": ["Légendaire !", "Bazinga !", "C’est mon dernier mot.", "D’accord, chef."],
+"correct": 0,
+"note": "Legen… wait for it… dary !"
+},
+{
+"text": "Quel film de 2018 de Ryan Coogler se déroule au Wakanda ?",
+"options": ["Black Panther", "Doctor Strange", "Thor: Ragnarok", "Ant-Man"],
+"correct": 0,
+"note": "Avec Chadwick Boseman."
+},
+{
+"text": "Dans « Vikings », quel est le nom du fils de Ragnar surnommé « Désossé » ?",
+"options": ["Ivar", "Bjorn", "Ubbe", "Hvitserk"],
+"correct": 0,
+"note": "Un stratège redoutable."
+},
+{
+"text": "Quel film de 2001 de Hayao Miyazaki suit une fillette dans un monde d’esprits ?",
+"options": ["Le Voyage de Chihiro", "Princesse Mononoké", "Ponyo", "Totoro"],
+"correct": 0,
+"note": "Aux bains publics de Yubaba."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom de la comptable stricte ?",
+"options": ["Angela Martin", "Pam Beesly", "Kelly Kapoor", "Erin Hannon"],
+"correct": 0,
+"note": "Fan absolue de chats."
+},
+{
+"text": "Quel film de 2016 de Denis Villeneuve met en scène des extraterrestres linguistiques ?",
+"options": ["Premier Contact", "Blade Runner 2049", "Dune", "Sicario"],
+"correct": 0,
+"note": "Avec Amy Adams."
+},
+{
+"text": "Dans « Narcos », quel est le surnom de Pablo Escobar ?",
+"options": ["El Patrón", "El Chapo", "El Jefe", "El Doctor"],
+"correct": 0,
+"note": "À la tête du cartel de Medellín."
+},
+{
+"text": "Quel film de 1995 de John Lasseter est le premier long-métrage de Pixar ?",
+"options": ["Toy Story", "1001 Pattes", "Monstres & Cie", "Cars"],
+"correct": 0,
+"note": "Woody et Buzz l’Éclair."
+},
+{
+"text": "Dans « Friends », quel est le nom du chien en porcelaine de Joey et Chandler ?",
+"options": ["Pat", "Rex", "Spike", "Max"],
+"correct": 0,
+"note": "Qui finit cassé lors d’une dispute."
+},
+{
+"text": "Quel film de 2021 de Denis Villeneuve adapte le roman de Frank Herbert ?",
+"options": ["Dune", "Blade Runner 2049", "Premier Contact", "Sicario"],
+"correct": 0,
+"note": "Sur la planète Arrakis."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom du dragon noir de Daenerys ?",
+"options": ["Drogon", "Rhaegal", "Viserion", "Balerion"],
+"correct": 0,
+"note": "Nommé en hommage à Khal Drogo."
+},
+{
+"text": "Quel film d’animation de 2020 de Pixar parle de jazz et d’âme ?",
+"options": ["Soul", "Luca", "Coco", "Onward"],
+"correct": 0,
+"note": "Joe Gardner et 22."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom du laboratoire clandestin sous la blanchisserie ?",
+"options": ["Le Superlab", "La Cave", "Le Bunker", "L’Atelier"],
+"correct": 0,
+"note": "Conçu par Gale Boetticher."
+},
+{
+"text": "Quel film de 1999 de David Fincher met en scène un club secret ?",
+"options": ["Fight Club", "Seven", "Zodiac", "Gone Girl"],
+"correct": 0,
+"note": "Avec Brad Pitt et Edward Norton."
+}
+{
+"text": "Quel film de 1999 de David Fincher met en scène un club secret ?",
+"options": ["Fight Club", "Seven", "Zodiac", "Gone Girl"],
+"correct": 0,
+"note": "Avec Brad Pitt et Edward Norton."
+},
+{
+"text": "Quel film de 1994 de Robert Zemeckis suit un homme sur un banc qui raconte sa vie ?",
+"options": ["Forrest Gump", "Seul au monde", "La Ligne verte", "Le Terminal"],
+"correct": 0,
+"note": "« La vie, c’est comme une boîte de chocolats. »"
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom de l’épée d’Arya Stark ?",
+"options": ["Aiguille", "Glace", "Grand-Griffe", "Oathkeeper"],
+"correct": 0,
+"note": "Offerte par Jon Snow avant son départ."
+},
+{
+"text": "Quel film d’animation de 2017 de Pixar se déroule pendant le Jour des Morts au Mexique ?",
+"options": ["Coco", "Soul", "Encanto", "Luca"],
+"correct": 0,
+"note": "Avec Miguel et sa guitare."
+},
+{
+"text": "Quel réalisateur a signé « Gladiator » (2000) avec Russell Crowe ?",
+"options": ["Ridley Scott", "James Cameron", "Peter Jackson", "Steven Spielberg"],
+"correct": 0,
+"note": "Oscar du meilleur film en 2001."
+},
+{
+"text": "Dans « Friends », quel est le prénom du barista amoureux de Rachel au Central Perk ?",
+"options": ["Gunther", "Barry", "Joshua", "Tag"],
+"correct": 0,
+"note": "Reconnaissable à ses cheveux blonds platine."
+},
+{
+"text": "Quel film de 1990 de Martin Scorsese raconte l’ascension de Henry Hill dans la mafia ?",
+"options": ["Les Affranchis", "Casino", "Le Parrain", "Les Infiltrés"],
+"correct": 0,
+"note": "Avec Robert De Niro, Ray Liotta et Joe Pesci."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom du composé chimique que Walter synthétise ?",
+"options": ["Méthamphétamine bleue", "Amphétamine rouge", "Héroïne blanche", "Ricine"],
+"correct": 0,
+"note": "Célèbre pour sa pureté à 99,1%."
+},
+{
+"text": "Quel film français de 2002 avec Gérard Depardieu et Christian Clavier est réalisé par Alain Chabat ?",
+"options": ["Astérix & Obélix : Mission Cléopâtre", "Astérix contre César", "RRrrr!!!", "La Cité de la peur"],
+"correct": 0,
+"note": "Culte pour ses répliques, dont le monologue d’Otis."
+},
+{
+"text": "Dans « Stranger Things », quel est le nom du centre commercial de la saison 3 ?",
+"options": ["Starcourt Mall", "Hawkins Plaza", "Westfield", "Midtown Mall"],
+"correct": 0,
+"note": "Lieu du grand final de la saison 3."
+},
+{
+"text": "Quel film de 1986 de Tony Scott met en scène des pilotes de chasse de l’US Navy ?",
+"options": ["Top Gun", "Jours de tonnerre", "Aigle de fer", "Hot Shots!"],
+"correct": 0,
+"note": "Tom Cruise dans le rôle de Maverick."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du sortilège pour désarmer un adversaire ?",
+"options": ["Expelliarmus", "Stupéfix", "Lumos", "Alohomora"],
+"correct": 0,
+"note": "Le sort fétiche de Harry."
+},
+{
+"text": "Quel film de 2006 de Martin Scorsese met en scène deux taupes à Boston ?",
+"options": ["Les Infiltrés", "Shutter Island", "Gangs of New York", "Casino"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio et Matt Damon."
+},
+{
+"text": "Dans « The Walking Dead », quel est le nom de la batte de baseball de Negan ?",
+"options": ["Lucille", "Betty", "Martha", "Grace"],
+"correct": 0,
+"note": "Entourée de fil barbelé."
+},
+{
+"text": "Quel film d’animation de 2008 de Pixar suit un petit robot nettoyeur sur Terre ?",
+"options": ["WALL-E", "Là-haut", "Cars", "Ratatouille"],
+"correct": 0,
+"note": "Et sa rencontre avec EVE."
+},
+{
+"text": "Dans « Peaky Blinders », dans quelle ville anglaise opère le gang des Shelby ?",
+"options": ["Birmingham", "Manchester", "Londres", "Liverpool"],
+"correct": 0,
+"note": "Dans le quartier de Small Heath."
+},
+{
+"text": "Quel film de 1995 de Mel Gibson retrace la vie du héros écossais William Wallace ?",
+"options": ["Braveheart", "Gladiator", "Rob Roy", "Le Dernier Samouraï"],
+"correct": 0,
+"note": "« Liberté ! »"
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom du vendeur fan de betteraves ?",
+"options": ["Dwight Schrute", "Jim Halpert", "Kevin Malone", "Stanley Hudson"],
+"correct": 0,
+"note": "Assistant du manager régional."
+},
+{
+"text": "Quel film de 2010 de Christopher Nolan explore l’architecture des rêves ?",
+"options": ["Inception", "Interstellar", "Tenet", "Memento"],
+"correct": 0,
+"note": "La toupie de Dom Cobb."
+},
+{
+"text": "Dans « La Casa de Papel », quel est le vrai nom du Professeur ?",
+"options": ["Sergio Marquina", "Andrés de Fonollosa", "Aníbal Cortés", "Daniel Ramos"],
+"correct": 0,
+"note": "Le cerveau de tous les braquages."
+},
+{
+"text": "Quel film de 1984 d’Ivan Reitman met en scène des chasseurs de fantômes à New York ?",
+"options": ["S.O.S. Fantômes", "Beetlejuice", "Les Goonies", "Gremlins"],
+"correct": 0,
+"note": "Who you gonna call ?"
+},
+{
+"text": "Dans « Vikings », quel est le nom de la première femme de Ragnar Lothbrok ?",
+"options": ["Lagertha", "Aslaug", "Freydis", "Torvi"],
+"correct": 0,
+"note": "Une guerrière légendaire (skjaldmö)."
+},
+{
+"text": "Quel film de 2019 de Sam Mendes est filmé comme un plan-séquence pendant la Première Guerre mondiale ?",
+"options": ["1917", "Dunkerque", "À l’Ouest rien de nouveau", "Fury"],
+"correct": 0,
+"note": "Deux soldats britanniques doivent livrer un message."
+},
+{
+"text": "Dans « How I Met Your Mother », dans quel bar la bande se retrouve-t-elle tout le temps ?",
+"options": ["MacLaren’s Pub", "Paddy’s Pub", "Moe’s Tavern", "Central Perk"],
+"correct": 0,
+"note": "Situé sous l’appartement de Ted et Marshall."
+},
+{
+"text": "Quel film de 1991 de Jonathan Demme met en scène Clarice Starling et Hannibal Lecter ?",
+"options": ["Le Silence des agneaux", "Seven", "Zodiac", "Psychose"],
+"correct": 0,
+"note": "Oscar du meilleur film, réalisateur, acteur, actrice et scénario."
+},
+{
+"text": "Dans « Kaamelott », quel personnage dit souvent « C’est pas faux » ?",
+"options": ["Perceval", "Karadoc", "Léodagan", "Bohort"],
+"correct": 0,
+"note": "Quand il ne comprend pas un mot compliqué."
+},
+{
+"text": "Quel film de 2004 de Michel Gondry met en scène Jim Carrey effaçant ses souvenirs amoureux ?",
+"options": ["Eternal Sunshine of the Spotless Mind", "The Truman Show", "Her", "La Science des rêves"],
+"correct": 0,
+"note": "Avec Kate Winslet en Clementine."
+},
+{
+"text": "Dans « Game of Thrones », quelle est la devise de la maison Stark ?",
+"options": ["L’hiver vient", "Un Lannister paie toujours ses dettes", "Feu et sang", "Nous ne semons pas"],
+"correct": 0,
+"note": "Winter is Coming."
+},
+{
+"text": "Quel film d’animation de 2013 de Disney a popularisé la chanson « Libérée, délivrée » ?",
+"options": ["La Reine des neiges", "Raiponce", "Vaiana", "Rebelle"],
+"correct": 0,
+"note": "Elsa, Anna et Olaf."
+},
+{
+"text": "Dans « Sherlock », quel est le prénom du frère de Sherlock Holmes ?",
+"options": ["Mycroft", "Eurus", "John", "Greg"],
+"correct": 0,
+"note": "Encore plus intelligent que Sherlock selon la série."
+},
+{
+"text": "Quel film de 2014 de Damien Chazelle oppose un batteur de jazz et un professeur tyrannique ?",
+"options": ["Whiplash", "La La Land", "First Man", "Babylon"],
+"correct": 0,
+"note": "J.K. Simmons en Terence Fletcher."
+},
+{
+"text": "Dans « Dexter », quel est le métier officiel de Dexter Morgan à la police de Miami ?",
+"options": ["Expert en projections de sang", "Inspecteur de terrain", "Médecin légiste", "Profileur"],
+"correct": 0,
+"note": "Une couverture idéale."
+},
+{
+"text": "Quel film de 1988 de John McTiernan met en scène John McClane dans le Nakatomi Plaza ?",
+"options": ["Piège de cristal (Die Hard)", "L’Arme fatale", "Predator", "Rambo"],
+"correct": 0,
+"note": "« Yippee-ki-yay ! »"
+},
+{
+"text": "Dans « Friends », quel est le surnom donné à la petite sœur gâtée de Rachel ?",
+"options": ["Jill / Amy", "Monica", "Janice", "Ursula"],
+"correct": 0,
+"note": "Jill (Reese Witherspoon) et Amy (Christina Applegate)."
+},
+{
+"text": "Quel film de 2002 de Steven Spielberg suit un jeune arnaqueur poursuivi par le FBI ?",
+"options": ["Arrête-moi si tu peux", "Minority Report", "Les Évadés", "Heat"],
+"correct": 0,
+"note": "Leonardo DiCaprio et Tom Hanks."
+},
+{
+"text": "Dans « Stranger Things », quel est le nom du jeu vidéo d’arcade favori de Max ?",
+"options": ["Dig Dug", "Pac-Man", "Galaga", "Donkey Kong"],
+"correct": 0,
+"note": "Elle y bat le record de Dustin."
+},
+{
+"text": "Quel film de 2016 de Damien Chazelle est une comédie musicale à Los Angeles ?",
+"options": ["La La Land", "Whiplash", "The Greatest Showman", "A Star Is Born"],
+"correct": 0,
+"note": "Ryan Gosling et Emma Stone."
+},
+{
+"text": "Dans « The Mandalorian », quel est le prénom du petit être vert appelé « Bébé Yoda » ?",
+"options": ["Grogu", "Yoda", "Ahsoka", "Bo-Katan"],
+"correct": 0,
+"note": "Révélé par Ahsoka Tano."
+},
+{
+"text": "Quel film de 1998 de Peter Weir met en scène un homme filmé depuis sa naissance ?",
+"options": ["The Truman Show", "Eternal Sunshine", "Matrix", "Dark City"],
+"correct": 0,
+"note": "Jim Carrey dans un rôle dramatique culte."
+},
+{
+"text": "Dans « Prison Break », quel métier exerce Michael Scofield avant de se faire incarcérer ?",
+"options": ["Ingénieur en génie civil", "Architecte naval", "Avocat", "Policier"],
+"correct": 0,
+"note": "Il a travaillé sur les plans de la prison."
+},
+{
+"text": "Quel film de 2000 de Christopher Nolan est monté à l’envers ?",
+"options": ["Memento", "Insomnia", "Le Prestige", "Inception"],
+"correct": 0,
+"note": "Le héros souffre d’amnésie antérograde."
+},
+{
+"text": "Dans « Squid Game », quel numéro porte le personnage principal Seong Gi-hun ?",
+"options": ["456", "001", "218", "067"],
+"correct": 0,
+"note": "Le tout dernier joueur inscrit."
+},
+{
+"text": "Quel film de 1980 d’Irvin Kershner est considéré par beaucoup comme le meilleur Star Wars ?",
+"options": ["L’Empire contre-attaque", "Un nouvel espoir", "Le Retour du Jedi", "La Revanche des Sith"],
+"correct": 0,
+"note": "La révélation de Dark Vador."
+},
+{
+"text": "Dans « Better Call Saul », quel est le prénom de l’avocate compagne de Jimmy ?",
+"options": ["Kim Wexler", "Skyler White", "Marie Schrader", "Lydia Rodarte"],
+"correct": 0,
+"note": "Un personnage central de la série."
+},
+{
+"text": "Quel film d’animation de 2004 de Pixar met en scène une famille de super-héros ?",
+"options": ["Les Indestructibles", "Cars", "Ratatouille", "Monstres & Cie"],
+"correct": 0,
+"note": "La famille Parr."
+},
+{
+"text": "Dans « Breaking Bad », quelle est la couleur de la voiture de Walter White ?",
+"options": ["Vert pâle (Pontiac Aztek)", "Rouge vif", "Noir mat", "Bleu marine"],
+"correct": 0,
+"note": "Devenue culte malgré son design."
+},
+{
+"text": "Quel film de 2006 de Christopher Nolan raconte la rivalité entre deux magiciens ?",
+"options": ["Le Prestige", "L’Illusionniste", "Insaisissables", "Memento"],
+"correct": 0,
+"note": "Christian Bale et Hugh Jackman."
+},
+{
+"text": "Dans « The Boys », quel est le nom du chef des Boys qui déteste les super-héros ?",
+"options": ["Billy Butcher", "Hughie Campbell", "Frenchie", "Mother’s Milk"],
+"correct": 0,
+"note": "Interprété par Karl Urban."
+},
+{
+"text": "Quel film de 1994 de Luc Besson se déroule à New York avec une petite fille et un tueur à gages ?",
+"options": ["Léon", "Nikita", "Le Cinquième Élément", "Taxi"],
+"correct": 0,
+"note": "Jean Reno et Natalie Portman."
+},
+{
+"text": "Dans « Friends », quel est le nom de la sœur jumelle de Phoebe ?",
+"options": ["Ursula", "Janice", "Carol", "Emily"],
+"correct": 0,
+"note": "Serveuse au restaurant Riff’s."
+},
+{
+"text": "Quel film de 2012 de Quentin Tarantino se déroule dans le Sud des États-Unis avant la guerre de Sécession ?",
+"options": ["Django Unchained", "Inglourious Basterds", "Les Huit Salopards", "Kill Bill"],
+"correct": 0,
+"note": "Jamie Foxx et Christoph Waltz."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom du château de la famille Stark ?",
+"options": ["Winterfell", "Port-Réal", "Peyredragon", "Hautjardin"],
+"correct": 0,
+"note": "Au cœur du Nord."
+},
+{
+"text": "Quel film de 2001 de Baz Luhrmann est une comédie musicale se passant à Paris ?",
+"options": ["Moulin Rouge !", "Gatsby le Magnifique", "Roméo + Juliette", "Australia"],
+"correct": 0,
+"note": "Nicole Kidman et Ewan McGregor."
+},
+{
+"text": "Dans « Dr House », dans quel hôpital fictif travaille Gregory House ?",
+"options": ["Princeton-Plainsboro", "Grey Sloan Memorial", "Sacred Heart", "Cook County"],
+"correct": 0,
+"note": "Dans le New Jersey."
+},
+{
+"text": "Quel film de 1999 de M. Night Shyamalan met en scène Bruce Willis et un enfant qui voit des morts ?",
+"options": ["Sixième Sens", "Incassable", "Signes", "Le Village"],
+"correct": 0,
+"note": "Un twist final resté légendaire."
+},
+{
+"text": "Dans « Vikings », quel est le nom du frère de Ragnar qui trahit son peuple pour les Francs ?",
+"options": ["Rollo", "Floki", "Bjorn", "Ivar"],
+"correct": 0,
+"note": "Il devient duc de Normandie."
+},
+{
+"text": "Quel film d’animation de 2018 de Sony a remporté l’Oscar avec Miles Morales ?",
+"options": ["Spider-Man: New Generation", "Les Nouveaux Héros", "Ralph 2.0", "Dragons 3"],
+"correct": 0,
+"note": "Un style visuel révolutionnaire."
+},
+{
+"text": "Dans « Brooklyn Nine-Nine », quel est le grade de Raymond Holt ?",
+"options": ["Capitaine", "Sergent", "Lieutenant", "Inspecteur"],
+"correct": 0,
+"note": "Le commandant très strict du 99e district."
+},
+{
+"text": "Quel film de 2009 de James Cameron se déroule sur la planète Pandora ?",
+"options": ["Avatar", "Titanic", "Aliens", "Abyss"],
+"correct": 0,
+"note": "Le plus gros succès du box-office mondial."
+},
+{
+"text": "Dans « Lost », quel est le prénom du médecin qui prend souvent les choses en main ?",
+"options": ["Jack Shephard", "James Sawyer", "John Locke", "Sayid Jarrah"],
+"correct": 0,
+"note": "Interprété par Matthew Fox."
+},
+{
+"text": "Quel film de 1993 de Steven Spielberg se déroule dans une usine en Pologne pendant la guerre ?",
+"options": ["La Liste de Schindler", "Le Pianiste", "La Vie est belle", "Il faut sauver le soldat Ryan"],
+"correct": 0,
+"note": "7 Oscars dont meilleur film et réalisateur."
+},
+{
+"text": "Dans « Narcos », quel pays est au cœur des deux premières saisons ?",
+"options": ["Colombie", "Mexique", "Brésil", "Bolivie"],
+"correct": 0,
+"note": "La traque de Pablo Escobar."
+},
+{
+"text": "Quel film de 2017 de Jordan Peele mélange horreur et satire sociale ?",
+"options": ["Get Out", "Us", "Nope", "Hérédité"],
+"correct": 0,
+"note": "Oscar du meilleur scénario original."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom du jeu pratiqué avec des balais ?",
+"options": ["Quidditch", "Blitzball", "Polo aérien", "Gobelins"],
+"correct": 0,
+"note": "Harry y occupe le poste d’attrapeur."
+},
+{
+"text": "Quel film de 2003 de Quentin Tarantino met en scène La Mariée vêtue de jaune ?",
+"options": ["Kill Bill : Volume 1", "Pulp Fiction", "Boulevard de la mort", "Jackie Brown"],
+"correct": 0,
+"note": "Uma Thurman face aux Vipères Assassines."
+},
+{
+"text": "Dans « Stranger Things », quel est le prénom du shérif de Hawkins ?",
+"options": ["Jim Hopper", "Bob Newby", "Sam Owens", "Steve Harrington"],
+"correct": 0,
+"note": "Interprété par David Harbour."
+},
+{
+"text": "Quel film de 2014 de Wes Anderson se déroule dans un hôtel européen fictif ?",
+"options": ["The Grand Budapest Hotel", "Moonrise Kingdom", "Asteroid City", "La Famille Tenenbaum"],
+"correct": 0,
+"note": "Avec Ralph Fiennes en Monsieur Gustave."
+},
+{
+"text": "Dans « Peaky Blinders », quel est le nom de la tante de Tommy qui gère les finances ?",
+"options": ["Polly Gray", "Ada Shelby", "Grace Burgess", "Linda Shelby"],
+"correct": 0,
+"note": "Interprétée par Helen McCrory."
+},
+{
+"text": "Quel film de 1998 de Joel et Ethan Coen met en scène le Dude ?",
+"options": ["The Big Lebowski", "Fargo", "No Country for Old Men", "O’Brother"],
+"correct": 0,
+"note": "Amateur de bowling et de White Russian."
+},
+{
+"text": "Dans « The Witcher », quel est le prénom de la princesse liée à Geralt par la loi de la surprise ?",
+"options": ["Ciri", "Yennefer", "Triss", "Tissaia"],
+"correct": 0,
+"note": "Cirilla de Cintra."
+},
+{
+"text": "Quel film de 2010 de Martin Scorsese se déroule sur une île abritant un hôpital psychiatrique ?",
+"options": ["Shutter Island", "Inception", "Le Loup de Wall Street", "Les Infiltrés"],
+"correct": 0,
+"note": "Avec Leonardo DiCaprio et Mark Ruffalo."
+},
+{
+"text": "Dans « Modern Family », quel est le prénom du grand-père remarié avec Gloria ?",
+"options": ["Jay Pritchett", "Phil Dunphy", "Cameron Tucker", "Mitchell Pritchett"],
+"correct": 0,
+"note": "Interprété par Ed O’Neill."
+},
+{
+"text": "Quel film de 2007 des frères Coen met en scène Anton Chigurh et sa bouteille d’air comprimé ?",
+"options": ["No Country for Old Men", "Fargo", "True Grit", "Burn After Reading"],
+"correct": 0,
+"note": "Oscar du meilleur film en 2008."
+},
+{
+"text": "Dans « La Casa de Papel », quel est le nom de code de la braqueuse jouée par Alba Flores ?",
+"options": ["Nairobi", "Tokyo", "Lisbonne", "Stockholm"],
+"correct": 0,
+"note": "Célèbre pour son « Que la matriarcat commence ! »"
+},
+{
+"text": "Quel film de 2011 de Nicolas Winding Refn met en scène Ryan Gosling en blouson à scorpion ?",
+"options": ["Drive", "Only God Forgives", "The Neon Demon", "Blade Runner 2049"],
+"correct": 0,
+"note": "Avec une bande originale synthwave culte."
+},
+{
+"text": "Dans « Friends », quel est le nom du café où les amis se retrouvent toujours ?",
+"options": ["Central Perk", "MacLaren’s", "Luke’s Diner", "Monk’s Café"],
+"correct": 0,
+"note": "Situé à Greenwich Village."
+},
+{
+"text": "Quel film d’animation de 2001 de Pixar met en scène Sulli et Bob Razowski ?",
+"options": ["Monstres & Cie", "Toy Story 2", "1001 Pattes", "Le Monde de Nemo"],
+"correct": 0,
+"note": "À Monstropolis."
+},
+{
+"text": "Dans « Breaking Bad », quel est le nom du fils de Walter et Skyler ?",
+"options": ["Walter Jr. (Flynn)", "Jesse", "Brock", "Todd"],
+"correct": 0,
+"note": "Grand amateur de petits-déjeuners."
+},
+{
+"text": "Quel film de 1995 de Terry Gilliam envoie Bruce Willis dans le passé pour enquêter sur un virus ?",
+"options": ["L’Armée des 12 singes", "Brazil", "Looper", "Piège de cristal"],
+"correct": 0,
+"note": "Avec Brad Pitt en Jeffrey Goines."
+},
+{
+"text": "Dans « Game of Thrones », qui a poussé Bran Stark par la fenêtre dans l’épisode 1 ?",
+"options": ["Jaime Lannister", "Cersei Lannister", "Tyrion Lannister", "Petyr Baelish"],
+"correct": 0,
+"note": "« Les choses que je fais par amour. »"
+},
+{
+"text": "Quel film de 2018 de Bradley Cooper met en scène Lady Gaga dans son premier grand rôle ?",
+"options": ["A Star Is Born", "House of Gucci", "Joker : Folie à deux", "La La Land"],
+"correct": 0,
+"note": "Porté par le tube « Shallow »."
+},
+{
+"text": "Dans « The Office » (US), quel est le prénom de la réceptionniste devenue vendeuse ?",
+"options": ["Pam Beesly", "Angela Martin", "Kelly Kapoor", "Erin Hannon"],
+"correct": 0,
+"note": "En couple avec Jim Halpert."
+},
+{
+"text": "Quel film de 1996 de Danny Boyle suit des amis toxicomanes à Édimbourg ?",
+"options": ["Trainspotting", "Slumdog Millionaire", "28 jours plus tard", "La Plage"],
+"correct": 0,
+"note": "« Choose life. »"
+},
+{
+"text": "Dans « Squid Game », quel jeu est le tout premier de la compétition ?",
+"options": ["1, 2, 3… Soleil !", "Le tir à la corde", "Les billes", "Le pont de verre"],
+"correct": 0,
+"note": "Avec la poupée géante."
+},
+{
+"text": "Quel film de 2022 des Daniels a remporté 7 Oscars dont le meilleur film ?",
+"options": ["Everything Everywhere All at Once", "Oppenheimer", "CODA", "Dune"],
+"correct": 0,
+"note": "Avec Michelle Yeoh."
+},
+{
+"text": "Dans « How I Met Your Mother », quel métier exerce Ted Mosby ?",
+"options": ["Architecte", "Avocat", "Journaliste", "Publicitaire"],
+"correct": 0,
+"note": "Il finit même par devenir professeur."
+},
+{
+"text": "Quel film de 1992 de Quentin Tarantino réunit des braqueurs aux noms de couleurs ?",
+"options": ["Reservoir Dogs", "Pulp Fiction", "Jackie Brown", "True Romance"],
+"correct": 0,
+"note": "Mr. Blonde, Mr. Orange, Mr. White…"
+},
+{
+"text": "Dans « Sherlock », quel est le nom du grand ennemi de Sherlock Holmes ?",
+"options": ["Jim Moriarty", "Charles Magnussen", "Irene Adler", "Sebastien Moran"],
+"correct": 0,
+"note": "« Miss me? »"
+},
+{
+"text": "Quel film d’animation de 2015 de Pixar explore les émotions dans la tête d’une fillette ?",
+"options": ["Vice-Versa", "Soul", "En avant", "Coco"],
+"correct": 0,
+"note": "Joie, Tristesse, Colère, Peur et Dégoût."
+},
+{
+"text": "Dans « Kaamelott », quel est le nom du roi de Carmélide, père de Guenièvre ?",
+"options": ["Léodagan", "Bohort", "Loth", "Calogrenant"],
+"correct": 0,
+"note": "Surnommé le Sanguinaire."
+},
+{
+"text": "Quel film de 2005 de Christopher Nolan relance la franchise Batman ?",
+"options": ["Batman Begins", "The Dark Knight", "The Batman", "Watchmen"],
+"correct": 0,
+"note": "Christian Bale en Bruce Wayne."
+},
+{
+"text": "Dans « Stranger Things », quel est le nom du lycée des adolescents de la série ?",
+"options": ["Hawkins High School", "Bayside High", "East High", "Sunnydale High"],
+"correct": 0,
+"note": "Les Tigers de Hawkins."
+},
+{
+"text": "Quel film de 2019 de Greta Gerwig adapte le roman classique de Louisa May Alcott ?",
+"options": ["Les Filles du docteur March", "Lady Bird", "Barbie", "Orgueil et Préjugés"],
+"correct": 0,
+"note": "Avec Saoirse Ronan, Florence Pugh et Emma Watson."
+},
+{
+"text": "Dans « Peaky Blinders », quel acteur incarne le chef de gang Tommy Shelby ?",
+"options": ["Cillian Murphy", "Tom Hardy", "Paul Anderson", "Adrien Brody"],
+"correct": 0,
+"note": "Un rôle devenu iconique."
+},
+{
+"text": "Quel film de 1985 de Steven Spielberg se déroule en partie au lycée et met en scène des extraterrestres ? (Piège)",
+"options": ["Rencontres du troisième type (1977)", "E.T. (1982)", "Les Goonies (1985)", "Retour vers le futur (1985)"],
+"correct": 3,
+"note": "Retour vers le futur a été réalisé par Robert Zemeckis (et produit par Spielberg)."
+},
+{
+"text": "Dans « The Boys », quel est le nom du super-héros aquatique parodiant Aquaman ?",
+"options": ["L’Homme-Poisson (The Deep)", "A-Train", "Black Noir", "Homelander"],
+"correct": 0,
+"note": "Souvent ridiculisé par le reste des Sept."
+},
+{
+"text": "Quel film de 2000 de Darren Aronofsky suit quatre personnages plongés dans leurs addictions ?",
+"options": ["Requiem for a Dream", "Black Swan", "The Wrestler", "Mother!"],
+"correct": 0,
+"note": "Célèbre pour sa musique « Lux Aeterna »."
+},
+{
+"text": "Dans « Harry Potter », quel est le nom de la gare où se trouve la voie 9 ¾ ?",
+"options": ["King’s Cross", "Paddington", "Waterloo", "Victoria"],
+"correct": 0,
+"note": "À Londres."
+},
+{
+"text": "Quel film de 2023 de Greta Gerwig met en scène Margot Robbie et Ryan Gosling en poupées ?",
+"options": ["Barbie", "Oppenheimer", "Don’t Worry Darling", "La La Land"],
+"correct": 0,
+"note": "Plus gros succès au box-office de 2023."
+},
+{
+"text": "Dans « Game of Thrones », quel est le nom du loup blanc de Jon Snow ?",
+"options": ["Fantôme (Ghost)", "Nymeria", "Été", "Broussaille"],
+"correct": 0,
+"note": "Un loup géant albinos silencieux."
+}
+
+{
+"text": "Dans « Mensonges d’État » (2008), quel acteur incarne l’agent de la CIA Roger Ferris sur le terrain ?",
+"options": ["Leonardo DiCaprio", "Matt Damon", "Ben Affleck", "Brad Pitt"],
+"correct": 0,
+"note": "Il y donne la réplique à Russell Crowe, son supérieur à Washington."
+},
+{
+"text": "Dans « Training Day » (2001), quel rôle vaut à Denzel Washington l’Oscar du meilleur acteur ?",
+"options": ["Alonzo Harris", "Jake Hoyt", "Robert McCall", "Frank Lucas"],
+"correct": 0,
+"note": "Un flic corrompu des stups de Los Angeles."
+},
+{
+"text": "Dans « La Somme de toutes les peurs » (2002), quel acteur incarne le jeune analyste Jack Ryan ?",
+"options": ["Ben Affleck", "Alec Baldwin", "Harrison Ford", "Chris Pine"],
+"correct": 0,
+"note": "Aux côtés de Morgan Freeman en directeur de la CIA."
+},
+{
+"text": "Dans « À la poursuite d’Octobre Rouge » (1990), quel acteur joue le commandant soviétique Marko Ramius ?",
+"options": ["Sean Connery", "Sam Neill", "Stellan Skarsgård", "Tim Curry"],
+"correct": 0,
+"note": "Il veut faire passer son sous-marin nucléaire à l’Ouest."
+},
+{
+"text": "Dans « Margin Call » (2011), dans quelle institution financière se déroule la nuit précédant la crise de 2008 ?",
+"options": ["Une banque d’investissement", "La Réserve fédérale", "Le Trésor américain", "Un fonds de pension"],
+"correct": 0,
+"note": "Librement inspiré de la chute de Lehman Brothers."
+},
+{
+"text": "Dans « Couvre-feu » (1998), quel acteur joue le général de l’armée américaine qui instaure la loi martiale à New York ?",
+"options": ["Bruce Willis", "Denzel Washington", "Tony Shalhoub", "Mark Wahlberg"],
+"correct": 0,
+"note": "Face à Denzel Washington en agent du FBI."
+},
+{
+"text": "Dans « Le Dernier Samouraï » (2003), quel est le nom du chef samouraï interprété par Ken Watanabe ?",
+"options": ["Katsumoto", "Ujio", "Taka", "Omura"],
+"correct": 0,
+"note": "Qui recueille et forme le capitaine Nathan Algren (Tom Cruise)."
+},
+{
+"text": "Dans « Comme un aimant » (2000), de quelle ville française sont originaires les réalisateurs Kamel Saleh et Akhenaton ?",
+"options": ["Marseille", "Lyon", "Paris", "Toulouse"],
+"correct": 0,
+"note": "Un film culte du quartier du Panier avec une B.O. signée IAM."
+},
+{
+"text": "Dans « Capitaine Phillips » (2013), de quel pays sont originaires les pirates qui attaquent le porte-conteneurs ?",
+"options": ["Somalie", "Yémen", "Nigeria", "Érythrée"],
+"correct": 0,
+"note": "« Look at me. I’m the captain now. »"
+},
+{
+"text": "Dans « Le Parrain » (1972), quel acteur incarne le patriarche Don Vito Corleone ?",
+"options": ["Marlon Brando", "Al Pacino", "Robert De Niro", "James Caan"],
+"correct": 0,
+"note": "Al Pacino joue son fils Michael Corleone."
+},
+{
+"text": "Dans « Plus tard, j’atteindrai les étoiles » (2010), quel écrivain américain est incarné par Ethan Hawke ?",
+"options": ["Benjamin (inspiré d'un tueur/écrivain ?)", "Un poète ?"],
+"correct": 0,
+"note": "Réalisé par Richard Linklater ? Non, il s'agit de l'histoire vraie de José Hernández (A Million Miles Away) !"
+},
+{
+"text": "Dans « Tenet » (2020) de Christopher Nolan, quel phénomène physique permet aux personnages et aux objets d’aller à rebours ?",
+"options": ["L’inversion de l’entropie", "Un trou de ver", "La téléportation quantique", "La cryogénie"],
+"correct": 0,
+"note": "Avec John David Washington et Robert Pattinson."
+},
+{
+"text": "Dans « Contact » (1997) de Robert Zemeckis, quelle actrice joue l’astrophysicienne Ellie Arroway ?",
+"options": ["Jodie Foster", "Amy Adams", "Sandra Bullock", "Sigourney Weaver"],
+"correct": 0,
+"note": "Elle capte un signal extraterrestre venant de l’étoile Véga."
+},
+{
+"text": "Dans « Premier Contact » (Arrival, 2016), quel est le métier de Louise Banks, jouée par Amy Adams ?",
+"options": ["Linguiste", "Physicienne", "Exobiologiste", "Astronaute"],
+"correct": 0,
+"note": "Elle doit déchiffrer la langue circulaire des heptapodes."
+},
+{
+"text": "Dans « X-Files », quel est le prénom du personnage de Gillian Anderson ?",
+"options": ["Dana Scully", "Fox Mulder", "Monica Reyes", "Samantha Mulder"],
+"correct": 0,
+"note": "Médecin légiste et agent du FBI, sceptique face au paranormal."
+},
+{
+"text": "Dans la trilogie originale « Jason Bourne », quel est le vrai nom du programme secret de la CIA qui l’a formé ?",
+"options": ["Treadstone", "Blackbriar", "Outcome", "Larx"],
+"correct": 0,
+"note": "La Mémoire, La Mort et La Vengeance dans la peau."
+},
+{
+"text": "Dans « Casino » (1995), quel est le nom du casino de Las Vegas dirigé par Sam « Ace » Rothstein ?",
+"options": ["Le Tangiers", "Le Bellagio", "Le Mirage", "Le Stardust"],
+"correct": 0,
+"note": "Avec Robert De Niro, Sharon Stone et Joe Pesci."
+},
+{
+"text": "Dans « Les Infiltrés » (2006), quel acteur joue le parrain de la mafia irlandaise de Boston, Frank Costello ?",
+"options": ["Jack Nicholson", "Robert De Niro", "Al Pacino", "Ray Winstone"],
+"correct": 0,
+"note": "Qui a pour taupe Colin Sullivan (Matt Damon) au sein de la police."
+},
+{
+"text": "Dans « La Chute du faucon noir » (2001) de Ridley Scott, dans quelle capitale africaine se déroule la bataille de 1993 ?",
+"options": ["Mogadiscio", "Nairobi", "Khartoum", "Addis-Abeba"],
+"correct": 0,
+"note": "En Somalie."
+},
+{
+"text": "Dans « The Covenant » (2023) de Guy Ritchie, quel acteur joue le sergent John Kinley sauvé par son interprète afghan ?",
+"options": ["Jake Gyllenhaal", "Tom Hardy", "Christian Bale", "Bradley Cooper"],
+"correct": 0,
+"note": "Un film de guerre intense salué pour son réalisme."
+},
+{
+"text": "Dans la série « Monk », quel acteur incarne le détective privé obsessionnel compulsif Adrian Monk ?",
+"options": ["Tony Shalhoub", "Stanley Tucci", "Steve Carell", "Hugh Laurie"],
+"correct": 0,
+"note": "Il enquête à San Francisco tout en cherchant le meurtrier de sa femme."
+},
+{
+"text": "Dans « Independence Day » (1996), quel est le métier du personnage de Jeff Goldblum avant l’invasion alien ?",
+"options": ["Ingénieur informaticien / technicien câble", "Pilote de chasse", "Président des États-Unis", "Astronome"],
+"correct": 0,
+"note": "C’est lui qui trouve le moyen d’injecter un virus dans le vaisseau mère."
+},
+{
+"text": "Dans « The Irishman » (2019), quel acteur incarne le syndicaliste Jimmy Hoffa ?",
+"options": ["Al Pacino", "Robert De Niro", "Joe Pesci", "Harvey Keitel"],
+"correct": 0,
+"note": "Robert De Niro joue Frank Sheeran, le tueur à gages."
+},
+{
+"text": "Dans « Zulu » (2013), dans quel pays se déroule l’enquête policière menée par Forest Whitaker et Orlando Bloom ?",
+"options": ["Afrique du Sud", "Nigeria", "Kenya", "Namibie"],
+"correct": 0,
+"note": "Plus précisément dans la région du Cap."
+},
+{
+"text": "Dans « Antwone Fisher » (2002), qui a réalisé le film et joue le psychiatre de la Navy ?",
+"options": ["Denzel Washington", "Spike Lee", "Antoine Fuqua", "Clint Eastwood"],
+"correct": 0,
+"note": "C’est le tout premier film réalisé par Denzel Washington."
+},
+{
+"text": "Dans « La Recrue » (2003), quel acteur incarne l’instructeur vétéran de la CIA Walter Burke ?",
+"options": ["Al Pacino", "Robert De Niro", "Gene Hackman", "Anthony Hopkins"],
+"correct": 0,
+"note": "Qui recrute Colin Farrell à « La Ferme »."
+},
+{
+"text": "Dans « Trahison » (Traitor, 2008), quel rôle joue Saïd Taghmaoui aux côtés de Don Cheadle ?",
+"options": ["Omar, un membre d’une cellule terroriste", "Un agent du FBI", "Un ambassadeur", "Un journaliste"],
+"correct": 0,
+"note": "Un thriller d’espionnage sur l’infiltration et les agents doubles."
+},
+{
+"text": "Dans « Out of Time » (2003), quel est le métier de Matt Lee Whitlock (Denzel Washington) en Floride ?",
+"options": ["Chef de la police", "Procureur", "Détective privé", "Shérif adjoint"],
+"correct": 0,
+"note": "Il doit prouver son innocence avant que l’enquête ne remonte jusqu’à lui."
+},
+{
+"text": "Dans « Gravity » (2013) d’Alfonso Cuarón, quelle actrice joue le Dr Ryan Stone perdue en orbite ?",
+"options": ["Sandra Bullock", "Jessica Chastain", "Anne Hathaway", "Natalie Portman"],
+"correct": 0,
+"note": "Aux côtés de George Clooney en Matt Kowalski."
+},
+{
+"text": "Dans « USS Alabama » (Crimson Tide, 1995), quel duo d’acteurs s’affronte à bord du sous-marin nucléaire ?",
+"options": ["Denzel Washington et Gene Hackman", "Sean Connery et Alec Baldwin", "Tom Cruise et Jack Nicholson", "Harrison Ford et Liam Neeson"],
+"correct": 0,
+"note": "Un duel tendu entre le commandant et son second autour d’un ordre de tir."
+},
+{
+"text": "Quel film de James Bond de 2006 marque les débuts de Daniel Craig dans le rôle de 007 ?",
+"options": ["Casino Royale", "Quantum of Solace", "Skyfall", "GoldenEye"],
+"correct": 0,
+"note": "La célèbre partie de poker contre Le Chiffre au Monténégro."
+},
+{
+"text": "Dans « Skyfall » (2012), qui est l’antagoniste principal joué par Javier Bardem ?",
+"options": ["Raoul Silva", "Ernst Stavro Blofeld", "Le Chiffre", "Alec Trevelyan"],
+"correct": 0,
+"note": "Un ancien agent du MI6 qui veut se venger de M."
+},
+{
+"text": "Quel acteur a incarné James Bond dans « GoldenEye » (1995) ?",
+"options": ["Pierce Brosnan", "Timothy Dalton", "Roger Moore", "Sean Connery"],
+"correct": 0,
+"note": "Réalisé par Martin Campbell, qui réalisera aussi Casino Royale."
+},
+{
+"text": "Dans « Mourir peut attendre » (2021), dans quel pays James Bond retrouve-t-il Madeleine Swann et sa fille ?",
+"options": ["Norvège", "Italie", "Écosse", "Jamaïque"],
+"correct": 0,
+"note": "Le dernier film de Daniel Craig dans la saga."
 }
 ]
