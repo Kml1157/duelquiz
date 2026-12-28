@@ -178,9 +178,7 @@
 "options": ["Boston Celtics", "Chicago Bulls", "Los Angeles Lakers", "Miami Heat"],
 "correct": 1,
 "note": "Avec laquelle il a gagné 6 titres NBA."
-}
-]
-... existing code ...
+},
 {
 "text": "Quelle équipe NBA a drafté Michael Jordan en 1984 ?",
 "options": ["Boston Celtics", "Chicago Bulls", "Los Angeles Lakers", "Miami Heat"],
