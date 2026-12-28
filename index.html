@@ -67,6 +67,20 @@
     .btn-wa-3d:active:not(:disabled) {
       box-shadow: 0 2px 0 #047857;
     }
+    .btn-msg-3d {
+      background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+      box-shadow: 0 6px 0 #0369a1, 0 12px 24px rgba(2, 132, 199, 0.35);
+    }
+    .btn-msg-3d:active:not(:disabled) {
+      box-shadow: 0 2px 0 #0369a1;
+    }
+    .btn-ig-3d {
+      background: linear-gradient(180deg, #f472b6 0%, #db2777 55%, #9333ea 100%);
+      box-shadow: 0 6px 0 #701a75, 0 12px 24px rgba(219, 39, 119, 0.35);
+    }
+    .btn-ig-3d:active:not(:disabled) {
+      box-shadow: 0 2px 0 #701a75;
+    }
     .btn-soft-3d {
       background: #f1f5f9;
       color: #334155;
@@ -389,6 +403,26 @@
               Défier sur WhatsApp
             </a>
 
+            <div class="grid grid-cols-2 gap-2.5">
+              <button
+                type="button"
+                id="btn-messenger"
+                class="btn-3d btn-msg-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+              >
+                <span>💬</span>
+                <span>Messenger</span>
+              </button>
+
+              <button
+                type="button"
+                id="btn-instagram"
+                class="btn-3d btn-ig-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+              >
+                <span>📸</span>
+                <span>Instagram</span>
+              </button>
+            </div>
+
             <button
               type="button"
               id="btn-copy-link"
@@ -415,8 +449,28 @@
               rel="noopener noreferrer"
               class="btn-3d btn-primary-3d flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-4 text-base font-extrabold text-white"
             >
-              🔁 Envoyer ma revanche
+              🔁 Envoyer ma revanche (WhatsApp)
             </a>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <button
+                type="button"
+                id="btn-revenge-messenger"
+                class="btn-3d btn-msg-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+              >
+                <span>💬</span>
+                <span>Messenger</span>
+              </button>
+
+              <button
+                type="button"
+                id="btn-revenge-instagram"
+                class="btn-3d btn-ig-3d flex w-full items-center justify-center gap-1.5 rounded-2xl px-3 py-3.5 text-sm font-extrabold text-white"
+              >
+                <span>📸</span>
+                <span>Instagram</span>
+              </button>
+            </div>
 
             <button
               type="button"
@@ -1188,6 +1242,7 @@
 
         const waMsg = `DuelQuiz (${theme.title}) : ${oppName} ${oppScore} – ${myScore} ${state.playerName} ! Prends ta revanche ici : ${state.currentChallengeUrl}`;
         document.getElementById('btn-revenge-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
+        state.currentShareMessage = waMsg;
       } else {
         // Mode nouvelle partie (prêt à défier un proche)
         duelHeader.classList.add('hidden');
@@ -1230,9 +1285,58 @@
 
         const waMsg = `J’ai fait ${state.score}/${total} sur le thème "${theme.title}" ! Tu fais mieux ? ${state.currentChallengeUrl}`;
         document.getElementById('btn-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
+        state.currentShareMessage = waMsg;
       }
 
       showScreen('screen-result');
+    }
+
+    function shareToMessenger() {
+      trackEvent('share');
+      const msg = state.currentShareMessage || state.currentChallengeUrl;
+      copyTextToClipboard(msg);
+
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile) {
+        // Deep link Messenger mobile + repli web
+        window.location.href = `fb-messenger://share?link=${encodeURIComponent(state.currentChallengeUrl)}`;
+        setTimeout(() => {
+          window.open(`https://www.messenger.com/`, '_blank', 'noopener,noreferrer');
+        }, 700);
+      } else {
+        window.open(`https://www.messenger.com/`, '_blank', 'noopener,noreferrer');
+        showToast('Message copié ! Colle-le dans Messenger.');
+      }
+    }
+
+    function shareToInstagram() {
+      trackEvent('share');
+      const msg = state.currentShareMessage || state.currentChallengeUrl;
+
+      if (navigator.share) {
+        navigator.share({
+          title: 'DuelQuiz',
+          text: msg,
+          url: state.currentChallengeUrl
+        }).catch(() => {
+          copyTextToClipboard(msg);
+          window.open('https://www.instagram.com/direct/inbox/', '_blank', 'noopener,noreferrer');
+          showToast('Défi copié ! Colle-le en DM Instagram.');
+        });
+        return;
+      }
+
+      copyTextToClipboard(msg);
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile) {
+        window.location.href = 'instagram://direct-inbox';
+        setTimeout(() => {
+          window.open('https://www.instagram.com/direct/inbox/', '_blank', 'noopener,noreferrer');
+        }, 700);
+      } else {
+        window.open('https://www.instagram.com/direct/inbox/', '_blank', 'noopener,noreferrer');
+        showToast('Défi copié ! Colle-le en DM Instagram.');
+      }
     }
 
     /*************************************************************************
@@ -1318,6 +1422,10 @@
       });
       document.getElementById('btn-whatsapp').addEventListener('click', () => trackEvent('share'));
       document.getElementById('btn-revenge-whatsapp').addEventListener('click', () => trackEvent('share'));
+      document.getElementById('btn-messenger').addEventListener('click', shareToMessenger);
+      document.getElementById('btn-revenge-messenger').addEventListener('click', shareToMessenger);
+      document.getElementById('btn-instagram').addEventListener('click', shareToInstagram);
+      document.getElementById('btn-revenge-instagram').addEventListener('click', shareToInstagram);
     }
 
     document.addEventListener('DOMContentLoaded', init);
