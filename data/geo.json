@@ -1,74 +1,3643 @@
-[
-{
-"text": "Quelle est la capitale de l’Australie ?",
-"options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
-"correct": 2,
-"note": "Piège classique : ce n’est ni Sydney ni Melbourne !"
-},
-{
-"text": "Quel fleuve traverse Paris ?",
-"options": ["La Loire", "La Seine", "Le Rhône", "La Garonne"],
-"correct": 1,
-"note": "La Seine traverse la capitale d’est en ouest."
-},
-{
-"text": "Sur quel continent se trouve l’Égypte ?",
-"options": ["Asie", "Afrique", "Europe", "Océanie"],
-"correct": 1,
-"note": "En Afrique du Nord (avec une petite partie en Asie, le Sinaï)."
-},
-{
-"text": "Quel est le plus petit pays du monde ?",
-"options": ["Monaco", "Malte", "Le Vatican", "Saint-Marin"],
-"correct": 2,
-"note": "Seulement 0,44 km² au cœur de Rome."
-},
-{
-"text": "Quelle est la capitale du Canada ?",
-"options": ["Toronto", "Montréal", "Vancouver", "Ottawa"],
-"correct": 3,
-"note": "Ottawa est la capitale fédérale."
-},
-{
-"text": "Quel océan est le plus grand de la planète ?",
-"options": ["Atlantique", "Indien", "Pacifique", "Arctique"],
-"correct": 2,
-"note": "Il couvre environ un tiers de la surface terrestre."
-},
-{
-"text": "Quel pays possède une feuille d’érable sur son drapeau ?",
-"options": ["États-Unis", "Canada", "Suède", "Danemark"],
-"correct": 1,
-"note": "L’unifolié canadien."
-},
-{
-"text": "Quelle est la capitale du Japon ?",
-"options": ["Kyoto", "Osaka", "Tokyo", "Nagoya"],
-"correct": 2,
-"note": "Kyoto a été l’ancienne capitale impériale."
-},
-{
-"text": "Dans quel pays se trouve la ville de Marrakech ?",
-"options": ["Tunisie", "Algérie", "Maroc", "Égypte"],
-"correct": 2,
-"note": "Surnommée la Ville rouge."
-},
-{
-"text": "Quel détroit sépare l’Espagne du Maroc ?",
-"options": ["Détroit de Béring", "Détroit de Gibraltar", "Bosphore", "Ormuz"],
-"correct": 1,
-"note": "Environ 14 km séparent les deux continents."
-},
-{
-"text": "Quelle est la capitale du Portugal ?",
-"options": ["Porto", "Lisbonne", "Faro", "Coimbra"],
-"correct": 1,
-"note": "Lisbonne, la ville aux sept collines."
-},
 {
 "text": "Combien y a-t-il de continents sur Terre (modèle le plus courant en France) ?",
 "options": ["5", "6", "7", "8"],
 "correct": 1,
 "note": "Europe, Asie, Afrique, Amérique, Océanie, Antarctique (6)."
+},
+{
+"text": "Quelle est la capitale de l’Islande ?",
+"options": ["Oslo", "Reykjavik", "Helsinki", "Tallinn"],
+"correct": 1,
+"note": "La capitale la plus septentrionale du monde."
+},
+{
+"text": "Quel est le plus long fleuve d’Afrique ?",
+"options": ["Le Niger", "Le Congo", "Le Nil", "Le Zambèze"],
+"correct": 2,
+"note": "Environ 6 650 km."
+},
+{
+"text": "Quel pays a pour capitale Buenos Aires ?",
+"options": ["Uruguay", "Chili", "Argentine", "Paraguay"],
+"correct": 2,
+"note": "Sur les rives du Río de la Plata."
+},
+{
+"text": "Quelle chaîne de montagnes sépare la France de l’Espagne ?",
+"options": ["Les Alpes", "Le Jura", "Les Pyrénées", "Les Vosges"],
+"correct": 2,
+"note": "De l’océan Atlantique à la mer Méditerranée."
+},
+{
+"text": "Quel est le plus grand pays du monde par sa superficie ?",
+"options": ["Canada", "Chine", "États-Unis", "Russie"],
+"correct": 3,
+"note": "Plus de 17 millions de km²."
+},
+{
+"text": "Quelle est la capitale de la Grèce ?",
+"options": ["Sparte", "Athènes", "Thessalonique", "Héraklion"],
+"correct": 1,
+"note": "Dominée par l’Acropole."
+},
+{
+"text": "Dans quel pays se trouve le désert d’Atacama ?",
+"options": ["Pérou", "Bolivie", "Chili", "Argentine"],
+"correct": 2,
+"note": "L’un des déserts les plus arides au monde."
+},
+{
+"text": "Quel lac est le plus profond du monde ?",
+"options": ["Lac Victoria", "Lac Baïkal", "Lac Tanganyika", "Lac Supérieur"],
+"correct": 1,
+"note": "En Sibérie (plus de 1 600 m de profondeur)."
+},
+{
+"text": "Quelle est la capitale de la Norvège ?",
+"options": ["Bergen", "Oslo", "Trondheim", "Stavanger"],
+"correct": 1,
+"note": "Au fond du fjord d’Oslo."
+},
+{
+"text": "Quel pays est entouré par l’Afrique du Sud ?",
+"options": ["Eswatini", "Lesotho", "Namibie", "Botswana"],
+"correct": 1,
+"note": "Un État enclavé en altitude."
+},
+{
+"text": "Quel est le point culminant d’Europe occidentale ?",
+"options": ["Le Cervin", "Le mont Blanc", "Le mont Rose", "Le pic d’Aneto"],
+"correct": 1,
+"note": "À la frontière franco-italienne."
+},
+{
+"text": "Quelle est la capitale de la Thaïlande ?",
+"options": ["Phuket", "Chiang Mai", "Bangkok", "Pattaya"],
+"correct": 2,
+"note": "Krung Thep en thaï."
+},
+{
+"text": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+"options": ["Canal de Panama", "Canal de Suez", "Canal de Corinthe", "Canal de Kiel"],
+"correct": 1,
+"note": "Inauguré en 1869 en Égypte."
+},
+{
+"text": "Quel pays a pour capitale Quito ?",
+"options": ["Colombie", "Équateur", "Pérou", "Venezuela"],
+"correct": 1,
+"note": "Située près de l’équateur."
+},
+{
+"text": "Quelle mer est la plus salée au monde (hors lacs hypersalés) ?",
+"options": ["Mer Rouge", "Mer Baltique", "Mer Noire", "Mer du Nord"],
+"correct": 0,
+"note": "La mer Morte est un lac salé encore plus salé."
+},
+{
+"text": "Quelle est la capitale de l’Autriche ?",
+"options": ["Salzbourg", "Graz", "Vienne", "Innsbruck"],
+"correct": 2,
+"note": "Traversée par le Danube."
+},
+{
+"text": "Quel pays possède le plus grand nombre d’îles au monde ?",
+"options": ["Indonésie", "Philippines", "Suède", "Japon"],
+"correct": 2,
+"note": "Plus de 260 000 îles recensées."
+},
+{
+"text": "Dans quel pays se trouve le Machu Picchu ?",
+"options": ["Bolivie", "Pérou", "Équateur", "Colombie"],
+"correct": 1,
+"note": "Ancienne cité inca dans les Andes."
+},
+{
+"text": "Quelle est la capitale de la Corée du Sud ?",
+"options": ["Busan", "Séoul", "Incheon", "Daegu"],
+"correct": 1,
+"note": "Près de la rivière Han."
+},
+{
+"text": "Quel fleuve traverse Le Caire ?",
+"options": ["L’Euphrate", "Le Nil", "Le Tigre", "Le Jourdain"],
+"correct": 1,
+"note": "Le delta du Nil s’ouvre sur la Méditerranée."
+},
+{
+"text": "Quelle est la capitale de la Suisse ? (Piège)",
+"options": ["Zurich", "Genève", "Berne", "Bâle"],
+"correct": 2,
+"note": "Ni Zurich ni Genève."
+},
+{
+"text": "Quel pays a pour capitale Rabat ?",
+"options": ["Algérie", "Tunisie", "Maroc", "Mauritanie"],
+"correct": 2,
+"note": "Sur la côte atlantique."
+},
+{
+"text": "Quelle île est la plus grande du monde (hors continents) ?",
+"options": ["Madagascar", "Bornéo", "Groenland", "Nouvelle-Guinée"],
+"correct": 2,
+"note": "Territoire autonome rattaché au Danemark."
+},
+{
+"text": "Quelle est la capitale de la Roumanie ?",
+"options": ["Sofia", "Bucarest", "Belgrade", "Budapest"],
+"correct": 1,
+"note": "Surnommée le « Petit Paris » autrefois."
+},
+{
+"text": "Quel pays partage la plus longue frontière terrestre avec les États-Unis ?",
+"options": ["Mexique", "Canada", "Russie", "Cuba"],
+"correct": 1,
+"note": "Près de 8 890 km."
+},
+{
+"text": "Quel est le nom du détroit entre l’Asie et l’Amérique du Nord ?",
+"options": ["Détroit de Malacca", "Détroit de Béring", "Détroit d’Ormuz", "Détroit de Cook"],
+"correct": 1,
+"note": "Entre la Russie et l’Alaska."
+},
+{
+"text": "Quelle est la capitale de la Colombie ?",
+"options": ["Medellín", "Carthagène", "Bogotá", "Cali"],
+"correct": 2,
+"note": "À plus de 2 600 m d’altitude."
+},
+{
+"text": "Quel pays africain a pour capitale Addis-Abeba ?",
+"options": ["Kenya", "Éthiopie", "Soudan", "Tchad"],
+"correct": 1,
+"note": "Siège de l’Union africaine."
+},
+{
+"text": "Quelle est la capitale de la République tchèque ?",
+"options": ["Bratislava", "Prague", "Brno", "Cracovie"],
+"correct": 1,
+"note": "Traversée par la Vltava."
+},
+{
+"text": "Quel est le plus grand archipel du monde ?",
+"options": ["Japon", "Philippines", "Indonésie", "Maldives"],
+"correct": 2,
+"note": "Plus de 17 000 îles."
+},
+{
+"text": "Quel fleuve traverse Budapest ?",
+"options": ["Le Rhin", "Le Danube", "L’Elbe", "La Vistule"],
+"correct": 1,
+"note": "Reliant Buda et Pest."
+},
+{
+"text": "Quelle est la capitale de l’Ukraine ?",
+"options": ["Odessa", "Kharkiv", "Kyiv", "Lviv"],
+"correct": 2,
+"note": "Sur les rives du Dniepr."
+},
+{
+"text": "Quel pays a pour capitale Wellington ?",
+"options": ["Australie", "Nouvelle-Zélande", "Fidji", "Samoa"],
+"correct": 1,
+"note": "À l’extrémité sud de l’île du Nord."
+},
+{
+"text": "Dans quel pays se trouve le mont Fuji ?",
+"options": ["Chine", "Corée du Sud", "Japon", "Taïwan"],
+"correct": 2,
+"note": "Volcan emblématique de Honshu."
+},
+{
+"text": "Quelle est la capitale de la Hongrie ?",
+"options": ["Bucarest", "Budapest", "Bratislava", "Zagreb"],
+"correct": 1,
+"note": "Au cœur de l’Europe centrale."
+},
+{
+"text": "Quel est le plus haut sommet d’Afrique ?",
+"options": ["Mont Kenya", "Kilimandjaro", "Mont Meru", "Ras Dashan"],
+"correct": 1,
+"note": "En Tanzanie (5 895 m)."
+},
+{
+"text": "Quel pays a pour capitale Lima ?",
+"options": ["Chili", "Pérou", "Bolivie", "Équateur"],
+"correct": 1,
+"note": "Sur la côte pacifique."
+},
+{
+"text": "Quelle est la capitale de la Finlande ?",
+"options": ["Turku", "Tampere", "Helsinki", "Oulu"],
+"correct": 2,
+"note": "Face au golfe de Finlande."
+},
+{
+"text": "Quel pays est traversé par l’Équateur et porte presque son nom ?",
+"options": ["Colombie", "Équateur", "Guyana", "Suriname"],
+"correct": 1,
+"note": "Capitale : Quito."
+},
+{
+"text": "Quel est le plus grand pays d’Amérique du Sud ?",
+"options": ["Argentine", "Colombie", "Brésil", "Pérou"],
+"correct": 2,
+"note": "Capitale : Brasilia."
+},
+{
+"text": "Quelle est la capitale de la Pologne ?",
+"options": ["Cracovie", "Varsovie", "Gdańsk", "Wrocław"],
+"correct": 1,
+"note": "Sur la Vistule."
+},
+{
+"text": "Quel océan borde la côte ouest de l’Afrique ?",
+"options": ["Océan Indien", "Océan Atlantique", "Océan Austral", "Océan Pacifique"],
+"correct": 1,
+"note": "De Gibraltar au cap de Bonne-Espérance."
+},
+{
+"text": "Quelle est la capitale de l’Irlande ?",
+"options": ["Belfast", "Cork", "Dublin", "Galway"],
+"correct": 2,
+"note": "Traversée par la Liffey."
+},
+{
+"text": "Quel pays a pour capitale Ankara ? (Piège)",
+"options": ["Grèce", "Turquie", "Chypre", "Liban"],
+"correct": 1,
+"note": "Istanbul est la plus grande ville, pas la capitale."
+},
+{
+"text": "Quel est le plus grand désert froid du monde ?",
+"options": ["Gobi", "Antarctique", "Patagonie", "Karakoum"],
+"correct": 1,
+"note": "Un désert se définit par la faiblesse des précipitations."
+},
+{
+"text": "Quelle est la capitale du Sénégal ?",
+"options": ["Saint-Louis", "Thiès", "Dakar", "Ziguinchor"],
+"correct": 2,
+"note": "Sur la presqu’île du Cap-Vert."
+},
+{
+"text": "Quel fleuve traverse Rome ?",
+"options": ["L’Arno", "Le Tibre", "Le Pô", "L’Adige"],
+"correct": 1,
+"note": "Le fleuve historique de la Ville éternelle."
+},
+{
+"text": "Quelle est la capitale de la Belgique ?",
+"options": ["Anvers", "Bruges", "Bruxelles", "Liège"],
+"correct": 2,
+"note": "Cœur institutionnel de l’UE."
+},
+{
+"text": "Quel pays possède le plus d’habitants au monde ?",
+"options": ["Chine", "Inde", "États-Unis", "Indonésie"],
+"correct": 1,
+"note": "L’Inde a dépassé la Chine ces dernières années."
+},
+{
+"text": "Quelle est la capitale du Chili ?",
+"options": ["Valparaíso", "Santiago", "Concepción", "La Serena"],
+"correct": 1,
+"note": "Au pied de la cordillère des Andes."
+},
+{
+"text": "Quel détroit relie l’océan Atlantique à la mer Méditerranée ?",
+"options": ["Détroit du Bosphore", "Détroit de Gibraltar", "Détroit de Messine", "Détroit de Dardanelles"],
+"correct": 1,
+"note": "Entre l’Espagne et le Maroc."
+},
+{
+"text": "Quelle est la capitale du Danemark ?",
+"options": ["Aarhus", "Odense", "Copenhague", "Aalborg"],
+"correct": 2,
+"note": "Sur les îles de Seeland et Amager."
+},
+{
+"text": "Quel pays a pour capitale Nairobi ?",
+"options": ["Tanzanie", "Ouganda", "Kenya", "Éthiopie"],
+"correct": 2,
+"note": "En Afrique de l’Est."
+},
+{
+"text": "Quel est le nom du fleuve qui traverse Londres ?",
+"options": ["La Severn", "La Tamise", "La Trent", "La Mersey"],
+"correct": 1,
+"note": "Se jetant dans la mer du Nord."
+},
+{
+"text": "Quelle est la capitale de la Suède ?",
+"options": ["Göteborg", "Malmö", "Stockholm", "Uppsala"],
+"correct": 2,
+"note": "Construite sur un archipel."
+},
+{
+"text": "Dans quel pays se trouve le Grand Canyon ?",
+"options": ["Mexique", "Canada", "États-Unis", "Australie"],
+"correct": 2,
+"note": "En Arizona, creusé par le fleuve Colorado."
+},
+{
+"text": "Quelle est la capitale de la Croatie ?",
+"options": ["Split", "Dubrovnik", "Zagreb", "Rijeka"],
+"correct": 2,
+"note": "Au nord du pays."
+},
+{
+"text": "Quel pays a pour capitale Hanoi ? (Piège)",
+"options": ["Thaïlande", "Vietnam", "Cambodge", "Laos"],
+"correct": 1,
+"note": "Hô Chi Minh-Ville est la plus peuplée."
+},
+{
+"text": "Quel est le plus grand pays d’Afrique ?",
+"options": ["RDC", "Algérie", "Soudan", "Libye"],
+"correct": 1,
+"note": "Depuis la partition du Soudan en 2011."
+},
+{
+"text": "Quelle est la capitale de la Slovaquie ?",
+"options": ["Prague", "Bratislava", "Budapest", "Vienne"],
+"correct": 1,
+"note": "À la frontière autrichienne."
+},
+{
+"text": "Quel pays a pour capitale Doha ?",
+"options": ["Émirats arabes unis", "Qatar", "Bahreïn", "Koweït"],
+"correct": 1,
+"note": "Sur le golfe Persique."
+},
+{
+"text": "Quelle chaîne de montagnes traverse l’Amérique du Sud d’ouest en est/nord au sud ?",
+"options": ["Montagnes Rocheuses", "Cordillère des Andes", "Appalaches", "Sierra Madre"],
+"correct": 1,
+"note": "La plus longue chaîne continentale au monde."
+},
+{
+"text": "Quelle est la capitale de la Bulgarie ?",
+"options": ["Plovdiv", "Varna", "Sofia", "Bourgas"],
+"correct": 2,
+"note": "Au pied du massif du Vitocha."
+},
+{
+"text": "Quel pays a pour capitale Muscat ?",
+"options": ["Yémen", "Oman", "Jordanie", "Irak"],
+"correct": 1,
+"note": "À l’extrémité sud-est de la péninsule arabique."
+},
+{
+"text": "Quel est le nom du détroit entre l’Italie continentale et la Sicile ?",
+"options": ["Détroit d’Otrante", "Détroit de Messine", "Détroit de Bonifacio", "Détroit de Corfou"],
+"correct": 1,
+"note": "Très étroit (environ 3 km au plus court)."
+},
+{
+"text": "Quelle est la capitale de la Slovénie ?",
+"options": ["Maribor", "Ljubljana", "Celje", "Koper"],
+"correct": 1,
+"note": "Ville verte connue pour ses dragons."
+},
+{
+"text": "Quel pays a pour capitale Kigali ?",
+"options": ["Burundi", "Rwanda", "Ouganda", "Tanzanie"],
+"correct": 1,
+"note": "Surnommée le pays des mille collines."
+},
+{
+"text": "Quelle est la capitale de l’Estonie ?",
+"options": ["Riga", "Vilnius", "Tallinn", "Tartu"],
+"correct": 2,
+"note": "Sur la mer Baltique."
+},
+{
+"text": "Quel pays a pour capitale Lettonie ? (Piège : quelle est la capitale de la Lettonie ?)",
+"options": ["Tallinn", "Riga", "Vilnius", "Kaunas"],
+"correct": 1,
+"note": "La capitale de la Lettonie est Riga."
+},
+{
+"text": "Quelle est la capitale de la Lituanie ?",
+"options": ["Riga", "Vilnius", "Klaipėda", "Tallinn"],
+"correct": 1,
+"note": "La plus méridionale des pays baltes."
+},
+{
+"text": "Quel pays a pour capitale Montevideo ?",
+"options": ["Paraguay", "Uruguay", "Bolivie", "Argentine"],
+"correct": 1,
+"note": "Sur la côte sud du pays."
+},
+{
+"text": "Quel est le plus long fleuve d’Asie ?",
+"options": ["Le Mékong", "Le Yangtsé", "Le Gange", "L’Indus"],
+"correct": 1,
+"note": "Aussi appelé Fleuve Bleu en Chine."
+},
+{
+"text": "Quelle est la capitale de la Tunisie ?",
+"options": ["Sousse", "Sfax", "Tunis", "Bizerte"],
+"correct": 2,
+"note": "Près des ruines de Carthage."
+},
+{
+"text": "Quel pays a pour capitale Kampala ?",
+"options": ["Kenya", "Ouganda", "Rwanda", "Soudan du Sud"],
+"correct": 1,
+"note": "Près du lac Victoria."
+},
+{
+"text": "Quel détroit sépare la Corse de la Sardaigne ?",
+"options": ["Bouches de Bonifacio", "Détroit de Sicile", "Détroit de Gibraltar", "Canal de Corinthe"],
+"correct": 0,
+"note": "Environ 11 km de large."
+},
+{
+"text": "Quelle est la capitale de la Serbie ?",
+"options": ["Sarajevo", "Belgrade", "Podgorica", "Skopje"],
+"correct": 1,
+"note": "Au confluent de la Save et du Danube."
+},
+{
+"text": "Quel pays a pour capitale Accra ?",
+"options": ["Nigeria", "Ghana", "Côte d’Ivoire", "Bénin"],
+"correct": 1,
+"note": "En Afrique de l’Ouest."
+},
+{
+"text": "Quel est le plus grand pays de la péninsule arabique ?",
+"options": ["Émirats arabes unis", "Arabie saoudite", "Yémen", "Oman"],
+"correct": 1,
+"note": "Capitale : Riyad."
+},
+{
+"text": "Quelle est la capitale du Luxembourg ?",
+"options": ["Esch-sur-Alzette", "Luxembourg", "Differdange", "Dudelange"],
+"correct": 1,
+"note": "Grand-duché au cœur de l’Europe."
+},
+{
+"text": "Quel pays a pour capitale Manille ?",
+"options": ["Malaisie", "Philippines", "Indonésie", "Brunei"],
+"correct": 1,
+"note": "Sur l’île de Luçon."
+},
+{
+"text": "Quel fleuve traverse Madrid ? (Piège)",
+"options": ["L’Èbre", "Le Manzanares", "Le Tage", "Le Guadalquivir"],
+"correct": 1,
+"note": "Le Tage passe par Tolède et Lisbonne."
+},
+{
+"text": "Quelle est la capitale de l’Arménie ?",
+"options": ["Tbilissi", "Bakou", "Erevan", "Batoumi"],
+"correct": 2,
+"note": "L’une des plus anciennes villes habitées."
+},
+{
+"text": "Quel pays a pour capitale Tbilissi ?",
+"options": ["Arménie", "Géorgie", "Azerbaïdjan", "Moldavie"],
+"correct": 1,
+"note": "Dans le Caucase."
+},
+{
+"text": "Quel pays a pour capitale Bakou ?",
+"options": ["Géorgie", "Azerbaïdjan", "Kazakhstan", "Ouzbékistan"],
+"correct": 1,
+"note": "Au bord de la mer Caspienne."
+},
+{
+"text": "Quelle est la capitale de la Malaisie ?",
+"options": ["George Town", "Kuala Lumpur", "Johor Bahru", "Malacca"],
+"correct": 1,
+"note": "Célèbre pour les tours Petronas."
+},
+{
+"text": "Quel pays a pour capitale Bamako ?",
+"options": ["Burkina Faso", "Mali", "Niger", "Guinée"],
+"correct": 1,
+"note": "Sur les rives du fleuve Niger."
+},
+{
+"text": "Quel est le plus grand lac d’Amérique du Nord ?",
+"options": ["Lac Michigan", "Lac Huron", "Lac Supérieur", "Lac Ontario"],
+"correct": 2,
+"note": "Le plus vaste des Grands Lacs."
+},
+{
+"text": "Quelle est la capitale de l’Albanie ?",
+"options": ["Durrës", "Tirana", "Shkodër", "Vlorë"],
+"correct": 1,
+"note": "Au centre du pays."
+},
+{
+"text": "Quel pays a pour capitale Abidjan ? (Piège)",
+"options": ["Côte d’Ivoire (capitale officielle : Yamoussoukro)", "Sénégal", "Cameroun", "Gabon"],
+"correct": 0,
+"note": "Yamoussoukro est la capitale politique et administrative."
+},
+{
+"text": "Quelle est la capitale de la Bolivie ? (Piège)",
+"options": ["La Paz", "Sucre", "Santa Cruz", "Cochabamba"],
+"correct": 1,
+"note": "Sucre est la capitale constitutionnelle (La Paz est le siège du gouvernement)."
+},
+{
+"text": "Quel océan entoure l’Antarctique ?",
+"options": ["Océan Indien", "Océan Austral", "Océan Atlantique", "Océan Pacifique"],
+"correct": 1,
+"note": "Aussi appelé océan Glacial Antarctique."
+},
+{
+"text": "Quelle est la capitale de la Jordanie ?",
+"options": ["Aqaba", "Amman", "Pétra", "Irbid"],
+"correct": 1,
+"note": "Construite sur sept collines."
+},
+{
+"text": "Quel pays a pour capitale Windhoek ?",
+"options": ["Botswana", "Namibie", "Zambie", "Zimbabwe"],
+"correct": 1,
+"note": "En Afrique australe."
+},
+{
+"text": "Quel fleuve traverse Vienne ?",
+"options": ["Le Rhin", "Le Danube", "L’Inn", "La Drave"],
+"correct": 1,
+"note": "Deuxième plus long fleuve d’Europe."
+},
+{
+"text": "Quelle est la capitale de la Chypre ?",
+"options": ["Limassol", "Nicosie", "Larnaca", "Paphos"],
+"correct": 1,
+"note": "Divisée entre le nord et le sud."
+},
+{
+"text": "Quel pays a pour capitale Kathmandu ?",
+"options": ["Bhoutan", "Népal", "Bangladesh", "Sri Lanka"],
+"correct": 1,
+"note": "Dans l’Himalaya."
+},
+{
+"text": "Quel est le nom du détroit entre l’Angleterre et la France ?",
+"options": ["Pas de Calais", "Détroit de Dover", "Canal de Bristol", "Mer d’Irlande"],
+"correct": 0,
+"note": "La partie la plus étroite de la Manche."
+},
+{
+"text": "Quelle est la capitale de l’Algérie ?",
+"options": ["Oran", "Constantine", "Alger", "Annaba"],
+"correct": 2,
+"note": "Surnommée Alger la Blanche."
+},
+{
+"text": "Quel pays a pour capitale Colombo ? (Piège)",
+"options": ["Maldives", "Sri Lanka", "Maurice", "Seychelles"],
+"correct": 1,
+"note": "Sri Jayawardenepura Kotte est la capitale législative."
+},
+{
+"text": "Quel est le plus grand pays d’Europe (hors Russie) ?",
+"options": ["France", "Espagne", "Ukraine", "Allemagne"],
+"correct": 2,
+"note": "En superficie terrestre."
+}
+{
+"text": "Quel est le plus grand pays d’Europe (hors Russie) ?",
+"options": ["France", "Espagne", "Ukraine", "Allemagne"],
+"correct": 2,
+"note": "En superficie terrestre."
+},
+{
+"text": "Quel pays est le seul à posséder une frontière terrestre avec la France en Amérique du Sud ?",
+"options": ["Suriname", "Guyana", "Brésil", "Venezuela"],
+"correct": 2,
+"note": "Avec la Guyane française (plus de 730 km de frontière)."
+},
+{
+"text": "Quelle est la capitale administrative officielle de l’Eswatini (ex-Swaziland) ?",
+"options": ["Manzini", "Lobamba", "Mbabane", "Siteki"],
+"correct": 2,
+"note": "Lobamba est la capitale législative et royale."
+},
+{
+"text": "Quel est le nom de la petite enclave espagnole située sur la côte marocaine, à l’est de Ceuta ?",
+"options": ["Melilla", "Chafarinas", "Peñón de Vélez", "Alhucemas"],
+"correct": 0,
+"note": "Ville autonome espagnole en Afrique du Nord."
+},
+{
+"text": "Quel pays possède le plus grand nombre de frontières terrestres au monde (14 pays) ?",
+"options": ["Russie", "Chine", "Brésil", "Allemagne"],
+"correct": 1,
+"note": "La Chine partage 14 frontières terrestres (à égalité fréquente avec la Russie selon les décomptes)."
+},
+{
+"text": "Quelle est la capitale de la Micronésie (États fédérés de Micronésie) ?",
+"options": ["Majuro", "Palikir", "Kolonia", "Yaren"],
+"correct": 1,
+"note": "Située sur l’île de Pohnpei."
+},
+{
+"text": "Quel détroit sépare l’île de Sumatra de la péninsule malaise ?",
+"options": ["Détroit de la Sonde", "Détroit de Malacca", "Détroit de Makassar", "Détroit de Lombok"],
+"correct": 1,
+"note": "L’un des axes maritimes les plus fréquentés au monde."
+},
+{
+"text": "Quel pays africain possède le littoral le plus long du continent ?",
+"options": ["Afrique du Sud", "Égypte", "Madagascar", "Somalie"],
+"correct": 3,
+"note": "Environ 3 300 km de côtes (devant Madagascar et l’Afrique du Sud)."
+},
+{
+"text": "Quelle est la capitale du Palaos ?",
+"options": ["Koror", "Ngerulmud", "Melekeok", "Airai"],
+"correct": 1,
+"note": "Située dans l’État de Melekeok (Koror est la plus grande ville)."
+},
+{
+"text": "Quel est le point le plus bas d’Afrique ?",
+"options": ["Lac Assal", "Dépression de Qattara", "Lac Turkana", "Vallée du Rift"],
+"correct": 0,
+"note": "À Djibouti (-155 m sous le niveau de la mer)."
+},
+{
+"text": "Quelle exclave russe est coincée entre la Pologne et la Lituanie ?",
+"options": ["Karelie", "Kaliningrad", " Mourmansk", "Vladivostok"],
+"correct": 1,
+"note": "Ancienne Königsberg."
+},
+{
+"text": "Quel pays a pour capitale Naypyidaw ?",
+"options": ["Laos", "Cambodge", "Birmanie (Myanmar)", "Thaïlande"],
+"correct": 2,
+"note": "Elle a remplacé Rangoun (Yangon) comme capitale en 2005."
+},
+{
+"text": "Quel est le seul pays au monde dont le territoire s’étend sur les quatre hémisphères (nord, sud, est, ouest) ?",
+"options": ["Équateur", "Kiribati", "France", "Royaume-Uni"],
+"correct": 1,
+"note": "Grâce aux îles de la Ligne et aux îles Phoenix (la France et le Royaume-Uni sont aussi cités selon les projections)."
+},
+{
+"text": "Quel fleuve forme une grande partie de la frontière entre l’Allemagne et la Pologne ?",
+"options": ["L’Elbe", "L’Oder", "La Vistule", "La Sprée"],
+"correct": 1,
+"note": "Avec la Lusace (Neisse) au sud."
+},
+{
+"text": "Quelle est la capitale de Nauru (qui n’a pas de capitale officielle) ?",
+"options": ["Yaren", "Aiwo", "Denigomodu", "Meneng"],
+"correct": 0,
+"note": "Yaren abrite le Parlement et les bâtiments gouvernementaux."
+},
+{
+"text": "Quel lac se situe à la frontière entre le Pérou et la Bolivie ?",
+"options": ["Lac Poopó", "Lac Titicaca", "Lac Junín", "Lac Maracaibo"],
+"correct": 1,
+"note": "Le plus haut lac navigable commercialement au monde."
+},
+{
+"text": "Quel pays possède la plus longue frontière terrestre avec la France métropolitaine ?",
+"options": ["Espagne", "Belgique", "Italie", "Suisse"],
+"correct": 1,
+"note": "Environ 620 km (devant l’Espagne, ~623 km selon les sources : l’Espagne est légèrement plus longue)."
+},
+{
+"text": "Dans quel pays se trouve le triangle d’Aksai Chin, disputé avec l’Inde ?",
+"options": ["Pakistan", "Chine", "Népal", "Bhoutan"],
+"correct": 1,
+"note": "Administré par la Chine dans l’Himalaya occidental."
+},
+{
+"text": "Quelle est la capitale du Turkménistan ?",
+"options": ["Tachkent", "Achgabat", "Bichkek", "Douchanbé"],
+"correct": 1,
+"note": "Connue pour ses bâtiments en marbre blanc."
+},
+{
+"text": "Quel détroit sépare la Russie de l’île d’Hokkaido au Japon ?",
+"options": ["Détroit de Tsugaru", "Détroit de La Pérouse", "Détroit de Tatare", "Détroit de Corée"],
+"correct": 1,
+"note": "Aussi appelé détroit de Sōya."
+},
+{
+"text": "Quel pays d’Amérique du Sud n’a ni littoral maritime ni frontière avec le Brésil ?",
+"options": ["Paraguay", "Bolivie", "Uruguay", "Équateur"],
+"correct": 0,
+"note": "Le Paraguay est enclavé et frontalier de l’Argentine et de la Bolivie."
+},
+{
+"text": "Quelle mer borde les côtes de la Suède, de la Finlande et des pays baltes ?",
+"options": ["Mer du Nord", "Mer Baltique", "Mer de Norvège", "Mer Blanche"],
+"correct": 1,
+"note": "Une mer semi-fermée peu salée."
+},
+{
+"text": "Quelle est la capitale du Kirghizistan ?",
+"options": ["Almaty", "Bichkek", "Samarcande", "Osh"],
+"correct": 1,
+"note": "Au pied des monts Tian Shan."
+},
+{
+"text": "Quel est le nom du plateau qui couvre l’essentiel de l’Espagne centrale ?",
+"options": ["Meseta centrale", "Plateau de Valdai", "Altiplano", "Plateau du Deccan"],
+"correct": 0,
+"note": "Divisé en Meseta nord et Meseta sud."
+},
+{
+"text": "Quel pays africain est entièrement entouré par le Sénégal (sauf sa façade maritime) ?",
+"options": ["Guinée-Bissau", "Gambie", "Mauritanie", "Sierra Leone"],
+"correct": 1,
+"note": "Une fine bande le long du fleuve Gambie."
+},
+{
+"text": "Quelle est la capitale du Tadjikistan ?",
+"options": ["Douchanbé", "Khujand", "Kulob", "Bokhara"],
+"correct": 0,
+"note": "En Asie centrale."
+},
+{
+"text": "Quel détroit relie le golfe Persique au golfe d’Oman ?",
+"options": ["Détroit de Bab-el-Mandeb", "Détroit d’Ormuz", "Détroit de Tirana", "Canal du Mozambique"],
+"correct": 1,
+"note": "Point de passage stratégique pour le pétrole."
+},
+{
+"text": "Quelle île est partagée entre l’Indonésie, la Malaisie et le Brunei ?",
+"options": ["Sulawesi", "Bornéo", "Java", "Timor"],
+"correct": 1,
+"note": "Troisième plus grande île du monde."
+},
+{
+"text": "Quelle est la capitale de la Guinée équatoriale (partie continentale) ?",
+"options": ["Malabo", "Bata", "Oyala (Ciudad de la Paz)", "Mongomo"],
+"correct": 2,
+"note": "Ciudad de la Paz (ex-Oyala) est la nouvelle capitale administrative ; Malabo reste historique."
+},
+{
+"text": "Quel fleuve se jette dans la mer d’Aral ? (Historiquement)",
+"options": ["L’Amou-Daria", "L’Oural", "La Lena", "L’Ob"],
+"correct": 0,
+"note": "Avec le Syr-Daria."
+},
+{
+"text": "Quel pays européen possède le plus grand nombre de communes ?",
+"options": ["Allemagne", "Italie", "France", "Espagne"],
+"correct": 2,
+"note": "Plus de 34 000 communes."
+},
+{
+"text": "Quelle est la capitale de l’Ouzbékistan ?",
+"options": ["Samarcande", "Boukhara", "Tachkent", "Khiva"],
+"correct": 2,
+"note": "Plus grande ville d’Asie centrale."
+},
+{
+"text": "Quel archipel volcanique de l’Atlantique appartient au Portugal, à l’ouest de Lisbonne ?",
+"options": ["Madère", "Açores", "Canaries", "Cap-Vert"],
+"correct": 1,
+"note": "Neuf îles principales."
+},
+{
+"text": "Quel est le nom du détroit entre la mer Rouge et le golfe d’Aden ?",
+"options": ["Détroit d’Ormuz", "Bab-el-Mandeb", "Détroit de Malacca", "Canal de Suez"],
+"correct": 1,
+"note": "Entre Djibouti/Érythrée et le Yémen."
+},
+{
+"text": "Quel pays a pour capitale Palikir ?",
+"options": ["Tuvalu", "Micronésie", "Kiribati", "Samoa"],
+"correct": 1,
+"note": "États fédérés de Micronésie."
+},
+{
+"text": "Quel est le plus grand lac d’eau douce par superficie ?",
+"options": ["Lac Baïkal", "Lac Victoria", "Lac Supérieur", "Lac Tanganyika"],
+"correct": 2,
+"note": "Environ 82 000 km² (le Baïkal est le plus profond et le plus volumineux)."
+},
+{
+"text": "Quelle enclave italienne est totalement entourée par la Suisse ?",
+"options": ["Livigno", "Campione d’Italia", "Aoste", "Trieste"],
+"correct": 1,
+"note": "Sur les rives du lac de Lugano."
+},
+{
+"text": "Quel pays a pour capitale Funafuti ?",
+"options": ["Tonga", "Tuvalu", "Vanuatu", "Nauru"],
+"correct": 1,
+"note": "L’un des États les moins peuplés au monde."
+},
+{
+"text": "Quel fleuve traverse Bagdad ?",
+"options": ["L’Euphrate", "Le Tigre", "Le Chatt-el-Arab", "Le Jourdain"],
+"correct": 1,
+"note": "En Irak."
+},
+{
+"text": "Quel pays d’Amérique centrale est le seul à ne pas avoir de côte sur la mer des Caraïbes ?",
+"options": ["Nicaragua", "Costa Rica", "Salvador", "Honduras"],
+"correct": 2,
+"note": "Le Salvador est uniquement sur le Pacifique."
+},
+{
+"text": "Quelle est la capitale du Suriname ?",
+"options": ["Georgetown", "Paramaribo", "Cayenne", "Boa Vista"],
+"correct": 1,
+"note": "Sur le fleuve Suriname."
+},
+{
+"text": "Quel est le nom de la mer intérieure située entre l’Ukraine et la Russie, reliée à la mer Noire ?",
+"options": ["Mer de Marmara", "Mer d’Azov", "Mer Caspienne", "Mer Égée"],
+"correct": 1,
+"note": "Via le détroit de Kertch."
+},
+{
+"text": "Quel pays a pour capitale Gaborone ?",
+"options": ["Namibie", "Botswana", "Zimbabwe", "Zambie"],
+"correct": 1,
+"note": "En Afrique australe."
+},
+{
+"text": "Quel détroit sépare la Tasmanie de l’Australie continentale ?",
+"options": ["Détroit de Cook", "Détroit de Bass", "Détroit de Torres", "Détroit de Foveaux"],
+"correct": 1,
+"note": "Environ 240 km de large."
+},
+{
+"text": "Quelle est la capitale de la Guyana ?",
+"options": ["Paramaribo", "Georgetown", "Port-d’Espagne", "Bridgetown"],
+"correct": 1,
+"note": "Ancienne Guyane britannique."
+},
+{
+"text": "Quel désert s’étend sur le nord-ouest de la Chine et l’Asie centrale, célèbre pour la Route de la soie ?",
+"options": ["Taklamakan", "Mojave", "Sonora", "Rub al-Khali"],
+"correct": 0,
+"note": "Dans le bassin du Tarim (Xinjiang)."
+},
+{
+"text": "Quel pays africain a pour capitale Lilongwe ?",
+"options": ["Zambie", "Malawi", "Mozambique", "Tanzanie"],
+"correct": 1,
+"note": "Bordé par le lac Malawi."
+},
+{
+"text": "Quel est le nom de la péninsule partagée par l’Espagne et le Portugal ?",
+"options": ["Péninsule italienne", "Péninsule ibérique", "Péninsule balkanique", "Péninsule anatolienne"],
+"correct": 1,
+"note": "Inclut aussi Andorre et Gibraltar."
+},
+{
+"text": "Quelle est la capitale de la Moldavie ?",
+"options": ["Bucarest", "Chișinău", "Tiraspol", "Iași"],
+"correct": 1,
+"note": "Entre le Prout et le Dniestr."
+},
+{
+"text": "Quel pays a pour capitale Belmopan ?",
+"options": ["Honduras", "Belize", "Guatemala", "Costa Rica"],
+"correct": 1,
+"note": "A remplacé Belize City après un ouragan."
+},
+{
+"text": "Quel est le point le plus élevé d’Amérique du Nord ?",
+"options": ["Mont Logan", "Denali (Mont McKinley)", "Pic d’Orizaba", "Mont Rainier"],
+"correct": 1,
+"note": "En Alaska (6 190 m)."
+},
+{
+"text": "Quel pays possède l’île de Socotra dans l’océan Indien ?",
+"options": ["Oman", "Yémen", "Somalie", "Inde"],
+"correct": 1,
+"note": "Célèbre pour ses dragonniers."
+},
+{
+"text": "Quelle est la capitale du Bhoutan ?",
+"options": ["Paro", "Thimphou", "Punakha", "Phuntsholing"],
+"correct": 1,
+"note": "Dans l’Himalaya."
+},
+{
+"text": "Quel fleuve traverse Khartoum, où se rejoignent le Nil Blanc et le Nil Bleu ?",
+"options": ["Le Nil", "Le Niger", "Le Congo", "Le Zambèze"],
+"correct": 0,
+"note": "Capitale du Soudan."
+},
+{
+"text": "Quel pays a pour capitale Majuro ?",
+"options": ["Kiribati", "Îles Marshall", "Palaos", "Nauru"],
+"correct": 1,
+"note": "Un atoll du Pacifique."
+},
+{
+"text": "Quelle est la mer située entre l’Italie et les Balkans ?",
+"options": ["Mer Tyrrhénienne", "Mer Adriatique", "Mer Ionienne", "Mer Égée"],
+"correct": 1,
+"note": "Borde Venise, Split et Dubrovnik."
+},
+{
+"text": "Quel pays d’Asie centrale est le plus vaste ?",
+"options": ["Ouzbékistan", "Turkménistan", "Kazakhstan", "Kirghizistan"],
+"correct": 2,
+"note": "Plus de 2,7 millions de km²."
+},
+{
+"text": "Quelle est la capitale de la Mauritanie ?",
+"options": ["Nouadhibou", "Nouakchott", "Atar", "Kaédi"],
+"correct": 1,
+"note": "Sur la côte atlantique."
+},
+{
+"text": "Quel détroit sépare l’île du Nord de l’île du Sud en Nouvelle-Zélande ?",
+"options": ["Détroit de Bass", "Détroit de Cook", "Détroit de Torres", "Détroit de Magellan"],
+"correct": 1,
+"note": "Relie la mer de Tasman au Pacifique."
+},
+{
+"text": "Quel pays possède la plus grande réserve de tourbières tropicales au monde (avec la RDC) ?",
+"options": ["Gabon", "République du Congo", "Cameroun", "Angola"],
+"correct": 1,
+"note": "Bassin du Congo."
+},
+{
+"text": "Quelle est la capitale du Burkina Faso ?",
+"options": ["Bobo-Dioulasso", "Ouagadougou", "Koudougou", "Banfora"],
+"correct": 1,
+"note": "En Afrique de l’Ouest."
+},
+{
+"text": "Quel est le nom du désert d’altitude situé en Bolivie, au Pérou, au Chili et en Argentine ?",
+"options": ["Atacama", "Altiplano", "Patagonie", "Gran Chaco"],
+"correct": 1,
+"note": "Deuxième plus haut plateau du monde après le Tibet."
+},
+{
+"text": "Quel pays a pour capitale Port-Moresby ?",
+"options": ["Fidji", "Papouasie-Nouvelle-Guinée", "Îles Salomon", "Vanuatu"],
+"correct": 1,
+"note": "Sur la moitié est de la Nouvelle-Guinée."
+},
+{
+"text": "Quel canal relie l’océan Atlantique à l’océan Pacifique ?",
+"options": ["Canal de Suez", "Canal de Panama", "Canal de Kiel", "Canal de Corinthe"],
+"correct": 1,
+"note": "Inauguré en 1914."
+},
+{
+"text": "Quelle est la capitale du Bénin ? (Piège)",
+"options": ["Cotonou", "Porto-Novo", "Parakou", "Abomey"],
+"correct": 1,
+"note": "Porto-Novo est la capitale officielle ; Cotonou est la capitale économique."
+},
+{
+"text": "Quel pays européen partage une frontière avec la Biélorussie, l’Ukraine et la Pologne ?",
+"options": ["Lituanie", "Lettonie", "Estonie", "Slovaquie"],
+"correct": 0,
+"note": "La Lituanie (et aussi la Lettonie avec la Biélorussie)."
+},
+{
+"text": "Quel est le nom de la plus grande barrière de corail au monde ?",
+"options": ["Récif de Belize", "Grande Barrière de corail", "Récif de Tubbataha", "Récif de Nouvelle-Calédonie"],
+"correct": 1,
+"note": "Au large du Queensland en Australie."
+},
+{
+"text": "Quelle est la capitale du Niger ?",
+"options": ["Zinder", "Niamey", "Maradi", "Agadez"],
+"correct": 1,
+"note": "Sur le fleuve Niger."
+},
+{
+"text": "Quel détroit relie la mer Noire à la mer de Marmara ?",
+"options": ["Détroit des Dardanelles", "Bosphore", "Détroit de Kertch", "Détroit d’Otrante"],
+"correct": 1,
+"note": "Traverse Istanbul."
+},
+{
+"text": "Quel pays a pour capitale Honiara ?",
+"options": ["Vanuatu", "Îles Salomon", "Samoa", "Tonga"],
+"correct": 1,
+"note": "Sur l’île de Guadalcanal."
+},
+{
+"text": "Quelle est la plus grande île de la mer Méditerranée ?",
+"options": ["Sardaigne", "Chypre", "Sicile", "Crète"],
+"correct": 2,
+"note": "Environ 25 700 km²."
+},
+{
+"text": "Quel pays africain a pour capitale Lusaka ?",
+"options": ["Zimbabwe", "Zambie", "Malawi", "Botswana"],
+"correct": 1,
+"note": "En Afrique australe."
+},
+{
+"text": "Quel est le nom du détroit qui sépare l’Amérique du Sud de la Terre de Feu ?",
+"options": ["Passage de Drake", "Détroit de Magellan", "Canal de Beagle", "Détroit de Le Maire"],
+"correct": 1,
+"note": "Relie l’Atlantique au Pacifique."
+},
+{
+"text": "Quelle est la capitale du Togo ?",
+"options": ["Kara", "Sokodé", "Lomé", "Atakpamé"],
+"correct": 2,
+"note": "Sur le golfe de Guinée."
+},
+{
+"text": "Quel pays d’Europe compte le plus grand nombre d’enclaves/exclaves frontalières (notamment Baarle) ?",
+"options": ["Allemagne", "Belgique", "Autriche", "Suisse"],
+"correct": 1,
+"note": "Baarle-Nassau / Baarle-Hertog entre la Belgique et les Pays-Bas."
+},
+{
+"text": "Quelle est la capitale de la Sierra Leone ?",
+"options": ["Bo", "Kenema", "Freetown", "Makeni"],
+"correct": 2,
+"note": "Sur la côte atlantique."
+},
+{
+"text": "Quel désert couvre une grande partie du sud de l’Arabie saoudite ?",
+"options": ["Nefoud", "Rub al-Khali", "Dahna", "Syrien"],
+"correct": 1,
+"note": "Le « Quart vide », plus grand désert de sable continu au monde."
+},
+{
+"text": "Quelle est la capitale de l’Érythrée ?",
+"options": ["Massaoua", "Asmara", "Keren", "Assab"],
+"correct": 1,
+"note": "Connue pour son architecture moderniste."
+},
+{
+"text": "Quel fleuve traverse Francfort-sur-le-Main ?",
+"options": ["Le Rhin", "Le Main", "Le Neckar", "La Moselle"],
+"correct": 1,
+"note": "Affluent du Rhin."
+},
+{
+"text": "Quel pays a pour capitale Nukuʻalofa ?",
+"options": ["Samoa", "Tonga", "Fidji", "Niue"],
+"correct": 1,
+"note": "Royaume polynésien."
+},
+{
+"text": "Quelle est la capitale du Gabon ?",
+"options": ["Port-Gentil", "Franceville", "Libreville", "Oyem"],
+"correct": 2,
+"note": "Sur l’estuaire du Komo."
+},
+{
+"text": "Quel archipel disputé entre le Japon et la Corée du Sud est appelé Dokdo en coréen ?",
+"options": ["Senkaku", "Liancourt (Takeshima)", "Kouriles", "Spratleys"],
+"correct": 1,
+"note": "Dans la mer du Japon / mer de l’Est."
+},
+{
+"text": "Quelle est la capitale du Cameroun ?",
+"options": ["Douala", "Yaoundé", "Garoua", "Bamenda"],
+"correct": 1,
+"note": "Douala est la métropole économique."
+},
+{
+"text": "Quel lac est le plus salé du monde (hors mer Morte) ?",
+"options": ["Lac Assal", "Grand Lac Salé", "Lac Van", "Lac Urmia"],
+"correct": 0,
+"note": "Le lac Assal à Djibouti atteint une salinité record."
+},
+{
+"text": "Quelle est la capitale de la Guinée ?",
+"options": ["Kankan", "Conakry", "Labé", "Nzérékoré"],
+"correct": 1,
+"note": "Sur la presqu’île de Kaloum."
+},
+{
+"text": "Quel détroit sépare la mer de Marmara de la mer Égée ?",
+"options": ["Bosphore", "Dardanelles", "Détroit de Kertch", "Détroit de Messine"],
+"correct": 1,
+"note": "Aussi appelé détroit de Gallipoli."
+},
+{
+"text": "Quelle est la capitale du Liberia ?",
+"options": ["Buchanan", "Monrovia", "Gbarnga", "Harper"],
+"correct": 1,
+"note": "Nommée en hommage au président américain James Monroe."
+},
+{
+"text": "Quel pays d’Afrique australe a pour capitale Maputo ?",
+"options": ["Angola", "Mozambique", "Zimbabwe", "Zambie"],
+"correct": 1,
+"note": "Sur l’océan Indien."
+},
+{
+"text": "Quel est le nom du massif montagneux qui sépare l’Europe de l’Asie en Russie ?",
+"options": ["Caucase", "Oural", "Altaï", "Carpates"],
+"correct": 1,
+"note": "Du nord au sud sur environ 2 500 km."
+},
+{
+"text": "Quelle est la capitale de la Centrafrique ?",
+"options": ["Bimbo", "Bangui", "Berbérati", "Bambari"],
+"correct": 1,
+"note": "Sur la rivière Oubangui."
+},
+{
+"text": "Quel pays possède l’archipel des Galápagos ?",
+"options": ["Pérou", "Équateur", "Colombie", "Chili"],
+"correct": 1,
+"note": "Dans l’océan Pacifique."
+},
+{
+"text": "Quelle est la capitale du Tchad ?",
+"options": ["Moundou", "N’Djaména", "Sarh", "Abéché"],
+"correct": 1,
+"note": "Au bord du fleuve Chari."
+},
+{
+"text": "Quel fleuve traverse Cracovie ?",
+"options": ["L’Oder", "La Vistule", "Le Bug", "La Warta"],
+"correct": 1,
+"note": "Plus long fleuve de Pologne."
+},
+{
+"text": "Quelle est la capitale du Burundi ?",
+"options": ["Bujumbura", "Gitega", "Ngozi", "Rumonge"],
+"correct": 1,
+"note": "Gitega est devenue la capitale politique officielle (Bujumbura reste la capitale économique)."
+},
+{
+"text": "Quel pays d’Asie a pour capitale Vientiane ?",
+"options": ["Cambodge", "Laos", "Thaïlande", "Vietnam"],
+"correct": 1,
+"note": "Sur les rives du Mékong."
+},
+{
+"text": "Quel est le nom de la mer située entre l’Australie et la Nouvelle-Zélande ?",
+"options": ["Mer de Corail", "Mer de Tasman", "Mer d’Arafura", "Mer de Timor"],
+"correct": 1,
+"note": "Également appelée mer de Tasmanie."
+},
+{
+"text": "Quelle est la capitale du Djibouti ?",
+"options": ["Ali Sabieh", "Djibouti", "Tadjoura", "Obock"],
+"correct": 1,
+"note": "Port stratégique à l’entrée de la mer Rouge."
+},
+{
+"text": "Quel pays possède la plus grande superficie forestière au monde ?",
+"options": ["Brésil", "Canada", "Russie", "États-Unis"],
+"correct": 2,
+"note": "La taïga russe couvre environ un cinquième des forêts mondiales."
+},
+{
+"text": "Quelle est la capitale de la Somalie ?",
+"options": ["Hargeisa", "Mogadiscio", "Kismaayo", "Berbera"],
+"correct": 1,
+"note": "Sur la côte de l’océan Indien."
+},
+{
+"text": "Quel détroit relie l’océan Arctique au Pacifique ?",
+"options": ["Détroit de Davis", "Détroit de Béring", "Détroit de Fram", "Détroit de Hudson"],
+"correct": 1,
+"note": "Entre la Russie et l’Alaska."
+},
+{
+"text": "Quelle est la capitale du Soudan du Sud ?",
+"options": ["Wau", "Juba", "Malakal", "Bor"],
+"correct": 1,
+"note": "Sur le Nil Blanc."
+}
+{
+"text": "Quel tripoint réunit l’Argentine, le Brésil et le Paraguay ?",
+"options": ["Triple Frontière (Iguazú)", "Tripoint de Corumbá", "Tripoint de Pedro Juan", "Tripoint de Salto"],
+"correct": 0,
+"note": "Au confluent de l’Iguazú et du Paraná."
+},
+{
+"text": "Quel est le nom de la petite exclave d’Oman située dans les Émirats arabes unis ?",
+"options": ["Musandam", "Madha", "Sohar", "Salalah"],
+"correct": 1,
+"note": "Madha est une enclave omanaise qui contient elle-même une exclave émiratie, Nahwa."
+},
+{
+"text": "Quel détroit sépare l’île de Java de l’île de Sumatra ?",
+"options": ["Détroit de Malacca", "Détroit de la Sonde", "Détroit de Bali", "Détroit de Lombok"],
+"correct": 1,
+"note": "Relie l’océan Indien à la mer de Java."
+},
+{
+"text": "Quelle est la capitale de la Dominique (pays des Caraïbes) ?",
+"options": ["Castries", "Roseau", "Kingstown", "Saint-Georges"],
+"correct": 1,
+"note": "À ne pas confondre avec la République dominicaine (Saint-Domingue)."
+},
+{
+"text": "Quel fleuve traverse Budapest en séparant Buda de Pest ?",
+"options": ["La Tisza", "Le Danube", "La Drave", "La Save"],
+"correct": 1,
+"note": "Deuxième plus long fleuve d’Europe."
+},
+{
+"text": "Quel pays africain possède le point le plus oriental du continent ?",
+"options": ["Érythrée", "Somalie", "Kenya", "Djibouti"],
+"correct": 1,
+"note": "Le cap Guardafui / Ras Hafun dans la Corne de l’Afrique."
+},
+{
+"text": "Quelle est la capitale de Sainte-Lucie ?",
+"options": ["Bridgetown", "Castries", "Basseterre", "Roseau"],
+"correct": 1,
+"note": "Dans les Petites Antilles."
+},
+{
+"text": "Quel est le nom du détroit qui sépare l’île de Chypre de la Turquie ?",
+"options": ["Détroit de Sicile", "Détroit de Chypre / mer Levantine", "Détroit d’Otrante", "Canal de Corfou"],
+"correct": 1,
+"note": "Situé dans l’est de la Méditerranée."
+},
+{
+"text": "Quel pays a pour capitale Saint-Vincent-et-les-Grenadines ? (Piège : nom de la ville)",
+"options": ["Kingstown", "St. John’s", "Basseterre", "Bridgetown"],
+"correct": 0,
+"note": "Kingstown est la capitale de Saint-Vincent-et-les-Grenadines."
+},
+{
+"text": "Quel lac se situe dans le grand Rift africain entre la RDC et l’Ouganda ?",
+"options": ["Lac Kivu", "Lac Édouard", "Lac Turkana", "Lac Malawi"],
+"correct": 1,
+"note": "Avec le lac Albert plus au nord."
+},
+{
+"text": "Quelle est la capitale de la Grenade ?",
+"options": ["Saint-Georges", "Roseau", "Castries", "Kingstown"],
+"correct": 0,
+"note": "Dans les Antilles."
+},
+{
+"text": "Quel pays possède la plus longue frontière terrestre continue au monde ?",
+"options": ["Russie et Kazakhstan", "États-Unis et Canada", "Chine et Mongolie", "Argentine et Chili"],
+"correct": 1,
+"note": "Environ 8 891 km (avec l’Alaska)."
+},
+{
+"text": "Quel est le nom du détroit entre l’île de Crète et le Péloponnèse ?",
+"options": ["Détroit de Cythère", "Détroit de Karpathos", "Détroit de Kassos", "Détroit de Messine"],
+"correct": 0,
+"note": "Relie la mer Égée à la mer Ionienne."
+},
+{
+"text": "Quelle est la capitale d’Antigua-et-Barbuda ?",
+"options": ["Basseterre", "Saint John’s", "Bridgetown", "Road Town"],
+"correct": 1,
+"note": "Dans les Caraïbes."
+},
+{
+"text": "Quel fleuve forme la frontière entre le Laos et la Thaïlande sur une grande distance ?",
+"options": ["La Salouen", "Le Mékong", "L’Irrawaddy", "Le Chao Phraya"],
+"correct": 1,
+"note": "Artère majeure de l’Asie du Sud-Est."
+},
+{
+"text": "Quel pays a pour capitale Basseterre ?",
+"options": ["Dominique", "Saint-Christophe-et-Niévès", "Barbade", "Grenade"],
+"correct": 1,
+"note": "Aussi appelé Saint-Kitts-et-Nevis."
+},
+{
+"text": "Quel est le point le plus bas d’Asie (et de la Terre) ?",
+"options": ["Dépression de Tourfan", "Mer Morte", "Lac Assal", "Dépression du Danakil"],
+"correct": 1,
+"note": "Environ -430 m sous le niveau de la mer."
+},
+{
+"text": "Quelle île appartient au Danemark mais se situe géographiquement en Amérique du Nord ?",
+"options": ["Islande", "Groenland", "Îles Féroé", "Bornholm"],
+"correct": 1,
+"note": "Plus grande île du monde (hors continents)."
+},
+{
+"text": "Quel détroit sépare l’île de Bali de l’île de Lombok ?",
+"options": ["Détroit de Bali", "Détroit de Lombok", "Détroit de Makassar", "Détroit de la Sonde"],
+"correct": 1,
+"note": "Suit la célèbre ligne biogéographique de Wallace."
+},
+{
+"text": "Quelle est la capitale du Botswana ? (Rappel si besoin, sinon variante : quel fleuve borde le nord du Botswana ?)",
+"options": ["Le Zambèze", "L’Orange", "Le Limpopo", "Le Congo"],
+"correct": 0,
+"note": "Au niveau de Kazungula, quadruple point frontalier quasi-unique."
+},
+{
+"text": "Quel est le nom de la mer située entre la Corée du Sud et la Chine ?",
+"options": ["Mer du Japon", "Mer Jaune", "Mer de Chine méridionale", "Mer de Bohai"],
+"correct": 1,
+"note": "Relie la mer de Chine orientale à la mer de Bohai."
+},
+{
+"text": "Quel pays d’Afrique a le plus grand nombre d’habitants ?",
+"options": ["Éthiopie", "Égypte", "Nigeria", "RDC"],
+"correct": 2,
+"note": "Plus de 220 millions d’habitants."
+},
+{
+"text": "Quel détroit sépare l’île de Taïwan de la Chine continentale ?",
+"options": ["Détroit de Luçon", "Détroit de Taïwan (Formose)", "Canal de Bashi", "Détroit de Corée"],
+"correct": 1,
+"note": "Environ 180 km de large au plus étroit."
+},
+{
+"text": "Quelle est la capitale de la Barbade ?",
+"options": ["Bridgetown", "Kingston", "Port-d’Espagne", "Nassau"],
+"correct": 0,
+"note": "Île des Petites Antilles."
+},
+{
+"text": "Quel fleuve traverse Vienne, Bratislava, Budapest et Belgrade ?",
+"options": ["Le Rhin", "Le Danube", "L’Elbe", "La Vistule"],
+"correct": 1,
+"note": "Le seul fleuve au monde à traverser 4 capitales."
+},
+{
+"text": "Quel pays possède la plus grande île entièrement entourée par un autre pays (en dehors du Lesotho) ?",
+"options": ["Saint-Marin", "Vatican", "Eswatini", "Andorre"],
+"correct": 0,
+"note": "Enclavé dans l’Italie (le Vatican est encore plus petit)."
+},
+{
+"text": "Quel est le nom du détroit entre l’Alaska et la Sibérie ? (Déjà vu -> variante : quelle ligne de changement de date passe près de ce détroit ?)",
+"options": ["Méridien de Greenwich", "Ligne internationale de changement de date", "Tropique du Cancer", "Cercle polaire"],
+"correct": 1,
+"note": "Elle zigzague dans le Pacifique pour respecter les fuseaux nationaux."
+},
+{
+"text": "Quelle est la capitale des Bahamas ?",
+"options": ["Freeport", "Nassau", "George Town", "Hamilton"],
+"correct": 1,
+"note": "Sur l’île de New Providence."
+},
+{
+"text": "Quel pays d’Europe compte le plus de pays frontaliers ?",
+"options": ["Allemagne", "France", "Autriche", "Russie"],
+"correct": 0,
+"note": "9 pays frontaliers pour l’Allemagne (la France en a 8 en métropole, plus avec l’Outre-mer)."
+},
+{
+"text": "Quel désert s’étend sur le nord du Chili et le sud du Pérou ?",
+"options": ["Patagonie", "Atacama", "Sechura", "Mojave"],
+"correct": 1,
+"note": "Considéré comme le désert non polaire le plus aride du monde."
+},
+{
+"text": "Quelle est la capitale de Trinité-et-Tobago ?",
+"options": ["San Fernando", "Port-d’Espagne", "Scarborough", "Arima"],
+"correct": 1,
+"note": "Sur l’île de Trinité."
+},
+{
+"text": "Quel fleuve se jette dans l’océan Atlantique en formant un estuaire commun avec l’Uruguay ?",
+"options": ["Le Paraná", "Le Río de la Plata", "Le Paraguay", "Le Salado"],
+"correct": 1,
+"note": "Entre Buenos Aires et Montevideo."
+},
+{
+"text": "Quel archipel appartient à la Norvège dans l’océan Arctique ?",
+"options": ["Svalbard", "Îles Lofoten", "Îles Féroé", "Îles Åland"],
+"correct": 0,
+"note": "Incluant le Spitzberg."
+},
+{
+"text": "Quelle est la capitale du Sri Lanka (officielle/administrative) ?",
+"options": ["Colombo", "Sri Jayawardenapura Kotte", "Kandy", "Galle"],
+"correct": 1,
+"note": "Colombo reste la capitale économique."
+},
+{
+"text": "Quel détroit sépare l’Italie continentale de la Sicile ?",
+"options": ["Détroit d’Otrante", "Détroit de Messine", "Canal de Sicile", "Bouches de Bonifacio"],
+"correct": 1,
+"note": "Environ 3 km au plus étroit."
+},
+{
+"text": "Quel pays a pour capitale Bandar Seri Begawan ?",
+"options": ["Malaisie", "Brunei", "Indonésie", "Philippines"],
+"correct": 1,
+"note": "Sur l’île de Bornéo."
+},
+{
+"text": "Quel est le nom du massif montagneux qui sépare l’Espagne de la France ?",
+"options": ["Cantabriques", "Pyrénées", "Sierra Nevada", "Système ibérique"],
+"correct": 1,
+"note": "De l’Atlantique à la Méditerranée."
+},
+{
+"text": "Quel lac est le plus grand d’Afrique ?",
+"options": ["Lac Tanganyika", "Lac Victoria", "Lac Malawi", "Lac Tchad"],
+"correct": 1,
+"note": "Partagé par l’Ouganda, le Kenya et la Tanzanie."
+},
+{
+"text": "Quelle est la capitale de la Mongolie ?",
+"options": ["Erdenet", "Oulan-Bator", "Darkhan", "Mörön"],
+"correct": 1,
+"note": "La capitale la plus froide du monde en moyenne."
+},
+{
+"text": "Quel détroit relie la mer d’Irlande à l’océan Atlantique au nord ?",
+"options": ["Canal Saint-Georges", "Canal du Nord", "Détroit de Douvres", "Minch"],
+"correct": 1,
+"note": "Entre l’Écosse et l’Irlande du Nord."
+},
+{
+"text": "Quel pays d’Amérique du Sud est le seul à avoir des côtes sur l’Atlantique et le Pacifique ?",
+"options": ["Colombie", "Équateur", "Venezuela", "Guyana"],
+"correct": 0,
+"note": "La Colombie."
+},
+{
+"text": "Quelle est la capitale du Népal ?",
+"options": ["Pokhara", "Katmandou", "Lalitpur", "Bhaktapur"],
+"correct": 1,
+"note": "Dans l’Himalaya."
+},
+{
+"text": "Quel est le nom de la mer située entre la Russie, l’Alaska et le Canada ?",
+"options": ["Mer de Beaufort", "Mer de Béring", "Mer des Tchouktches", "Mer de Sibérie orientale"],
+"correct": 2,
+"note": "Au nord du détroit de Béring (la mer de Beaufort est plus à l’est)."
+},
+{
+"text": "Quel pays a pour capitale Doha ?",
+"options": ["Bahreïn", "Qatar", "Koweït", "Oman"],
+"correct": 1,
+"note": "Sur le golfe Persique."
+},
+{
+"text": "Quel fleuve traverse Le Caire ?",
+"options": ["L’Euphrate", "Le Nil", "Le Jourdain", "Le Tigre"],
+"correct": 1,
+"note": "Avant son delta sur la Méditerranée."
+},
+{
+"text": "Quel pays possède l’île de Bornéo en majorité ?",
+"options": ["Malaisie", "Indonésie", "Brunei", "Philippines"],
+"correct": 1,
+"note": "Le Kalimantan indonésien."
+},
+{
+"text": "Quelle est la capitale de Mascate ?",
+"options": ["Yémen", "Oman", "Émirats arabes unis", "Bahreïn"],
+"correct": 1,
+"note": "Mascate est la capitale d’Oman."
+},
+{
+"text": "Quel détroit sépare la Corse de la Sardaigne ?",
+"options": ["Détroit de Messine", "Bouches de Bonifacio", "Canal de Corse", "Détroit de Sicile"],
+"correct": 1,
+"note": "Environ 11 km de large."
+},
+{
+"text": "Quel pays a pour capitale Manama ?",
+"options": ["Qatar", "Bahreïn", "Koweït", "Oman"],
+"correct": 1,
+"note": "Archipel du golfe Persique."
+},
+{
+"text": "Quel est le plus long fleuve d’Asie ?",
+"options": ["Le Mékong", "Le Yangtsé (Fleuve Bleu)", "Le Fleuve Jaune", "L’Ob"],
+"correct": 1,
+"note": "Environ 6 300 km en Chine."
+},
+{
+"text": "Quelle est la capitale d’Amman ?",
+"options": ["Liban", "Jordanie", "Syrie", "Irak"],
+"correct": 1,
+"note": "Amman est la capitale de la Jordanie."
+},
+{
+"text": "Quel pays européen a la côte la plus courte sur la mer Adriatique ? (Piège : Bosnie-Herzégovine à Neum)",
+"options": ["Slovénie", "Bosnie-Herzégovine", "Monténégro", "Albanie"],
+"correct": 1,
+"note": "Environ 20 km à Neum."
+},
+{
+"text": "Quelle est la capitale de Beyrouth ?",
+"options": ["Syrie", "Liban", "Chypre", "Israël"],
+"correct": 1,
+"note": "Beyrouth est la capitale du Liban."
+},
+{
+"text": "Quel détroit relie la mer du Nord à la Manche ?",
+"options": ["Détroit de Skagerrak", "Détroit du Pas-de-Calais (Douvres)", "Canal de Bristol", "Détroit de Kattegat"],
+"correct": 1,
+"note": "Environ 34 km entre la France et l’Angleterre."
+},
+{
+"text": "Quel pays a pour capitale Abou Dhabi ?",
+"options": ["Arabie saoudite", "Émirats arabes unis", "Qatar", "Oman"],
+"correct": 1,
+"note": "Dubaï est la plus grande ville, pas la capitale fédérale."
+},
+{
+"text": "Quel est le plus haut sommet d’Afrique ?",
+"options": ["Mont Kenya", "Kilimandjaro", "Mont Meru", "Ras Dashan"],
+"correct": 1,
+"note": "5 895 m en Tanzanie."
+},
+{
+"text": "Quelle est la capitale de l’Arménie ?",
+"options": ["Tbilissi", "Erevan", "Bakou", "Gyumri"],
+"correct": 1,
+"note": "Dans le Caucase."
+},
+{
+"text": "Quel pays a pour capitale Tbilissi ?",
+"options": ["Arménie", "Géorgie", "Azerbaïdjan", "Moldavie"],
+"correct": 1,
+"note": "Sur les rives de la Koura."
+},
+{
+"text": "Quel pays a pour capitale Bakou ?",
+"options": ["Géorgie", "Azerbaïdjan", "Turkménistan", "Kazakhstan"],
+"correct": 1,
+"note": "Au bord de la mer Caspienne."
+},
+{
+"text": "Quel détroit relie la mer Caspienne ? (Piège : elle est fermée)",
+"options": ["Aucun détroit", "Bosphore", "Détroit d’Ormuz", "Détroit de Kertch"],
+"correct": 0,
+"note": "C’est un lac endoréique (sans issue maritime)."
+},
+{
+"text": "Quel pays a pour capitale Reykjavik ?",
+"options": ["Groenland", "Islande", "Norvège", "Finlande"],
+"correct": 1,
+"note": "La capitale la plus septentrionale d’un État souverain."
+},
+{
+"text": "Quel est le nom du canal qui relie la mer Baltique à la mer du Nord en Allemagne ?",
+"options": ["Canal du Midi", "Canal de Kiel", "Canal Rhin-Main-Danube", "Canal Albert"],
+"correct": 1,
+"note": "L’un des canaux maritimes les plus fréquentés au monde."
+},
+{
+"text": "Quelle est la capitale de la Macédoine du Nord ?",
+"options": ["Tirana", "Skopje", "Sofia", "Podgorica"],
+"correct": 1,
+"note": "Traversée par le Vardar."
+},
+{
+"text": "Quel pays a pour capitale Podgorica ?",
+"options": ["Serbie", "Monténégro", "Bosnie-Herzégovine", "Albanie"],
+"correct": 1,
+"note": "Dans les Balkans."
+},
+{
+"text": "Quel pays a pour capitale Tirana ?",
+"options": ["Kosovo", "Albanie", "Macédoine du Nord", "Grèce"],
+"correct": 1,
+"note": "Sur la côte adriatique/ionienne."
+},
+{
+"text": "Quel est le nom du plateau qui s’étend sur le nord de l’Inde et du Pakistan ?",
+"options": ["Deccan", "Plaine indo-gangétique", "Plateau iranien", "Pamir"],
+"correct": 1,
+"note": "L’une des régions les plus densément peuplées au monde."
+},
+{
+"text": "Quelle est la capitale de la Lettonie ?",
+"options": ["Tallinn", "Riga", "Vilnius", "Kaunas"],
+"correct": 1,
+"note": "Au bord du golfe de Riga."
+},
+{
+"text": "Quelle est la capitale de l’Estonie ?",
+"options": ["Riga", "Tallinn", "Tartu", "Helsinki"],
+"correct": 1,
+"note": "Face à Helsinki de l’autre côté du golfe de Finlande."
+},
+{
+"text": "Quelle est la capitale de la Lituanie ?",
+"options": ["Riga", "Vilnius", "Klaipėda", "Minsk"],
+"correct": 1,
+"note": "La plus méridionale des trois capitales baltes."
+},
+{
+"text": "Quel fleuve traverse Minsk ?",
+"options": ["Le Dniepr", "Le Svislach", "Le Niémen", "La Bérézina"],
+"correct": 1,
+"note": "Affluent de la Bérézina."
+},
+{
+"text": "Quel pays a pour capitale Ljubljana ?",
+"options": ["Croatie", "Slovénie", "Autriche", "Slovaquie"],
+"correct": 1,
+"note": "Entre les Alpes et l’Adriatique."
+},
+{
+"text": "Quel est le nom de la mer située au sud de la mer Noire, reliée par le Bosphore ?",
+"options": ["Mer Égée", "Mer de Marmara", "Mer d’Azov", "Mer Ionienne"],
+"correct": 1,
+"note": "Entièrement en Turquie."
+},
+{
+"text": "Quelle est la capitale de l’Équateur ?",
+"options": ["Guayaquil", "Quito", "Cuenca", "Loja"],
+"correct": 1,
+"note": "L’une des capitales les plus hautes du monde (≈ 2 850 m)."
+},
+{
+"text": "Quelle est la capitale de la Bolivie (siège du gouvernement) ?",
+"options": ["Sucre", "La Paz", "Santa Cruz", "Cochabamba"],
+"correct": 1,
+"note": "Sucre est la capitale constitutionnelle."
+},
+{
+"text": "Quel pays a pour capitale Asuncion ?",
+"options": ["Uruguay", "Paraguay", "Bolivie", "Argentine"],
+"correct": 1,
+"note": "Sur le fleuve Paraguay."
+},
+{
+"text": "Quelle est la capitale de l’Uruguay ?",
+"options": ["Punta del Este", "Montevideo", "Salto", "Colonia"],
+"correct": 1,
+"note": "Sur la rive nord du Río de la Plata."
+},
+{
+"text": "Quel détroit sépare l’île du Sud de la Nouvelle-Zélande de l’île Stewart ?",
+"options": ["Détroit de Cook", "Détroit de Foveaux", "Détroit de Bass", "Détroit de Torres"],
+"correct": 1,
+"note": "À l’extrême sud du pays."
+},
+{
+"text": "Quel pays a pour capitale Paramaribo ? (Déjà vu -> variante : quelle langue officielle parle-t-on au Suriname ?)",
+"options": ["Espagnol", "Néerlandais", "Anglais", "Portugais"],
+"correct": 1,
+"note": "Le néerlandais."
+},
+{
+"text": "Quel est le nom du désert situé dans le sud-ouest des États-Unis et le nord du Mexique ?",
+"options": ["Atacama", "Sonora", "Rub al-Khali", "Gobi"],
+"correct": 1,
+"note": "Célèbre pour ses cactus saguaros."
+},
+{
+"text": "Quelle est la capitale du Cameroun ? (Déjà vu -> variante : quel volcan domine le sud-ouest du Cameroun ?)",
+"options": ["Nyiragongo", "Mont Cameroun", "Erta Ale", "Karisimbi"],
+"correct": 1,
+"note": "Point culminant d’Afrique de l’Ouest (≈ 4 040 m)."
+},
+{
+"text": "Quel pays a pour capitale Kigali ?",
+"options": ["Burundi", "Rwanda", "Ouganda", "Tanzanie"],
+"correct": 1,
+"note": "Le pays aux mille collines."
+},
+{
+"text": "Quel fleuve traverse Kinshasa et Brazzaville face à face ?",
+"options": ["Le Niger", "Le Congo", "L’Oubangui", "Le Zambèze"],
+"correct": 1,
+"note": "Les deux capitales les plus proches du monde."
+},
+{
+"text": "Quelle est la capitale de la Namibie ?",
+"options": ["Walvis Bay", "Windhoek", "Swakopmund", "Lüderitz"],
+"correct": 1,
+"note": "Au centre du pays."
+},
+{
+"text": "Quel pays a pour capitale Harare ?",
+"options": ["Zambie", "Zimbabwe", "Botswana", "Malawi"],
+"correct": 1,
+"note": "Ancienne Salisbury."
+},
+{
+"text": "Quel est le nom du fleuve qui forme les chutes Victoria entre la Zambie et le Zimbabwe ?",
+"options": ["Le Limpopo", "Le Zambèze", "L’Okavango", "Le Kafue"],
+"correct": 1,
+"note": "Appelées Mosi-oa-Tunya en langue locale."
+},
+{
+"text": "Quelle est la capitale de Madagascar ?",
+"options": ["Toamasina", "Antananarivo", "Mahajanga", "Fianarantsoa"],
+"correct": 1,
+"note": "Sur les Hautes Terres centrales."
+},
+{
+"text": "Quel pays a pour capitale Port-Louis ?",
+"options": ["Seychelles", "Maurice", "Comores", "Madagascar"],
+"correct": 1,
+"note": "Sur l’océan Indien."
+},
+{
+"text": "Quelle est la capitale des Seychelles ?",
+"options": ["Praslin", "Victoria", "La Digue", "Beau Vallon"],
+"correct": 1,
+"note": "Sur l’île de Mahé."
+},
+{
+"text": "Quel pays a pour capitale Moroni ?",
+"options": ["Maurice", "Comores", "Mayotte", "Cap-Vert"],
+"correct": 1,
+"note": "Sur l’île de Grande Comore."
+},
+{
+"text": "Quel pays a pour capitale Praia ?",
+"options": ["São Tomé", "Cap-Vert", "Guinée-Bissau", "Gambie"],
+"correct": 1,
+"note": "Sur l’île de Santiago."
+},
+{
+"text": "Quel pays a pour capitale São Tomé ?",
+"options": ["Cap-Vert", "São Tomé-et-Príncipe", "Guinée équatoriale", "Angola"],
+"correct": 1,
+"note": "Archipel du golfe de Guinée."
+},
+{
+"text": "Quel est le nom du détroit entre la Floride et Cuba ?",
+"options": ["Canal du Yucatán", "Détroit de Floride", "Passage du Vent", "Canal de Mona"],
+"correct": 1,
+"note": "Relie le golfe du Mexique à l’Atlantique."
+},
+{
+"text": "Quelle est la capitale de la Jamaïque ?",
+"options": ["Montego Bay", "Kingston", "Ocho Rios", "Negril"],
+"correct": 1,
+"note": "Sur la côte sud-est de l’île."
+},
+{
+"text": "Quel pays partage l’île d’Hispaniola avec Haïti ?",
+"options": ["Jamaïque", "République dominicaine", "Cuba", "Porto Rico"],
+"correct": 1,
+"note": "Saint-Domingue est la capitale."
+},
+{
+"text": "Quel est le nom du détroit entre l’Australie et la Nouvelle-Guinée ?",
+"options": ["Détroit de Bass", "Détroit de Torres", "Détroit de Cook", "Mer d’Arafura"],
+"correct": 1,
+"note": "Parsemé d’îles et de récifs."
+},
+{
+"text": "Quelle est la capitale de Fidji ?",
+"options": ["Nadi", "Suva", "Lautoka", "Labasa"],
+"correct": 1,
+"note": "Sur l’île de Viti Levu."
+},
+{
+"text": "Quel pays a pour capitale Apia ?",
+"options": ["Tonga", "Samoa", "Niue", "Tuvalu"],
+"correct": 1,
+"note": "Sur l’île d’Upolu."
+},
+{
+"text": "Quel est le nom de la fosse océanique la plus profonde connue ?",
+"options": ["Fosse de Porto Rico", "Fosse des Mariannes", "Fosse de Java", "Fosse des Tonga"],
+"correct": 1,
+"note": "Environ 11 000 m dans le Pacifique occidental."
+},
+{
+"text": "Quel pays a pour capitale Manille ?",
+"options": ["Indonésie", "Philippines", "Malaisie", "Vietnam"],
+"correct": 1,
+"note": "Sur l’île de Luçon."
+},
+{
+"text": "Quel fleuve traverse Hanoï ?",
+"options": ["Le Mékong", "Le Fleuve Rouge", "La Rivière des Parfums", "La Saïgon"],
+"correct": 1,
+"note": "Au nord du Vietnam."
+}
+{
+"text": "Quelle petite exclave émiratie se trouve à l’intérieur de l’enclave omanaise de Madha ?",
+"options": ["Nahwa", "Dibba", "Khor Fakkan", "Kalba"],
+"correct": 0,
+"note": "Un cas célèbre de contre-enclave au Moyen-Orient."
+},
+{
+"text": "Quel détroit sépare l’île de Hokkaido de l’île de Honshu au Japon ?",
+"options": ["Détroit de Tsugaru", "Détroit de Kanmon", "Détroit de Soya", "Détroit de Bungo"],
+"correct": 0,
+"note": "Franchi par le tunnel sous-marin du Seikan."
+},
+{
+"text": "Quel est le nom du détroit qui sépare l’île de Sakhaline du continent asiatique ?",
+"options": ["Détroit de Tatarie", "Détroit de Béring", "Détroit de La Pérouse", "Détroit de Kouriles"],
+"correct": 0,
+"note": "Relie la mer d’Okhotsk à la mer du Japon."
+},
+{
+"text": "Quel pays d’Amérique du Sud possède le point le plus oriental du continent ?",
+"options": ["Brésil", "Guyana", "Suriname", "Guyane française"],
+"correct": 0,
+"note": "Ponta do Seixas, à João Pessoa (État de Paraíba)."
+},
+{
+"text": "Quelle est la capitale administrative de la Côte d’Ivoire ?",
+"options": ["Abidjan", "Yamoussoukro", "Bouaké", "San-Pédro"],
+"correct": 1,
+"note": "Abidjan reste la capitale économique et la plus grande ville."
+},
+{
+"text": "Quel canal relie le golfe de Corinthe au golfe Saronique en Grèce ?",
+"options": ["Canal de Corinthe", "Canal de Kiel", "Canal de Suez", "Canal de Panama"],
+"correct": 0,
+"note": "Creusé à la fin du XIXe siècle dans une tranchée calcaire étroite."
+},
+{
+"text": "Quel pays européen est le seul à être entièrement enclavé dans un autre pays tout en contenant lui-même une enclave ? (Piège : aucun, mais lequel a la plus grande enclave ?)" ,
+"options": ["Lesotho", "Saint-Marin", "Vatican", "Andorre"],
+"correct": 0,
+"note": "Le Lesotho est entièrement entouré par l’Afrique du Sud."
+},
+{
+"text": "Quel est le nom du tripoint fluvial entre la Zambie, la Namibie et le Botswana ?",
+"options": ["Kazungula", "Victoria Falls", "Caprivi", "Livingstone"],
+"correct": 0,
+"note": "Souvent cité comme un quasi-quadripoint avec le Zimbabwe tout proche."
+},
+{
+"text": "Quelle mer marginale se situe entre la Suède, la Finlande, la Russie et les pays baltes ?",
+"options": ["Mer de Barents", "Mer Baltique", "Mer Blanche", "Mer de Norvège"],
+"correct": 1,
+"note": "Saumâtre et parsemée de milliers d’îles."
+},
+{
+"text": "Quel est le nom de la frontière terrestre la plus courte au monde (selon les classements usuels) ?",
+"options": ["Botswana–Zambie", "Espagne–Maroc (Ceuta)", "Gibraltar–Espagne", "France–Pays-Bas (Saint-Martin)"],
+"correct": 0,
+"note": "La frontière Botswana–Zambie ne mesure qu’environ 150 à 700 mètres selon les sources."
+},
+{
+"text": "Quelle île de l’océan Indien appartient au Yémen et est célèbre pour ses dragonniers ?",
+"options": ["Socotra", "Farasan", "Kamaran", "Hanish"],
+"correct": 0,
+"note": "Classée au patrimoine mondial de l’UNESCO pour sa biodiversité."
+},
+{
+"text": "Quel fleuve traverse la ville de Khartoum au point de confluence des Nil Blanc et Bleu ?",
+"options": ["Le Nil", "Le Niger", "L’Atbara", "Le Chari"],
+"correct": 0,
+"note": "Capitale du Soudan."
+},
+{
+"text": "Quel détroit sépare l’île de Kyushu de l’île de Honshu au Japon ?",
+"options": ["Détroit de Kanmon", "Détroit de Tsugaru", "Détroit de Kii", "Détroit de Bungo"],
+"correct": 0,
+"note": "Relie la mer Intérieure de Seto à la mer du Japon."
+},
+{
+"text": "Quel pays d’Asie centrale a perdu la majeure partie de la mer d’Aral ?",
+"options": ["Kazakhstan et Ouzbékistan", "Turkménistan et Kirghizistan", "Tadjikistan et Kazakhstan", "Ouzbékistan et Iran"],
+"correct": 0,
+"note": "À cause du détournement des fleuves Amou-Daria et Syr-Daria."
+},
+{
+"text": "Quelle est la capitale de la Micronésie (États fédérés de Micronésie) ?",
+"options": ["Palikir", "Majuro", "Yaren", "Funafuti"],
+"correct": 0,
+"note": "Sur l’île de Pohnpei."
+},
+{
+"text": "Quelle est la capitale des Îles Marshall ?",
+"options": ["Majuro", "Tarawa", "Palikir", "Honiara"],
+"correct": 0,
+"note": "Atoll du Pacifique central."
+},
+{
+"text": "Quelle est la capitale de Nauru ?",
+"options": ["Yaren (district de facto)", "Aiwo", "Denigomodu", "Meneng"],
+"correct": 0,
+"note": "Nauru n’a pas de capitale officielle déclarée."
+},
+{
+"text": "Quelle est la capitale de Palaos ?",
+"options": ["Ngerulmud", "Koror", "Melekeok", "Airai"],
+"correct": 0,
+"note": "La moins peuplée des capitales d’État souverain."
+},
+{
+"text": "Quelle est la capitale des Îles Salomon ?",
+"options": ["Honiara", "Port-Vila", "Nukuʻalofa", "Apia"],
+"correct": 0,
+"note": "Sur l’île de Guadalcanal."
+},
+{
+"text": "Quelle est la capitale du Vanuatu ?",
+"options": ["Port-Vila", "Luganville", "Suva", "Nadi"],
+"correct": 0,
+"note": "Sur l’île d’Éfaté."
+},
+{
+"text": "Quelle est la capitale des Tonga ?",
+"options": ["Nukuʻalofa", "Neiafu", "Apia", "Alofi"],
+"correct": 0,
+"note": "Sur l’île de Tongatapu."
+},
+{
+"text": "Quelle est la capitale des Tuvalu ?",
+"options": ["Funafuti", "Vaiaku", "Tarawa", "Majuro"],
+"correct": 0,
+"note": "L’un des États les moins peuplés au monde."
+},
+{
+"text": "Quel détroit sépare la péninsule du Kamtchatka des îles Kouriles ?",
+"options": ["Détroit de Paramouchir / Premier détroit des Kouriles", "Détroit de Béring", "Détroit de Tatarie", "Détroit de Corée"],
+"correct": 0,
+"note": "En Extrême-Orient russe."
+},
+{
+"text": "Quel est le nom du plateau volcanique qui couvre une grande partie de l’Inde péninsulaire ?",
+"options": ["Plateau du Deccan", "Plateau de Malwa", "Plateau du Tibet", "Plateau d’Anatolie"],
+"correct": 0,
+"note": "Formé par d’anciennes coulées de trapps."
+},
+{
+"text": "Quel fleuve se jette dans la mer d’Aral par le nord (en Kazakhstan) ?",
+"options": ["Le Syr-Daria", "L’Amou-Daria", "L’Ili", "L’Oural"],
+"correct": 0,
+"note": "L’Amou-Daria se situe plus au sud."
+},
+{
+"text": "Quel pays possède la plus grande superficie de forêt boréale (taïga) ?",
+"options": ["Russie", "Canada", "Brésil", "États-Unis"],
+"correct": 0,
+"note": "Devant le Canada."
+},
+{
+"text": "Quel détroit relie la mer de Marmara à la mer Égée ?",
+"options": ["Détroit des Dardanelles", "Bosphore", "Détroit de Kertch", "Détroit d’Otrante"],
+"correct": 0,
+"note": "Aussi appelé Hellespont dans l’Antiquité."
+},
+{
+"text": "Quel détroit relie la mer Noire à la mer d’Azov ?",
+"options": ["Détroit de Kertch", "Bosphore", "Dardanelles", "Détroit d’Ormuz"],
+"correct": 0,
+"note": "Entre la Crimée et la péninsule de Taman."
+},
+{
+"text": "Quelle est la capitale du Kirghizistan ?",
+"options": ["Bichkek", "Och", "Douchanbé", "Tachkent"],
+"correct": 0,
+"note": "Au pied des monts Tian Shan."
+},
+{
+"text": "Quelle est la capitale du Tadjikistan ?",
+"options": ["Douchanbé", "Khoudjand", "Bichkek", "Achgabat"],
+"correct": 0,
+"note": "Dans la vallée de Hissar."
+},
+{
+"text": "Quelle est la capitale du Turkménistan ?",
+"options": ["Achgabat", "Türkmenabat", "Mary", "Noukous"],
+"correct": 0,
+"note": "Connue pour son architecture en marbre blanc."
+},
+{
+"text": "Quelle est la capitale de l’Ouzbékistan ?",
+"options": ["Tachkent", "Samarcande", "Boukhara", "Khiva"],
+"correct": 0,
+"note": "Plus grande ville d’Asie centrale."
+},
+{
+"text": "Quel lac d’Asie centrale est le plus profond du monde ?",
+"options": ["Lac Baïkal", "Lac Issyk-Koul", "Lac Balkhach", "Lac Khövsgöl"],
+"correct": 0,
+"note": "Environ 1 642 m de profondeur en Sibérie."
+},
+{
+"text": "Quel est le nom du désert froid qui s’étend sur le nord de la Chine et le sud de la Mongolie ?",
+"options": ["Désert de Gobi", "Désert du Taklamakan", "Désert du Kara-Koum", "Désert du Kyzylkoum"],
+"correct": 0,
+"note": "L’un des plus grands déserts du monde."
+},
+{
+"text": "Quel pays d’Afrique a le plus grand nombre de pays frontaliers ?",
+"options": ["République démocratique du Congo", "Soudan", "Tanzanie", "Éthiopie"],
+"correct": 0,
+"note": "9 pays frontaliers pour la RDC."
+},
+{
+"text": "Quel fleuve forme la frontière entre l’Argentine et l’Uruguay sur sa partie supérieure ?",
+"options": ["Le fleuve Uruguay", "Le Paraná", "Le Paraguay", "Le Pilcomayo"],
+"correct": 0,
+"note": "Avant de confluer dans le Río de la Plata."
+},
+{
+"text": "Quel est le nom de la petite île franco-espagnole en condominium sur la Bidassoa ?",
+"options": ["Île des Faisans", "Île de Ré", "Île d’Aix", "Île de Tabarca"],
+"correct": 0,
+"note": "Elle change de souveraineté tous les six mois."
+},
+{
+"text": "Quel détroit sépare l’île de Terre-Neuve du Labrador ?",
+"options": ["Détroit de Belle-Isle", "Détroit de Cabot", "Détroit de Davis", "Détroit d’Hudson"],
+"correct": 0,
+"note": "Au nord-est du Canada."
+},
+{
+"text": "Quel est le nom du détroit entre l’île du Cap-Breton et Terre-Neuve ?",
+"options": ["Détroit de Cabot", "Détroit de Belle-Isle", "Détroit de Canso", "Détroit de Juan de Fuca"],
+"correct": 0,
+"note": "Principale sortie du golfe du Saint-Laurent."
+},
+{
+"text": "Quel pays d’Europe compte le plus grand nombre d’îles ?",
+"options": ["Suède", "Norvège", "Finlande", "Grèce"],
+"correct": 0,
+"note": "Plus de 260 000 îles recensées selon les définitions."
+},
+{
+"text": "Quelle est la capitale de la Moldavie ?",
+"options": ["Chișinău", "Tiraspol", "Bălți", "Cahul"],
+"correct": 0,
+"note": "Située sur la rivière Bîc."
+},
+{
+"text": "Quel fleuve traverse Varsovie ?",
+"options": ["L’Oder", "La Vistule", "Le Bug", "La Warta"],
+"correct": 1,
+"note": "Plus long fleuve de Pologne."
+},
+{
+"text": "Quel fleuve traverse Prague ?",
+"options": ["L’Elbe", "La Vltava", "La Morava", "L’Odra"],
+"correct": 1,
+"note": "Affluent de l’Elbe."
+},
+{
+"text": "Quel est le point culminant de l’Amérique du Nord ?",
+"options": ["Mont Logan", "Denali (Mont McKinley)", "Pic d’Orizaba", "Mont Whitney"],
+"correct": 1,
+"note": "6 190 m en Alaska."
+},
+{
+"text": "Quel est le point culminant de l’Amérique du Sud ?",
+"options": ["Aconcagua", "Ojos del Salado", "Huascarán", "Chimborazo"],
+"correct": 0,
+"note": "6 961 m en Argentine."
+},
+{
+"text": "Quel est le point culminant de l’Europe (selon la limite du Caucase) ?",
+"options": ["Mont Blanc", "Elbrouz", "Dykh-Taou", "Grossglockner"],
+"correct": 1,
+"note": "5 642 m en Russie (Caucase)."
+},
+{
+"text": "Quel détroit sépare la péninsule arabique de l’Afrique (Djibouti / Érythrée) ?",
+"options": ["Détroit de Bab-el-Mandeb", "Détroit d’Ormuz", "Détroit de Tiran", "Canal de Suez"],
+"correct": 0,
+"note": "Relie la mer Rouge au golfe d’Aden."
+},
+{
+"text": "Quel est le nom du golfe situé entre l’Iran et la péninsule arabique ?",
+"options": ["Golfe Persique", "Golfe d’Oman", "Golfe d’Aden", "Golfe d’Aqaba"],
+"correct": 0,
+"note": "Accessible par le détroit d’Ormuz."
+},
+{
+"text": "Quelle est la capitale du Burkina Faso ?",
+"options": ["Bobo-Dioulasso", "Ouagadougou", "Koudougou", "Banfora"],
+"correct": 1,
+"note": "En Afrique de l’Ouest."
+},
+{
+"text": "Quelle est la capitale du Mali ?",
+"options": ["Tombouctou", "Bamako", "Gao", "Sikasso"],
+"correct": 1,
+"note": "Sur les rives du fleuve Niger."
+},
+{
+"text": "Quelle est la capitale du Niger ?",
+"options": ["Zinder", "Niamey", "Agadez", "Maradi"],
+"correct": 1,
+"note": "Également traversée par le fleuve Niger."
+},
+{
+"text": "Quelle est la capitale du Tchad ?",
+"options": ["Sarh", "N’Djamena", "Moundou", "Abéché"],
+"correct": 1,
+"note": "Face à Kousséri au Cameroun."
+},
+{
+"text": "Quelle est la capitale de la Mauritanie ?",
+"options": ["Nouadhibou", "Nouakchott", "Kaédi", "Zouerate"],
+"correct": 1,
+"note": "Sur la côte atlantique."
+},
+{
+"text": "Quelle est la capitale de la Guinée ?",
+"options": ["Kankan", "Conakry", "Labé", "Nzérékoré"],
+"correct": 1,
+"note": "Sur la péninsule de Kaloum."
+},
+{
+"text": "Quelle est la capitale de la Sierra Leone ?",
+"options": ["Bo", "Freetown", "Kenema", "Makeni"],
+"correct": 1,
+"note": "Port naturel majeur d’Afrique de l’Ouest."
+},
+{
+"text": "Quelle est la capitale du Liberia ?",
+"options": ["Buchanan", "Monrovia", "Gbarnga", "Harper"],
+"correct": 1,
+"note": "Nommée en hommage à James Monroe."
+},
+{
+"text": "Quelle est la capitale du Togo ?",
+"options": ["Kara", "Lomé", "Sokodé", "Atakpamé"],
+"correct": 1,
+"note": "À la frontière du Ghana."
+},
+{
+"text": "Quelle est la capitale du Bénin ?",
+"options": ["Cotonou", "Porto-Novo", "Parakou", "Abomey"],
+"correct": 1,
+"note": "Cotonou est le siège du gouvernement et la plus grande ville."
+},
+{
+"text": "Quelle est la capitale du Gabon ?",
+"options": ["Port-Gentil", "Libreville", "Franceville", "Oyem"],
+"correct": 1,
+"note": "Sur l’estuaire du Komo."
+},
+{
+"text": "Quelle est la capitale de la Guinée équatoriale ?",
+"options": ["Bata", "Malabo", "Oyala (Ciudad de la Paz)", "Mongomo"],
+"correct": 1,
+"note": "Sur l’île de Bioko (avec un transfert administratif progressif vers Ciudad de la Paz)."
+},
+{
+"text": "Quelle est la capitale de l’Érythrée ?",
+"options": ["Massaoua", "Asmara", "Keren", "Assab"],
+"correct": 1,
+"note": "À plus de 2 300 m d’altitude."
+},
+{
+"text": "Quelle est la capitale de Djibouti ?",
+"options": ["Tadjourah", "Djibouti", "Ali Sabieh", "Obock"],
+"correct": 1,
+"note": "Au bord du golfe de Tadjourah."
+},
+{
+"text": "Quelle est la capitale de la Somalie ?",
+"options": ["Hargeisa", "Mogadiscio", "Kismaayo", "Bosaso"],
+"correct": 1,
+"note": "Sur la côte de l’océan Indien."
+},
+{
+"text": "Quelle est la capitale du Soudan du Sud ?",
+"options": ["Malakal", "Djouba", "Wau", "Bor"],
+"correct": 1,
+"note": "Sur le Nil Blanc."
+},
+{
+"text": "Quelle est la capitale de l’Ouganda ?",
+"options": ["Entebbe", "Kampala", "Jinja", "Gulu"],
+"correct": 1,
+"note": "Près du lac Victoria."
+},
+{
+"text": "Quelle est la capitale de la Tanzanie (officielle/législative) ?",
+"options": ["Dar es Salam", "Dodoma", "Arusha", "Mwanza"],
+"correct": 1,
+"note": "Dar es Salam reste la capitale économique."
+},
+{
+"text": "Quelle est la capitale du Malawi ?",
+"options": ["Blantyre", "Lilongwe", "Mzuzu", "Zomba"],
+"correct": 1,
+"note": "En Afrique australe."
+},
+{
+"text": "Quelle est la capitale de la Zambie ?",
+"options": ["Kitwe", "Lusaka", "Ndola", "Livingstone"],
+"correct": 1,
+"note": "Sur le plateau central."
+},
+{
+"text": "Quelle est la capitale de l’Angola ?",
+"options": ["Benguela", "Luanda", "Huambo", "Lobito"],
+"correct": 1,
+"note": "Sur la côte atlantique."
+},
+{
+"text": "Quelle est la capitale du Mozambique ?",
+"options": ["Beira", "Maputo", "Nampula", "Quelimane"],
+"correct": 1,
+"note": "Anciennement Lourenço Marques."
+},
+{
+"text": "Quelle est la capitale de l’Eswatini (ex-Swaziland) ?",
+"options": ["Manzini", "Mbabane (et Lobamba)", "Siteki", "Nhlangano"],
+"correct": 1,
+"note": "Mbabane est la capitale administrative, Lobamba la royale/législative."
+},
+{
+"text": "Quelle est la capitale du Lesotho ?",
+"options": ["Leribe", "Maseru", "Mafeteng", "Teyateyaneng"],
+"correct": 1,
+"note": "Sur la frontière sud-africaine."
+},
+{
+"text": "Quel est le nom du détroit qui sépare l’île de Tasmanie de l’Australie continentale ?",
+"options": ["Détroit de Bass", "Détroit de Torres", "Détroit de Cook", "Golfe Saint-Vincent"],
+"correct": 0,
+"note": "Environ 240 km de large."
+},
+{
+"text": "Quel est le nom de la mer située entre l’Australie, la Nouvelle-Zélande et la Nouvelle-Calédonie ?",
+"options": ["Mer de Tasman", "Mer de Corail", "Mer d’Arafura", "Mer de Timor"],
+"correct": 0,
+"note": "Nommée d’après Abel Tasman."
+},
+{
+"text": "Quel est le nom de la mer située au nord-est de l’Australie, abritant la Grande Barrière ?",
+"options": ["Mer de Corail", "Mer de Tasman", "Mer de Banda", "Mer de Célèbes"],
+"correct": 0,
+"note": "Dans le Pacifique Sud-Ouest."
+},
+{
+"text": "Quel pays d’Amérique centrale est le seul à ne pas avoir de côte sur la mer des Caraïbes ?",
+"options": ["Salvador", "Honduras", "Nicaragua", "Costa Rica"],
+"correct": 0,
+"note": "Uniquement sur l’océan Pacifique."
+},
+{
+"text": "Quelle est la capitale du Belize ?",
+"options": ["Belize City", "Belmopan", "San Ignacio", "Orange Walk"],
+"correct": 1,
+"note": "Construite à l’intérieur des terres après l’ouragan Hattie de 1961."
+},
+{
+"text": "Quelle est la capitale du Guatemala ?",
+"options": ["Antigua Guatemala", "Guatemala (Guatemala City)", "Quetzaltenango", "Escuintla"],
+"correct": 1,
+"note": "Plus grande ville d’Amérique centrale."
+},
+{
+"text": "Quelle est la capitale du Honduras ?",
+"options": ["San Pedro Sula", "Tegucigalpa", "La Ceiba", "Choloma"],
+"correct": 1,
+"note": "Dans une vallée montagneuse."
+},
+{
+"text": "Quelle est la capitale du Nicaragua ?",
+"options": ["León", "Managua", "Granada", "Masaya"],
+"correct": 1,
+"note": "Au bord du lac Xolotlán."
+},
+{
+"text": "Quelle est la capitale du Costa Rica ?",
+"options": ["Liberia", "San José", "Limón", "Heredia"],
+"correct": 1,
+"note": "Au centre de la vallée centrale."
+},
+{
+"text": "Quelle est la capitale du Panama ?",
+"options": ["Colón", "Panama", "David", "Santiago"],
+"correct": 1,
+"note": "À l’entrée pacifique du canal."
+},
+{
+"text": "Quel détroit relie le golfe du Mexique à la mer des Caraïbes entre le Mexique et Cuba ?",
+"options": ["Canal du Yucatán", "Détroit de Floride", "Passage du Vent", "Golfe de Campêche"],
+"correct": 0,
+"note": "Environ 217 km de large."
+},
+{
+"text": "Quel pays d’Europe possède la frontière la plus longue avec l’Ukraine ?",
+"options": ["Pologne", "Roumanie", "Hongrie", "Slovaquie"],
+"correct": 0,
+"note": "Plus de 500 km de frontière commune."
+},
+{
+"text": "Quel est le nom de la mer située entre l’Italie et la Croatie ?",
+"options": ["Mer Adriatique", "Mer Ionienne", "Mer Tyrrhénienne", "Mer Ligure"],
+"correct": 0,
+"note": "Prolongement nord de la Méditerranée."
+},
+{
+"text": "Quel est le nom de la mer située entre la péninsule italienne, la Sicile et la Sardaigne ?",
+"options": ["Mer Tyrrhénienne", "Mer Adriatique", "Mer Ionienne", "Mer d’Alboran"],
+"correct": 0,
+"note": "Bassin occidental de la Méditerranée."
+},
+{
+"text": "Quel pays européen a pour point le plus occidental (hors outre-mer) le cap de la Roca ?",
+"options": ["Portugal", "Espagne", "Irlande", "France"],
+"correct": 0,
+"note": "À l’ouest de Lisbonne."
+},
+{
+"text": "Quel détroit sépare l’île de Wight de la côte sud de l’Angleterre ?",
+"options": ["Le Solent", "Détroit de Douvres", "Canal de Bristol", "Wash"],
+"correct": 0,
+"note": "Très fréquenté par la navigation de plaisance."
+},
+{
+"text": "Quel est le nom du détroit entre la Suède et le Danemark au niveau de Copenhague et Malmö ?",
+"options": ["L’Øresund", "Le Grand Belt", "Le Petit Belt", "Le Skagerrak"],
+"correct": 0,
+"note": "Franchi par le pont-tunnel de l’Øresund."
+},
+{
+"text": "Quel fleuve traverse Porto avant de se jeter dans l’Atlantique ?",
+"options": ["Le Tage", "Le Douro", "Le Guadiana", "Le Mondego"],
+"correct": 1,
+"note": "Réputé pour les vignobles en terrasses de sa vallée."
+},
+{
+"text": "Quel fleuve traverse Séville ?",
+"options": ["L’Èbre", "Le Guadalquivir", "Le Tage", "Le Guadiana"],
+"correct": 1,
+"note": "Seul grand fleuve navigable d’Espagne."
+},
+{
+"text": "Quel fleuve traverse Lyon ?",
+"options": ["La Saône et le Rhône", "La Loire et l’Allier", "La Garonne et le Tarn", "La Seine et la Marne"],
+"correct": 0,
+"note": "La Saône rejoint le Rhône à la pointe de Confluence."
+},
+{
+"text": "Quel col alpin relie la France à l’Italie près de Briançon et Suse ?",
+"options": ["Col de Montgenèvre", "Col du Lautaret", "Col de l’Iseran", "Col de Larche"],
+"correct": 0,
+"note": "Un des cols les plus bas des Alpes franco-italiennes (1 850 m)."
+},
+{
+"text": "Quel est le nom du désert salé situé dans le sud-ouest de la Bolivie ?",
+"options": ["Salar d’Uyuni", "Désert d’Atacama", "Désert de Sechura", "Salar de Coipasa"],
+"correct": 0,
+"note": "Plus grand désert de sel du monde (plus de 10 000 km²)."
+},
+{
+"text": "Quel lac se situe à cheval sur le Pérou et la Bolivie ?",
+"options": ["Lac Titicaca", "Lac Poopó", "Lac Maracaibo", "Lac Buenos Aires"],
+"correct": 0,
+"note": "Lac navigable le plus haut du monde (≈ 3 812 m)."
+},
+{
+"text": "Quel pays d’Amérique du Sud possède le lac Maracaibo ?",
+"options": ["Venezuela", "Colombie", "Guyana", "Brésil"],
+"correct": 0,
+"note": "Lagune saumâtre reliée au golfe du Venezuela."
+},
+{
+"text": "Quel archipel équatorien se trouve à environ 1 000 km au large des côtes du Pacifique ?",
+"options": ["Îles Galápagos", "Îles Juan Fernández", "Îles Malouines", "Îles Chiloé"],
+"correct": 0,
+"note": "Célèbre pour son endémisme."
+},
+{
+"text": "Quel détroit sépare la Terre de Feu du continent sud-américain ?",
+"options": ["Détroit de Magellan", "Canal de Beagle", "Passage de Drake", "Canal de Chacao"],
+"correct": 0,
+"note": "Entre l’Atlantique et le Pacifique."
+},
+{
+"text": "Quel est le nom du détroit qui sépare l’Amérique du Sud de l’Antarctique ?",
+"options": ["Passage de Drake", "Détroit de Magellan", "Canal de Lemaire", "Mer de Scotia"],
+"correct": 0,
+"note": "Réputé pour ses mers très formées."
+},
+{
+"text": "Quel pays a pour capitale suprême/constitutionnelle Sucre et pour siège du gouvernement La Paz ?",
+"options": ["Bolivie", "Pérou", "Équateur", "Paraguay"],
+"correct": 0,
+"note": "Double capitale historique."
+},
+{
+"text": "Quel fleuve traverse Bagdad ?",
+"options": ["L’Euphrate", "Le Tigre", "Le Chatt-el-Arab", "Le Karoun"],
+"correct": 1,
+"note": "Avant de rejoindre l’Euphrate pour former le Chatt-el-Arab."
+},
+{
+"text": "Quel est le nom de la mer située entre l’Arabie saoudite et l’Égypte ?",
+"options": ["Mer Rouge", "Mer d’Oman", "Golfe Persique", "Mer Levantine"],
+"correct": 0,
+"note": "Reliée au nord par le canal de Suez."
+},
+{
+"text": "Quel pays possède la plus grande île de la mer Méditerranée ?",
+"options": ["Italie (Sicile)", "Italie (Sardaigne)", "Grèce (Crète)", "France (Corse)"],
+"correct": 0,
+"note": "La Sicile dépasse les 25 000 km²."
+}
+{
+"text": "Quel pays possède la plus grande île de la mer Méditerranée ?",
+"options": ["Italie (Sicile)", "Italie (Sardaigne)", "Grèce (Crète)", "France (Corse)"],
+"correct": 0,
+"note": "La Sicile dépasse les 25 000 km²."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Paris et New York ?",
+"options": ["Environ 3 800 km", "Environ 5 800 km", "Environ 7 800 km", "Environ 9 800 km"],
+"correct": 1,
+"note": "Un peu moins de 6 000 km au-dessus de l'Atlantique Nord."
+},
+{
+"text": "Quelle est la profondeur maximale approximative de la fosse des Mariannes ?",
+"options": ["Environ 6 500 m", "Environ 8 800 m", "Environ 11 000 m", "Environ 14 200 m"],
+"correct": 2,
+"note": "Près de 11 000 m au niveau de Challenger Deep."
+},
+{
+"text": "À quelle altitude approximative culmine le mont Everest ?",
+"options": ["7 848 m", "8 611 m", "8 849 m", "9 120 m"],
+"correct": 2,
+"note": "Environ 8 849 m selon les mesures conjointes sino-népalaises."
+},
+{
+"text": "Quel site archéologique péruvien est perché à environ 2 430 m d'altitude dans les Andes ?",
+"options": ["Chichén Itzá", "Machu Picchu", "Tikal", "Teotihuacán"],
+"correct": 1,
+"note": "Ancienne cité inca surplombant la vallée de l'Urubamba."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Tokyo et Sydney ?",
+"options": ["Environ 4 200 km", "Environ 6 100 km", "Environ 7 800 km", "Environ 10 500 km"],
+"correct": 2,
+"note": "Environ 7 800 km du nord au sud de l'hémisphère."
+},
+{
+"text": "Quel lac est le point le plus bas de la surface terrestre à l'air libre ?",
+"options": ["Lac Assal", "Mer Morte", "Lac Eyre", "Lac Turkana"],
+"correct": 1,
+"note": "Ses rives descendent à plus de 430 m sous le niveau de la mer."
+},
+{
+"text": "Quelle est l'altitude approximative du sommet du mont Blanc ?",
+"options": ["4 210 m", "4 560 m", "4 807 m", "5 199 m"],
+"correct": 2,
+"note": "Autour de 4 805–4 808 m selon les campagnes de mesure."
+},
+{
+"text": "Quel monument indien en marbre blanc se trouve à Agra sur les rives de la Yamuna ?",
+"options": ["Qutb Minar", "Taj Mahal", "Hawa Mahal", "Charminar"],
+"correct": 1,
+"note": "Érigé au XVIIe siècle par l'empereur moghol Shah Jahan."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Londres et Le Caire ?",
+"options": ["Environ 1 900 km", "Environ 3 500 km", "Environ 5 400 km", "Environ 6 900 km"],
+"correct": 1,
+"note": "Environ 3 500 km à travers l'Europe et la Méditerranée."
+},
+{
+"text": "Quelle est la profondeur moyenne approximative de l'océan Atlantique ?",
+"options": ["Environ 1 800 m", "Environ 3 600 m", "Environ 5 400 m", "Environ 7 100 m"],
+"correct": 1,
+"note": "Autour de 3 600 m (avec la fosse de Porto Rico au-delà de 8 300 m)."
+},
+{
+"text": "Quel sommet de l'Himalaya est le deuxième plus haut du monde après l'Everest ?",
+"options": ["Kangchenjunga", "Lhotse", "K2", "Makalu"],
+"correct": 2,
+"note": "8 611 m dans le massif du Karakoram."
+},
+{
+"text": "Quelle cité antique sculptée dans la roche rose se visite en Jordanie ?",
+"options": ["Palmyre", "Pétra", "Éphèse", "Baalbek"],
+"correct": 1,
+"note": "Ancienne capitale nabatéenne accessible par le Siq."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Madrid et Moscou ?",
+"options": ["Environ 1 600 km", "Environ 3 400 km", "Environ 5 200 km", "Environ 6 700 km"],
+"correct": 1,
+"note": "Environ 3 400 km d'ouest en est à travers l'Europe."
+},
+{
+"text": "Quelle fosse océanique détient le record de profondeur de l'océan Atlantique ?",
+"options": ["Fosse des Sandwich du Sud", "Fosse de Porto Rico", "Fosse de Romanche", "Fosse des Caïmans"],
+"correct": 1,
+"note": "Plus de 8 300 m de profondeur."
+},
+{
+"text": "Quel volcan d'Afrique de l'Est culmine à environ 5 895 m ?",
+"options": ["Mont Kenya", "Kilimandjaro", "Mont Méru", "Karisimbi"],
+"correct": 1,
+"note": "Plus haut sommet d'Afrique, en Tanzanie."
+},
+{
+"text": "Quel complexe religieux au Cambodge est le plus grand édifice religieux du monde par sa superficie ?",
+"options": ["Borobudur", "Angkor Vat", "Bagan", "Prambanan"],
+"correct": 1,
+"note": "Symbole national du Cambodge à Siem Reap."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Rio de Janeiro et Le Cap ?",
+"options": ["Environ 3 100 km", "Environ 6 000 km", "Environ 8 900 km", "Environ 11 200 km"],
+"correct": 1,
+"note": "Environ 6 000 km à travers l'Atlantique Sud."
+},
+{
+"text": "Quel lac d'Afrique de l'Est atteint environ 1 470 m de profondeur ?",
+"options": ["Lac Victoria", "Lac Tanganyika", "Lac Malawi", "Lac Kivu"],
+"correct": 1,
+"note": "Deuxième lac le plus profond du monde après le Baïkal."
+},
+{
+"text": "Quelle est l'altitude approximative de la ville de La Paz (en Bolivie) ?",
+"options": ["Environ 1 800 m", "Environ 2 650 m", "Environ 3 650 m", "Environ 4 500 m"],
+"correct": 2,
+"note": "L'une des plus hautes capitales/sièges de gouvernement au monde."
+},
+{
+"text": "Quel amphithéâtre romain se trouve au centre de Rome ?",
+"options": ["Panthéon", "Colisée", "Circus Maximus", "Théâtre de Marcellus"],
+"correct": 1,
+"note": "Inauguré en 80 apr. J.-C."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Los Angeles et Tokyo ?",
+"options": ["Environ 5 400 km", "Environ 8 800 km", "Environ 11 800 km", "Environ 14 200 km"],
+"correct": 1,
+"note": "Environ 8 800 km au-dessus du Pacifique."
+},
+{
+"text": "Quel est le point le plus profond connu de l'océan Arctique ?",
+"options": ["Bassin de Nansen", "Bassin eurasien / fosse de Litke", "Mer de Beaufort", "Détroit de Fram"],
+"correct": 1,
+"note": "Autour de 5 450 m de profondeur dans le bassin eurasien."
+},
+{
+"text": "Quel sommet des Andes est le point culminant du continent sud-américain ?",
+"options": ["Chimborazo", "Aconcagua", "Huascarán", "Cotopaxi"],
+"correct": 1,
+"note": "6 961 m en Argentine."
+},
+{
+"text": "Quelle muraille fortifiée s'étend sur des milliers de kilomètres dans le nord de la Chine ?",
+"options": ["Mur d'Hadrien", "Grande Muraille", "Ligne Maginot", "Mur de Constantin"],
+"correct": 1,
+"note": "Un réseau de fortifications bâti sur plusieurs dynasties."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Reykjavik et New York ?",
+"options": ["Environ 2 100 km", "Environ 4 150 km", "Environ 6 400 km", "Environ 8 100 km"],
+"correct": 1,
+"note": "Environ 4 150 km dans l'Atlantique Nord."
+},
+{
+"text": "Quelle dépression terrestre en Éthiopie est connue pour ses sources hydrothermales et son altitude négative ?",
+"options": ["Vallée du Rift", "Dépression du Danakil", "Plateau d'Abyssinie", "Lac Tana"],
+"correct": 1,
+"note": "Descend à environ 125 m sous le niveau de la mer."
+},
+{
+"text": "Quel sommet de l'Alaska est le plus haut d'Amérique du Nord ?",
+"options": ["Mont Logan", "Denali", "Mont Saint-Élie", "Mont Rainier"],
+"correct": 1,
+"note": "6 190 m d'altitude."
+},
+{
+"text": "Quelle nécropole égyptienne abrite la pyramide de Khéops ?",
+"options": ["Saqqarah", "Gizeh", "Louxor", "Abou Simbel"],
+"correct": 1,
+"note": "Aux portes du Caire."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Le Cap et Perth (Australie) ?",
+"options": ["Environ 4 500 km", "Environ 6 700 km", "Environ 8 500 km", "Environ 11 400 km"],
+"correct": 2,
+"note": "Environ 8 500 km au-dessus de l'océan Indien."
+},
+{
+"text": "Quelle est la profondeur maximale approximative de la fosse de Java (océan Indien) ?",
+"options": ["Environ 4 200 m", "Environ 5 900 m", "Environ 7 700 m", "Environ 9 600 m"],
+"correct": 2,
+"note": "Aussi appelée fosse de la Sonde."
+},
+{
+"text": "Quel sommet du Japon est un stratovolcan isolé de 3 776 m ?",
+"options": ["Mont Aso", "Mont Fuji", "Mont Ontake", "Mont Tate"],
+"correct": 1,
+"note": "Culmine à 3 776 m sur l'île de Honshu."
+},
+{
+"text": "Quel site mégalithique préhistorique se dresse dans le Wiltshire en Angleterre ?",
+"options": ["Carnac", "Stonehenge", "Newgrange", "Avebury"],
+"correct": 1,
+"note": "Cercle de pierres dressées datant du Néolithique."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Singapour et Dubaï ?",
+"options": ["Environ 2 900 km", "Environ 5 800 km", "Environ 8 900 km", "Environ 11 300 km"],
+"correct": 1,
+"note": "Environ 5 800 km entre l'Asie du Sud-Est et le Golfe."
+},
+{
+"text": "Quel lac d'Amérique du Nord est le plus profond des États-Unis ?",
+"options": ["Lac Supérieur", "Crater Lake", "Lac Tahoe", "Lac Michigan"],
+"correct": 1,
+"note": "Environ 594 m de profondeur dans une caldeira volcanique."
+},
+{
+"text": "Quelle est l'altitude approximative du plateau tibétain ?",
+"options": ["Environ 1 800 m", "Environ 3 100 m", "Environ 4 500 m", "Environ 6 100 m"],
+"correct": 2,
+"note": "Surnommé le « toit du monde »."
+},
+{
+"text": "Quelle cité antique de l'Empire inca est célèbre pour ses terrasses agricoles au Pérou ?",
+"options": ["Chan Chan", "Pisac", "Caral", "Sipán"],
+"correct": 1,
+"note": "Dans la Vallée sacrée des Incas."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Buenos Aires et Madrid ?",
+"options": ["Environ 5 800 km", "Environ 7 900 km", "Environ 10 050 km", "Environ 12 600 km"],
+"correct": 2,
+"note": "Environ 10 050 km entre l'Argentine et l'Espagne."
+},
+{
+"text": "Quel détroit marque la limite la plus étroite entre l'Asie et l'Amérique du Nord ?",
+"options": ["Détroit de Davis", "Détroit de Béring", "Détroit de Hudson", "Détroit de Fram"],
+"correct": 1,
+"note": "Environ 82–85 km entre la Russie et l'Alaska."
+},
+{
+"text": "Quel est le plus haut sommet des Rocheuses ?",
+"options": ["Mont Robson", "Mont Elbert", "Pikes Peak", "Mont Mitchell"],
+"correct": 1,
+"note": "4 401 m dans le Colorado."
+},
+{
+"text": "Quel site archéologique maya se distingue par la pyramide de Kukulcán au Mexique ?",
+"options": ["Palenque", "Chichén Itzá", "Uxmal", "Calakmul"],
+"correct": 1,
+"note": "Dans la péninsule du Yucatán."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Istanbul et Téhéran ?",
+"options": ["Environ 900 km", "Environ 2 050 km", "Environ 3 800 km", "Environ 5 100 km"],
+"correct": 1,
+"note": "Environ 2 050 km à travers l'Anatolie et l'Iran."
+},
+{
+"text": "Quel gouffre ou fosse du Pacifique Sud-Ouest dépasse 10 000 m de profondeur ?",
+"options": ["Fosse des Tonga", "Fosse d'Atacama", "Fosse des Aléoutiennes", "Fosse de Ryukyu"],
+"correct": 0,
+"note": "La fosse des Tonga atteint environ 10 800 m."
+},
+{
+"text": "Quel sommet d'Iran culmine à environ 5 610 m dans l'Elbourz ?",
+"options": ["Mont Ararat", "Damavand", "Sabalan", "Zagros"],
+"correct": 1,
+"note": "Point culminant du Moyen-Orient."
+},
+{
+"text": "Quel monument d'Athènes couronne l'Acropole ?",
+"options": ["Érechthéion", "Parthénon", "Temple d'Héphaïstos", "Odéon d'Hérode Atticus"],
+"correct": 1,
+"note": "Dédié à Athéna au Ve siècle av. J.-C."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Nairobi et Mumbai ?",
+"options": ["Environ 2 100 km", "Environ 4 500 km", "Environ 6 900 km", "Environ 8 600 km"],
+"correct": 1,
+"note": "Environ 4 500 km au-dessus de l'océan Indien."
+},
+{
+"text": "Quelle est la profondeur maximale approximative du lac Baïkal ?",
+"options": ["980 m", "1 240 m", "1 642 m", "2 110 m"],
+"correct": 2,
+"note": "Le lac le plus profond et le plus volumineux en eau douce."
+},
+{
+"text": "Quelle est l'altitude approximative de la ville de Quito (Équateur) ?",
+"options": ["Environ 1 250 m", "Environ 2 850 m", "Environ 3 950 m", "Environ 4 700 m"],
+"correct": 1,
+"note": "Très proche de l'équateur mais en haute altitude andine."
+},
+{
+"text": "Quel site monumental de pierre sèche se trouve en Jordanie/Égypte ? (Piège : les temples rupestres d'Abou Simbel sont en...)",
+"options": ["Égypte", "Soudan", "Jordanie", "Liban"],
+"correct": 0,
+"note": "En Haute-Égypte, déplacés dans les années 1960."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Montréal et Lisbonne ?",
+"options": ["Environ 3 100 km", "Environ 5 200 km", "Environ 7 300 km", "Environ 9 100 km"],
+"correct": 1,
+"note": "Environ 5 200 km à travers l'Atlantique Nord."
+},
+{
+"text": "Quel plateau désertique d'Afrique australe s'étend principalement au Botswana ?",
+"options": ["Karoo", "Kalahari", "Namib", "Drakensberg"],
+"correct": 1,
+"note": "Vaste étendue semi-aride à sable rouge."
+},
+{
+"text": "Quel volcan indonésien est célèbre pour son lac acide turquoise et son soufre ?",
+"options": ["Krakatoa", "Kawah Ijen", "Tambora", "Merapi"],
+"correct": 1,
+"note": "Sur l'île de Java."
+},
+{
+"text": "Quelle ville antique romaine fut ensevelie par l'éruption du Vésuve en 79 apr. J.-C. ?",
+"options": ["Ostie", "Pompéi", "Ravenne", "Syracuse"],
+"correct": 1,
+"note": "Avec sa voisine Herculanum."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Stockholm et Rome ?",
+"options": ["Environ 1 100 km", "Environ 1 970 km", "Environ 3 250 km", "Environ 4 400 km"],
+"correct": 1,
+"note": "Environ 1 970 km du nord au sud de l'Europe."
+},
+{
+"text": "Quelle fosse de l'océan Pacifique borde le Pérou et le Chili ?",
+"options": ["Fosse des Philippines", "Fosse d'Atacama (Pérou-Chili)", "Fosse des Mariannes", "Fosse des Kouriles"],
+"correct": 1,
+"note": "Dépasse 8 000 m de profondeur."
+},
+{
+"text": "Quel sommet des Pyrénées est le point culminant du massif ?",
+"options": ["Vignemale", "Pic d'Aneto", "Pic du Midi de Bigorre", "Monte Perdido"],
+"correct": 1,
+"note": "3 404 m en Aragon (Espagne)."
+},
+{
+"text": "Quel palais fortifié domine Grenade en Espagne ?",
+"options": ["Alcazar de Séville", "Alhambra", "Palais royal de Madrid", "Escurial"],
+"correct": 1,
+"note": "Chef-d'œuvre de l'architecture nasride."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Vancouver et Auckland ?",
+"options": ["Environ 7 900 km", "Environ 11 500 km", "Environ 14 200 km", "Environ 16 900 km"],
+"correct": 1,
+"note": "L'un des grands trajets transpacifiques."
+},
+{
+"text": "Quel est le point culminant de l'Antarctique ?",
+"options": ["Mont Erebus", "Massif Vinson", "Mont Sidley", "Mont Kirkpatrick"],
+"correct": 1,
+"note": "4 892 m dans les monts Ellsworth."
+},
+{
+"text": "Quelle gorge creusée par le fleuve Colorado se situe en Arizona ?",
+"options": ["Gorge du Tarn", "Grand Canyon", "Gorges du Verdon", "Canyon de Colca"],
+"correct": 1,
+"note": "Plus de 1 800 m de dénivelé maximal."
+},
+{
+"text": "Quel site archéologique de Jordanie est célèbre pour ses colonnes et son théâtre romain à Jerash ?",
+"options": ["Gerasa", "Pétra", "Umm Qais", "Aqaba"],
+"correct": 0,
+"note": "L'une des villes de la Décapole les mieux conservées."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Sydney et Auckland ?",
+"options": ["Environ 950 km", "Environ 2 160 km", "Environ 4 300 km", "Environ 6 100 km"],
+"correct": 1,
+"note": "Environ 2 160 km à travers la mer de Tasman."
+},
+{
+"text": "Quelle est la profondeur maximale approximative de la mer Méditerranée ?",
+"options": ["2 400 m", "3 800 m", "5 267 m", "6 800 m"],
+"correct": 2,
+"note": "Dans la fosse Calypso, au sud-ouest du Péloponnèse."
+},
+{
+"text": "Quel sommet d'Indonésie est le point culminant de l'Océanie (au sens large) ?",
+"options": ["Mont Cook", "Puncak Jaya", "Mont Wilhelm", "Mont Agung"],
+"correct": 1,
+"note": "4 884 m en Nouvelle-Guinée occidentale."
+},
+{
+"text": "Quel désert côtier d'Afrique australe présente les plus hautes dunes de sable au monde ?",
+"options": ["Sahara", "Namib", "Rub al-Khali", "Mojave"],
+"correct": 1,
+"note": "Notamment à Sossusvlei en Namibie."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Lima et Santiago du Chili ?",
+"options": ["Environ 1 200 km", "Environ 2 460 km", "Environ 4 100 km", "Environ 5 800 km"],
+"correct": 1,
+"note": "Environ 2 460 km le long de la côte pacifique."
+},
+{
+"text": "Quel est le plus long canyon sous-marin connu au monde ?",
+"options": ["Canyon de Monterey", "Canyon de Zhemchug", "Canyon de Nazaré", "Canyon du Congo"],
+"correct": 1,
+"note": "En mer de Béring (le canyon du Congo est le plus profond canyon fluvial sous-marin)."
+},
+{
+"text": "Quel sommet de Turquie est associé au mont biblique de l'Arche de Noé ?",
+"options": ["Mont Erciyes", "Mont Ararat", "Mont Nemrut", "Mont Hasan"],
+"correct": 1,
+"note": "5 137 m près de la frontière arménienne."
+},
+{
+"text": "Quel parc national américain est célèbre pour ses geysers comme Old Faithful ?",
+"options": ["Yosemite", "Yellowstone", "Zion", "Glacier"],
+"correct": 1,
+"note": "Premier parc national au monde (1872)."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Berlin et Athènes ?",
+"options": ["Environ 1 100 km", "Environ 1 800 km", "Environ 2 900 km", "Environ 3 900 km"],
+"correct": 1,
+"note": "Environ 1 800 km à travers l'Europe centrale et les Balkans."
+},
+{
+"text": "Quelle est l'altitude approximative de la ville de Cusco (Pérou) ?",
+"options": ["Environ 1 900 m", "Environ 3 400 m", "Environ 4 600 m", "Environ 5 100 m"],
+"correct": 1,
+"note": "Ancienne capitale de l'Empire inca."
+},
+{
+"text": "Quel lac salé de l'Utah est le plus grand lac naturel à l'ouest du Mississippi ?",
+"options": ["Lac Powell", "Grand Lac Salé", "Lac Mead", "Lac Mono"],
+"correct": 1,
+"note": "Sa salinité varie fortement selon les périodes."
+},
+{
+"text": "Quel site archéologique de Turquie est célèbre pour ses têtes colossales au sommet d'une montagne ?",
+"options": ["Hattusa", "Nemrut Dağ", "Troyes", "Pergame"],
+"correct": 1,
+"note": "Sanctuaire de Commagène."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Le Caire et Johannesbourg ?",
+"options": ["Environ 3 400 km", "Environ 6 250 km", "Environ 8 900 km", "Environ 10 800 km"],
+"correct": 1,
+"note": "Environ 6 250 km sur l'axe nord-sud de l'Afrique."
+},
+{
+"text": "Quel est le plus haut volcan actif d'Europe ?",
+"options": ["Vésuve", "Stromboli", "Etna", "Teide"],
+"correct": 2,
+"note": "En Sicile, autour de 3 350 m d'altitude."
+},
+{
+"text": "Quelle formation géologique d'Irlande du Nord est composée de colonnes basaltiques hexagonales ?",
+"options": ["Falaises de Moher", "Chaussée des Géants", "Burren", "Ring of Kerry"],
+"correct": 1,
+"note": "Environ 40 000 colonnes issues d'un volcanisme ancien."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Séoul et Honolulu ?",
+"options": ["Environ 4 300 km", "Environ 7 300 km", "Environ 10 200 km", "Environ 12 800 km"],
+"correct": 1,
+"note": "Environ 7 300 km dans le Pacifique."
+},
+{
+"text": "Quel est le point le plus bas du continent nord-américain ?",
+"options": ["Lac Salton", "Vallée de la Mort (Badwater)", "Bassin d'Enriquillo", "Lac Pontchartrain"],
+"correct": 1,
+"note": "Environ -86 m en Californie."
+},
+{
+"text": "Quel sommet du Népal est le quatrième plus haut du monde après l'Everest, le K2 et le Kangchenjunga ?",
+"options": ["Cho Oyu", "Lhotse", "Dhaulagiri", "Manaslu"],
+"correct": 1,
+"note": "8 516 m, relié au col Sud de l'Everest."
+},
+{
+"text": "Quelle cité antique de Syrie fut l'un des grands carrefours caravaniers du désert ?",
+"options": ["Palmyre", "Doura Europos", "Apamée", "Mari"],
+"correct": 0,
+"note": "Inscrite au patrimoine mondial de l'UNESCO."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Doha et São Paulo ?",
+"options": ["Environ 6 900 km", "Environ 9 500 km", "Environ 12 100 km", "Environ 14 900 km"],
+"correct": 2,
+"note": "Environ 12 100 km entre le Golfe et le Brésil."
+},
+{
+"text": "Quel est le plus grand récif corallien du monde ?",
+"options": ["Récif de Belize", "Grande Barrière de corail", "Récif d'Andros", "Récif de Tubbataha"],
+"correct": 1,
+"note": "Au large du Queensland en Australie."
+},
+{
+"text": "Quelle est l'altitude approximative du mont Cook (Aoraki) en Nouvelle-Zélande ?",
+"options": ["2 890 m", "3 724 m", "4 190 m", "4 650 m"],
+"correct": 1,
+"note": "Point culminant de la Nouvelle-Zélande."
+},
+{
+"text": "Quel site monumental en Écosse est un ensemble de villages néolithiques préservés sous le sable ?",
+"options": ["Callanish", "Skara Brae", "Maeshowe", "Stirling"],
+"correct": 1,
+"note": "Sur l'île de Mainland dans les Orcades."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Dublin et Reykjavik ?",
+"options": ["Environ 850 km", "Environ 1 500 km", "Environ 2 600 km", "Environ 3 700 km"],
+"correct": 1,
+"note": "Environ 1 500 km au nord-ouest de l'Irlande."
+},
+{
+"text": "Quel désert de haute altitude au Chili est réputé pour son aridité extrême ?",
+"options": ["Patagonie", "Atacama", "Sechura", "Monte"],
+"correct": 1,
+"note": "Entre la cordillère de la Côte et les Andes."
+},
+{
+"text": "Quel sommet du massif du Mont-Blanc est le deuxième plus haut des Alpes ?",
+"options": ["Cervin", "Mont Rose (Dufourspitze)", "Barre des Écrins", "Grand Combin"],
+"correct": 1,
+"note": "4 634 m à la frontière italo-suisse."
+},
+{
+"text": "Quel édifice d'Istanbul allie coupole massive et quatre minarets sur la Corne d'Or ?",
+"options": ["Mosquée Bleue", "Sainte-Sophie", "Tour de Galata", "Palais de Topkapı"],
+"correct": 1,
+"note": "Ancienne basilique devenue mosquée puis lieu culturel majeur."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Bangkok et Le Caire ?",
+"options": ["Environ 3 800 km", "Environ 7 250 km", "Environ 10 400 km", "Environ 12 800 km"],
+"correct": 1,
+"note": "Environ 7 250 km entre l'Asie du Sud-Est et l'Égypte."
+},
+{
+"text": "Quel lac d'Amérique centrale est célèbre pour ses îles volcaniques au Nicaragua ?",
+"options": ["Lac Managua", "Lac Nicaragua", "Lac Yojoa", "Lac Atitlán"],
+"correct": 1,
+"note": "Aussi appelé lac Cocibolca."
+},
+{
+"text": "Quelle est l'altitude approximative du mont Ararat ?",
+"options": ["4 120 m", "5 137 m", "5 890 m", "6 210 m"],
+"correct": 1,
+"note": "Volcan endormi de l'est de la Turquie."
+},
+{
+"text": "Quel site archéologique du Mexique est connu pour sa pyramide du Soleil ?",
+"options": ["Monte Albán", "Teotihuacán", "Mitla", "El Tajín"],
+"correct": 1,
+"note": "Au nord-est de Mexico."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Oslo et Madrid ?",
+"options": ["Environ 1 400 km", "Environ 2 370 km", "Environ 3 600 km", "Environ 4 900 km"],
+"correct": 1,
+"note": "Environ 2 370 km de la Scandinavie à la péninsule Ibérique."
+},
+{
+"text": "Quelle fosse marine se situe à l'est de Mindanao aux Philippines ?",
+"options": ["Fosse de Yap", "Fosse des Philippines", "Fosse de Kermadec", "Fosse de Java"],
+"correct": 1,
+"note": "Dépasse 10 500 m de profondeur."
+},
+{
+"text": "Quel sommet d'Équateur est l'un des volcans les plus hauts et symétriques du monde ?",
+"options": ["Antisana", "Cotopaxi", "Tungurahua", "Sangay"],
+"correct": 1,
+"note": "5 897 m au sud de Quito."
+},
+{
+"text": "Quel fjord norvégien est l'un des plus longs et profonds au monde ?",
+"options": ["Geirangerfjord", "Sognefjord", "Nærøyfjord", "Hardangerfjord"],
+"correct": 1,
+"note": "Plus de 200 km de long et jusqu'à environ 1 300 m de profondeur."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Buenos Aires et Sydney ?",
+"options": ["Environ 6 400 km", "Environ 9 200 km", "Environ 11 750 km", "Environ 14 600 km"],
+"correct": 2,
+"note": "Environ 11 750 km dans l'hémisphère Sud."
+},
+{
+"text": "Quel est le plus grand désert de sable continu de la péninsule arabique ?",
+"options": ["Nefoud", "Rub al-Khali", "Dahna", "Wahiba"],
+"correct": 1,
+"note": "Aussi appelé le « Quart vide »."
+},
+{
+"text": "Quelle est l'altitude approximative du massif des Drakensberg au point le plus élevé (Thabana Ntlenyana) ?",
+"options": ["2 650 m", "3 482 m", "4 010 m", "4 520 m"],
+"correct": 1,
+"note": "Point culminant du Lesotho et de l'Afrique australe."
+},
+{
+"text": "Quel site monumental en Écosse est un cercle de pierres sur l'île de Lewis ?",
+"options": ["Callanish", "Ring of Brodgar", "Clava Cairns", "Castlerigg"],
+"correct": 0,
+"note": "Dans les Hébrides extérieures."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Singapour et Melbourne ?",
+"options": ["Environ 3 500 km", "Environ 6 050 km", "Environ 8 900 km", "Environ 11 200 km"],
+"correct": 1,
+"note": "Environ 6 050 km vers le sud-est de l'Australie."
+},
+{
+"text": "Quel est le point le plus profond connu dans l'océan Austral ?",
+"options": ["Fosse des Sandwich du Sud", "Fosse de Diamantina", "Fosse de Kerguelen", "Bassin d'Argentine"],
+"correct": 0,
+"note": "La fosse des Sandwich du Sud dépasse 8 200 m."
+}
+{
+"text": "Quel est le point le plus profond connu dans l'océan Austral ?",
+"options": ["Fosse des Sandwich du Sud", "Fosse de Diamantina", "Fosse de Kerguelen", "Bassin d'Argentine"],
+"correct": 0,
+"note": "La fosse des Sandwich du Sud dépasse 8 200 m."
+},
+{
+"text": "Quel pays européen possède la plus longue frontière terrestre avec le Brésil ?",
+"options": ["Aucun (la Guyane est un DROM français)", "Portugal", "Espagne", "Pays-Bas"],
+"correct": 0,
+"note": "C'est la France via la Guyane française (plus de 700 km)."
+},
+{
+"text": "Quelle est la capitale de la Mongolie ?",
+"options": ["Astana", "Oulan-Bator", "Bichkek", "Douchanbé"],
+"correct": 1,
+"note": "L'une des capitales les plus froides du monde."
+},
+{
+"text": "Quel fleuve traverse Budapest en séparant Buda et Pest ?",
+"options": ["La Tisza", "Le Danube", "L'Elbe", "La Vistule"],
+"correct": 1,
+"note": "Deuxième plus long fleuve d'Europe."
+},
+{
+"text": "Quel archipel volcanique de l'Atlantique appartient au Portugal ?",
+"options": ["Canaries", "Açores", "Baléares", "Féroé"],
+"correct": 1,
+"note": "Composé de neuf îles principales."
+},
+{
+"text": "Quelle mer intérieure est bordée par le Kazakhstan, la Russie, l'Iran, l'Azerbaïdjan et le Turkménistan ?",
+"options": ["Mer d'Aral", "Mer Caspienne", "Mer Noire", "Mer d'Azov"],
+"correct": 1,
+"note": "Le plus grand plan d'eau fermé de la planète."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Paris et Tokyo ?",
+"options": ["Environ 6 400 km", "Environ 9 700 km", "Environ 12 800 km", "Environ 15 100 km"],
+"correct": 1,
+"note": "Environ 9 700 km au-dessus de l'Eurasie."
+},
+{
+"text": "Quel pays d'Amérique du Sud est enclavé (sans accès à la mer) avec la Bolivie ?",
+"options": ["Uruguay", "Paraguay", "Équateur", "Guyana"],
+"correct": 1,
+"note": "Les deux seuls États enclavés du continent sud-américain."
+},
+{
+"text": "Quel volcan islandais a perturbé le trafic aérien européen en 2010 ?",
+"options": ["Hekla", "Eyjafjallajökull", "Katla", "Krafla"],
+"correct": 1,
+"note": "Son nuage de cendres a cloué de nombreux vols au sol."
+},
+{
+"text": "Quelle est la capitale officielle de la Bolivie (siège du gouvernement) ?",
+"options": ["Sucre", "La Paz", "Santa Cruz", "Cochabamba"],
+"correct": 1,
+"note": "Sucre est la capitale constitutionnelle, La Paz le siège du gouvernement."
+},
+{
+"text": "Quel détroit relie la mer Méditerranée à la mer Noire ?",
+"options": ["Détroit d'Ormuz", "Bosphore", "Détroit de Messine", "Détroit de Malacca"],
+"correct": 1,
+"note": "Avec les Dardanelles et la mer de Marmara."
+},
+{
+"text": "Quel est le plus grand lac d'Afrique par sa superficie ?",
+"options": ["Lac Tanganyika", "Lac Victoria", "Lac Malawi", "Lac Turkana"],
+"correct": 1,
+"note": "Partagé entre l'Ouganda, le Kenya et la Tanzanie."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre New York et Londres ?",
+"options": ["Environ 3 900 km", "Environ 5 550 km", "Environ 7 600 km", "Environ 9 200 km"],
+"correct": 1,
+"note": "Environ 5 550 km à travers l'Atlantique Nord."
+},
+{
+"text": "Quel pays possède le plus grand nombre d'îles au monde ?",
+"options": ["Indonésie", "Suède", "Philippines", "Japon"],
+"correct": 1,
+"note": "La Suède en compte plus de 260 000 recensées."
+},
+{
+"text": "Quel plateau calcaire français est célèbre pour ses gorges et ses causses ?",
+"options": ["Causse du Larzac", "Plateau de Millevaches", "Plateau de Langres", "Massif des Vosges"],
+"correct": 0,
+"note": "Dans le sud du Massif central."
+},
+{
+"text": "Quelle est la capitale du Kazakhstan ?",
+"options": ["Almaty", "Astana", "Tachkent", "Bakou"],
+"correct": 1,
+"note": "Aussi appelée Noursoultan entre 2019 et 2022."
+},
+{
+"text": "Quel canal relie l'océan Atlantique à l'océan Pacifique ?",
+"options": ["Canal de Suez", "Canal de Panama", "Canal de Corinthe", "Canal de Kiel"],
+"correct": 1,
+"note": "Inauguré en 1914."
+},
+{
+"text": "Quelle est l'altitude approximative du Kilimandjaro ?",
+"options": ["4 895 m", "5 895 m", "6 495 m", "7 120 m"],
+"correct": 1,
+"note": "Point culminant de l'Afrique en Tanzanie."
+},
+{
+"text": "Quel pays insulaire de l'océan Indien a pour capitale Antananarivo ?",
+"options": ["Maurice", "Madagascar", "Seychelles", "Comores"],
+"correct": 1,
+"note": "Quatrième plus grande île du monde."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Madrid et Rome ?",
+"options": ["Environ 950 km", "Environ 1 360 km", "Environ 2 250 km", "Environ 3 100 km"],
+"correct": 1,
+"note": "Environ 1 360 km à travers la Méditerranée occidentale."
+},
+{
+"text": "Quel fleuve frontalier sépare en grande partie les États-Unis et le Mexique ?",
+"options": ["Colorado", "Rio Grande", "Columbia", "Yukon"],
+"correct": 1,
+"note": "Aussi appelé Río Bravo au Mexique."
+},
+{
+"text": "Quelle est la capitale de la Géorgie ?",
+"options": ["Erevan", "Tbilissi", "Bakou", "Batoumi"],
+"correct": 1,
+"note": "Située dans le Caucase."
+},
+{
+"text": "Quel désert s'étend sur le nord de la Chine et le sud de la Mongolie ?",
+"options": ["Taklamakan", "Gobi", "Kara-Koum", "Kyzylkoum"],
+"correct": 1,
+"note": "Un désert froid et rocailleux."
+},
+{
+"text": "Quelle est la profondeur maximale approximative de la mer Rouge ?",
+"options": ["1 150 m", "2 360 m", "3 040 m", "4 500 m"],
+"correct": 2,
+"note": "Dépasse 3 000 m dans sa fosse centrale."
+},
+{
+"text": "Quel archipel américain du Pacifique est le plus isolé au monde ?",
+"options": ["Aléoutiennes", "Hawaï", "Samoa américaines", "Mariannes"],
+"correct": 1,
+"note": "Au milieu du Pacifique Nord."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Le Caire et Istanbul ?",
+"options": ["Environ 650 km", "Environ 1 230 km", "Environ 2 150 km", "Environ 3 100 km"],
+"correct": 1,
+"note": "Environ 1 230 km entre l'Égypte et la Turquie."
+},
+{
+"text": "Quel pays d'Asie du Sud-Est est un archipel de plus de 17 000 îles ?",
+"options": ["Philippines", "Indonésie", "Malaisie", "Brunei"],
+"correct": 1,
+"note": "Le plus grand archipel du monde."
+},
+{
+"text": "Quel sommet des Alpes suisses est célèbre pour sa forme pyramidale ?",
+"options": ["Jungfrau", "Cervin (Matterhorn)", "Eiger", "Piz Bernina"],
+"correct": 1,
+"note": "4 478 m à la frontière italo-suisse."
+},
+{
+"text": "Quelle est la capitale de l'Ouzbékistan ?",
+"options": ["Samarcande", "Tachkent", "Boukhara", "Khiva"],
+"correct": 1,
+"note": "Carrefour historique de la Route de la soie."
+},
+{
+"text": "Quel détroit sépare la Tasmanie de l'Australie continentale ?",
+"options": ["Détroit de Cook", "Détroit de Bass", "Détroit de Torres", "Détroit de Foveaux"],
+"correct": 1,
+"note": "Environ 240 km de large."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Lisbonne et Berlin ?",
+"options": ["Environ 1 400 km", "Environ 2 310 km", "Environ 3 400 km", "Environ 4 200 km"],
+"correct": 1,
+"note": "Environ 2 310 km d'ouest en est en Europe."
+},
+{
+"text": "Quel est le plus long fleuve d'Asie ?",
+"options": ["Fleuve Jaune", "Yangtsé (Fleuve Bleu)", "Mékong", "Indus"],
+"correct": 1,
+"note": "Environ 6 300 km en Chine."
+},
+{
+"text": "Quel pays d'Amérique centrale n'a pas de côte sur l'océan Pacifique ?",
+"options": ["Honduras", "Belize", "Guatemala", "Nicaragua"],
+"correct": 1,
+"note": "Le Belize donne uniquement sur la mer des Caraïbes."
+},
+{
+"text": "Quelle est l'altitude approximative de l'Aconcagua ?",
+"options": ["5 961 m", "6 961 m", "7 461 m", "8 061 m"],
+"correct": 1,
+"note": "Point culminant des Amériques."
+},
+{
+"text": "Quelle mer borde la côte est de l'Italie et l'ouest des Balkans ?",
+"options": ["Mer Tyrrhénienne", "Mer Adriatique", "Mer Ionienne", "Mer Égée"],
+"correct": 1,
+"note": "Venise, Split et Bari y ont accès."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre São Paulo et Lisbonne ?",
+"options": ["Environ 5 100 km", "Environ 7 950 km", "Environ 10 800 km", "Environ 13 200 km"],
+"correct": 1,
+"note": "Environ 7 950 km au-dessus de l'Atlantique."
+},
+{
+"text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+"options": ["République démocratique du Congo", "Algérie", "Soudan", "Libye"],
+"correct": 1,
+"note": "Depuis la partition du Soudan en 2011."
+},
+{
+"text": "Quel volcan des Philippines est célèbre pour son cône quasi parfait à Luçon ?",
+"options": ["Taal", "Mayon", "Pinatubo", "Kanlaon"],
+"correct": 1,
+"note": "Culmine à environ 2 460 m."
+},
+{
+"text": "Quelle est la capitale de la Namibie ?",
+"options": ["Walvis Bay", "Windhoek", "Swakopmund", "Lüderitz"],
+"correct": 1,
+"note": "Située sur un plateau central."
+},
+{
+"text": "Quel détroit relie le golfe Persique au golfe d'Oman ?",
+"options": ["Bab-el-Mandeb", "Détroit d'Ormuz", "Détroit de Malacca", "Canal du Mozambique"],
+"correct": 1,
+"note": "Point de passage stratégique pour le pétrole."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Moscou et Pékin ?",
+"options": ["Environ 3 200 km", "Environ 5 790 km", "Environ 8 400 km", "Environ 10 500 km"],
+"correct": 1,
+"note": "Environ 5 790 km à travers l'Asie."
+},
+{
+"text": "Quel lac d'Amérique du Sud est le plus haut navigable au monde ?",
+"options": ["Lac Poopó", "Lac Titicaca", "Lac Maracaibo", "Lac Buenos Aires"],
+"correct": 1,
+"note": "À cheval sur le Pérou et la Bolivie."
+},
+{
+"text": "Quel pays européen partage une frontière terrestre avec la France et le Suriname (via la Guyane) ?",
+"options": ["Belgique", "Pays-Bas", "Luxembourg", "Allemagne"],
+"correct": 1,
+"note": "Saint-Martin dans les Caraïbes et le Suriname en Amérique du Sud."
+},
+{
+"text": "Quelle est l'altitude approximative du Denali ?",
+"options": ["5 190 m", "6 190 m", "7 190 m", "8 190 m"],
+"correct": 1,
+"note": "Point culminant d'Amérique du Nord."
+},
+{
+"text": "Quel fleuve se jette dans le golfe de Guinée après avoir traversé l'Afrique de l'Ouest ?",
+"options": ["Zambèze", "Niger", "Limpopo", "Orange"],
+"correct": 1,
+"note": "Troisième plus long fleuve d'Afrique."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Athènes et Londres ?",
+"options": ["Environ 1 400 km", "Environ 2 400 km", "Environ 3 700 km", "Environ 4 900 km"],
+"correct": 1,
+"note": "Environ 2 400 km à travers l'Europe."
+},
+{
+"text": "Quel archipel appartient à l'Équateur et a inspiré Darwin ?",
+"options": ["Juan Fernández", "Galápagos", "Malouines", "Chatham"],
+"correct": 1,
+"note": "Dans l'océan Pacifique."
+},
+{
+"text": "Quelle est la capitale de l'Éthiopie ?",
+"options": ["Asmara", "Addis-Abeba", "Dire Dawa", "Gondar"],
+"correct": 1,
+"note": "Située à plus de 2 300 m d'altitude."
+},
+{
+"text": "Quel désert couvre une grande partie du nord-ouest de la Chine dans le bassin du Tarim ?",
+"options": ["Gobi", "Taklamakan", "Ordos", "Badain Jaran"],
+"correct": 1,
+"note": "Entouré de hautes chaînes de montagnes."
+},
+{
+"text": "Quelle est la profondeur maximale approximative de la fosse de Porto Rico ?",
+"options": ["6 400 m", "8 376 m", "9 900 m", "10 900 m"],
+"correct": 1,
+"note": "Record de l'océan Atlantique."
+},
+{
+"text": "Quel pays d'Europe du Nord a pour capitale Reykjavik ?",
+"options": ["Norvège", "Islande", "Finlande", "Estonie"],
+"correct": 1,
+"note": "La capitale la plus septentrionale d'un État souverain."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Nairobi et Le Cap ?",
+"options": ["Environ 2 200 km", "Environ 3 690 km", "Environ 5 400 km", "Environ 7 100 km"],
+"correct": 1,
+"note": "Environ 3 690 km d'est en sud-ouest de l'Afrique."
+},
+{
+"text": "Quel est le plus grand pays de la péninsule arabique ?",
+"options": ["Yémen", "Arabie saoudite", "Oman", "Émirats arabes unis"],
+"correct": 1,
+"note": "Plus de 2 millions de km²."
+},
+{
+"text": "Quel détroit sépare l'île du Sud de l'île du Nord en Nouvelle-Zélande ?",
+"options": ["Détroit de Bass", "Détroit de Cook", "Détroit de Foveaux", "Détroit de Torres"],
+"correct": 1,
+"note": "Relie la mer de Tasman au Pacifique Sud."
+},
+{
+"text": "Quelle est l'altitude approximative du mont Elbrouz (Caucase) ?",
+"options": ["4 642 m", "5 642 m", "6 642 m", "7 142 m"],
+"correct": 1,
+"note": "Souvent considéré comme le point culminant d'Europe."
+},
+{
+"text": "Quel fleuve traverse Bagdad en Irak ?",
+"options": ["Euphrate", "Tigre", "Jourdain", "Oronte"],
+"correct": 1,
+"note": "Avec l'Euphrate, il forme la Mésopotamie historique."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Montréal et Paris ?",
+"options": ["Environ 3 500 km", "Environ 5 520 km", "Environ 7 600 km", "Environ 9 300 km"],
+"correct": 1,
+"note": "Environ 5 520 km au-dessus de l'Atlantique Nord."
+},
+{
+"text": "Quel pays d'Asie centrale est bordé par la mer d'Aral (aujourd'hui très réduite) ?",
+"options": ["Mongolie", "Ouzbékistan", "Kirghizistan", "Népal"],
+"correct": 1,
+"note": "Partagée avec le Kazakhstan."
+},
+{
+"text": "Quel est le nom du détroit entre la péninsule Malaise et Sumatra ?",
+"options": ["Détroit de la Sonde", "Détroit de Malacca", "Détroit de Makassar", "Détroit de Lombok"],
+"correct": 1,
+"note": "L'un des axes maritimes les plus fréquentés au monde."
+},
+{
+"text": "Quelle est la capitale de la Colombie ?",
+"options": ["Medellín", "Bogotá", "Cali", "Carthagène"],
+"correct": 1,
+"note": "Située sur un plateau andin à environ 2 640 m."
+},
+{
+"text": "Quel plateau volcanique occupe une grande partie de l'Inde péninsulaire ?",
+"options": ["Plateau du Tibet", "Plateau du Deccan", "Plateau d'Anatolie", "Altiplano"],
+"correct": 1,
+"note": "Entre les Ghâts occidentaux et orientaux."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Séoul et Taipei ?",
+"options": ["Environ 750 km", "Environ 1 480 km", "Environ 2 650 km", "Environ 3 900 km"],
+"correct": 1,
+"note": "Environ 1 480 km en mer de Chine orientale."
+},
+{
+"text": "Quel est le plus long fleuve d'Amérique du Nord ?",
+"options": ["Colorado", "Missouri-Mississippi", "Rio Grande", "Yukon"],
+"correct": 1,
+"note": "Le système Missouri-Mississippi dépasse 6 200 km."
+},
+{
+"text": "Quel pays insulaire des Caraïbes partage l'île d'Hispaniola avec Haïti ?",
+"options": ["Jamaïque", "République dominicaine", "Porto Rico", "Cuba"],
+"correct": 1,
+"note": "À l'est de l'île."
+},
+{
+"text": "Quelle est l'altitude approximative du mont Kenya ?",
+"options": ["4 199 m", "5 199 m", "6 199 m", "6 899 m"],
+"correct": 1,
+"note": "Deuxième plus haut sommet d'Afrique."
+},
+{
+"text": "Quel golfe sépare l'Iran de la péninsule arabique ?",
+"options": ["Golfe d'Aden", "Golfe Persique", "Golfe du Bengale", "Golfe de Thaïlande"],
+"correct": 1,
+"note": "Relié à l'océan Indien par le détroit d'Ormuz."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Varsovie et Madrid ?",
+"options": ["Environ 1 200 km", "Environ 2 290 km", "Environ 3 500 km", "Environ 4 700 km"],
+"correct": 1,
+"note": "Environ 2 290 km à travers l'Europe."
+},
+{
+"text": "Quel est le plus grand lac salé du monde (par superficie) ?",
+"options": ["Mer Morte", "Mer Caspienne", "Grand Lac Salé", "Lac Eyre"],
+"correct": 1,
+"note": "Considéré comme une mer fermée ou un lac endoréique."
+},
+{
+"text": "Quel pays d'Afrique australe est entièrement enclavé dans l'Afrique du Sud ?",
+"options": ["Eswatini", "Lesotho", "Botswana", "Malawi"],
+"correct": 1,
+"note": "Entièrement au-dessus de 1 000 m d'altitude."
+},
+{
+"text": "Quelle est la capitale de la Thaïlande ?",
+"options": ["Chiang Mai", "Bangkok", "Phuket", "Pattaya"],
+"correct": 1,
+"note": "Sur le delta de la Chao Phraya."
+},
+{
+"text": "Quel détroit relie la mer Rouge au golfe d'Aden ?",
+"options": ["Ormuz", "Bab-el-Mandeb", "Bosphore", "Gibraltar"],
+"correct": 1,
+"note": "Entre l'Érythrée/Djibouti et le Yémen."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Lima et Miami ?",
+"options": ["Environ 2 100 km", "Environ 4 220 km", "Environ 6 500 km", "Environ 8 400 km"],
+"correct": 1,
+"note": "Environ 4 220 km entre l'Amérique du Sud et la Floride."
+},
+{
+"text": "Quel archipel japonais est le plus méridional et le plus proche de Taïwan ?",
+"options": ["Hokkaido", "Okinawa (Ryukyu)", "Izu", "Bonin"],
+"correct": 1,
+"note": "Au sud-ouest de l'archipel."
+},
+{
+"text": "Quelle est la profondeur maximale approximative du lac Tanganyika ?",
+"options": ["870 m", "1 470 m", "2 050 m", "2 600 m"],
+"correct": 1,
+"note": "Deuxième lac le plus profond du monde."
+},
+{
+"text": "Quel pays d'Amérique du Sud a pour capitale Montevideo ?",
+"options": ["Paraguay", "Uruguay", "Bolivie", "Chili"],
+"correct": 1,
+"note": "Sur l'estuaire du Río de la Plata."
+},
+{
+"text": "Quel massif montagneux s'étend de l'Espagne au Portugal et forme la Meseta ?",
+"options": ["Pyrénées", "Système central / Cordillère ibérique", "Sierra Nevada", "Monts Cantabriques"],
+"correct": 1,
+"note": "Au cœur de la péninsule Ibérique."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Dublin et Rome ?",
+"options": ["Environ 1 100 km", "Environ 2 015 km", "Environ 3 200 km", "Environ 4 400 km"],
+"correct": 1,
+"note": "Environ 2 015 km du nord-ouest au sud de l'Europe."
+},
+{
+"text": "Quel fleuve traverse Le Caire avant de former son delta ?",
+"options": ["Nil", "Euphrate", "Jourdain", "Suez"],
+"correct": 0,
+"note": "Le Nil se divise en branches de Rosette et de Damiette."
+},
+{
+"text": "Quelle est la capitale de la Lettonie ?",
+"options": ["Tallinn", "Riga", "Vilnius", "Kaunas"],
+"correct": 1,
+"note": "L'un des trois États baltes."
+},
+{
+"text": "Quel désert s'étend sur le sud-ouest des États-Unis et le nord du Mexique ?",
+"options": ["Mojave", "Sonora", "Grand Bassin", "Chihuahua"],
+"correct": 1,
+"note": "Célèbre pour ses cactus saguaros."
+},
+{
+"text": "Quelle est l'altitude approximative du mont Vinson ?",
+"options": ["3 892 m", "4 892 m", "5 892 m", "6 292 m"],
+"correct": 1,
+"note": "Point culminant de l'Antarctique."
+},
+{
+"text": "Quelle mer borde le nord de la Russie européenne et la Norvège orientale ?",
+"options": ["Mer Blanche", "Mer de Barents", "Mer de Kara", "Mer de Norvège"],
+"correct": 1,
+"note": "Dans l'océan Arctique."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Tokyo et Honolulu ?",
+"options": ["Environ 3 200 km", "Environ 6 200 km", "Environ 9 300 km", "Environ 11 900 km"],
+"correct": 1,
+"note": "Environ 6 200 km à travers le Pacifique."
+},
+{
+"text": "Quel pays d'Asie du Sud est une île au sud-est de l'Inde ?",
+"options": ["Maldives", "Sri Lanka", "Taïwan", "Chypre"],
+"correct": 1,
+"note": "Séparée de l'Inde par le détroit de Palk."
+},
+{
+"text": "Quelle est la capitale de la Lituanie ?",
+"options": ["Riga", "Vilnius", "Tallinn", "Gdansk"],
+"correct": 1,
+"note": "Au sud des pays baltes."
+},
+{
+"text": "Quel détroit relie la mer Noire à la mer d'Azov ?",
+"options": ["Bosphore", "Détroit de Kertch", "Dardanelles", "Détroit d'Otrante"],
+"correct": 1,
+"note": "Entre la péninsule de Crimée et la Russie."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Johannesbourg et Dubaï ?",
+"options": ["Environ 3 100 km", "Environ 6 400 km", "Environ 9 200 km", "Environ 11 500 km"],
+"correct": 1,
+"note": "Environ 6 400 km entre l'Afrique australe et le Golfe."
+},
+{
+"text": "Quel est le plus haut sommet de l'Asie du Sud-Est continentale ?",
+"options": ["Fansipan", "Hkakabo Razi", "Doi Inthanon", "Phou Bia"],
+"correct": 1,
+"note": "5 881 m au nord de la Birmanie (Myanmar)."
+},
+{
+"text": "Quel lac d'Afrique de l'Est fait partie de la frontière entre la RDC et le Rwanda ?",
+"options": ["Lac Albert", "Lac Kivu", "Lac Édouard", "Lac Turkana"],
+"correct": 1,
+"note": "Connu pour son méthane dissous en profondeur."
+},
+{
+"text": "Quelle est la capitale de l'Estonie ?",
+"options": ["Riga", "Tallinn", "Helsinki", "Turku"],
+"correct": 1,
+"note": "Face à Helsinki de l'autre côté du golfe de Finlande."
+},
+{
+"text": "Quel courant marin chaud adoucit le climat de l'Europe occidentale ?",
+"options": ["Courant du Labrador", "Gulf Stream / Dérive nord-atlantique", "Courant de Humboldt", "Courant du Benguela"],
+"correct": 1,
+"note": "Transporte des eaux chaudes vers l'Atlantique Nord."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Sydney et Perth ?",
+"options": ["Environ 1 800 km", "Environ 3 290 km", "Environ 5 100 km", "Environ 6 800 km"],
+"correct": 1,
+"note": "Environ 3 290 km d'une côte à l'autre de l'Australie."
+},
+{
+"text": "Quel plateau désertique d'Afrique du Sud est célèbre pour ses canyons et ses diamants ?",
+"options": ["Karoo", "Namib", "Danakil", "Rub al-Khali"],
+"correct": 0,
+"note": "Vaste région semi-désertique."
+},
+{
+"text": "Quelle est la capitale du Sri Lanka (administrative/législative) ?",
+"options": ["Colombo", "Sri Jayawardenapura Kotte", "Kandy", "Galle"],
+"correct": 1,
+"note": "Colombo reste la principale ville économique."
+},
+{
+"text": "Quel archipel de l'océan Atlantique Sud est un territoire britannique d'outre-mer ?",
+"options": ["Cap-Vert", "Îles Malouines (Falkland)", "Madère", "Shetland"],
+"correct": 1,
+"note": "Au sud-est de l'Argentine."
+},
+{
+"text": "Quelle est l'altitude approximative du Puncak Jaya ?",
+"options": ["3 884 m", "4 884 m", "5 884 m", "6 484 m"],
+"correct": 1,
+"note": "Point culminant de la Nouvelle-Guinée."
+},
+{
+"text": "Quel détroit sépare la péninsule du Kamtchatka de l'île d'Hokkaido ?",
+"options": ["Détroit de Béring", "Mer d'Okhotsk / Kouriles", "Détroit de Tsugaru", "Détroit de Tartarie"],
+"correct": 1,
+"note": "La chaîne des Kouriles relie les deux zones."
+},
+{
+"text": "Quelle est la distance approximative à vol d'oiseau entre Mexico et Madrid ?",
+"options": ["Environ 5 800 km", "Environ 9 070 km", "Environ 12 100 km", "Environ 14 500 km"],
+"correct": 1,
+"note": "Environ 9 070 km entre le Mexique et l'Espagne."
+},
+{
+"text": "Quel est le plus grand bassin fluvial du monde par son débit ?",
+"options": ["Congo", "Amazone", "Mississippi", "Mékong"],
+"correct": 1,
+"note": "Représente environ un cinquième du débit fluvial mondial."
+},
+{
+"text": "Quelle est la capitale du Cameroun ?",
+"options": ["Douala", "Yaoundé", "Garoua", "Bamenda"],
+"correct": 1,
+"note": "Douala est la métropole économique."
 }
 ]
