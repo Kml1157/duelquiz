@@ -1270,7 +1270,7 @@
 "options": ["L’aigle royal", "La chauve-souris (roussette)", "Le condor", "L’albatros"],
 "correct": 1,
 "note": "Les chauves-souris sont les seuls mammifères capables de voler activement."
-}
+},
 {
 "text": "Quel est le nom du plus grand mammifère volant ?",
 "options": ["L’aigle royal", "La chauve-souris (roussette)", "Le condor", "L’albatros"],
