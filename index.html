@@ -1544,13 +1544,18 @@
       }
       showToast('Défi copié ! Colle-le dans Snapchat.');
     }
-    /*************************************************************************
+/*************************************************************************
      * INITIALISATION
      *************************************************************************/
     function init() {
       trackEvent('visit');
       renderThemes();
       checkUrlForChallenge();
+
+      const bindClick = (id, handler) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', handler);
+      };
 
       const statsModal = document.getElementById('stats-modal');
       const openStats = () => {
@@ -1562,19 +1567,21 @@
         statsModal.classList.add('hidden');
         statsModal.classList.remove('flex');
       };
-      document.getElementById('btn-stats-open').addEventListener('click', openStats);
-      document.getElementById('btn-stats-close').addEventListener('click', closeStats);
-      document.getElementById('btn-stats-ok').addEventListener('click', closeStats);
-      document.getElementById('btn-stats-reset').addEventListener('click', () => {
+      bindClick('btn-stats-open', openStats);
+      bindClick('btn-stats-close', closeStats);
+      bindClick('btn-stats-ok', closeStats);
+      bindClick('btn-stats-reset', () => {
         saveStats({ visits: 1, games: 0, shares: 0, themes: {} });
         renderStatsModal();
         showToast('Stats réinitialisées');
       });
-      statsModal.addEventListener('click', (e) => {
-        if (e.target === statsModal) closeStats();
-      });
+      if (statsModal) {
+        statsModal.addEventListener('click', (e) => {
+          if (e.target === statsModal) closeStats();
+        });
+      }
 
-      document.getElementById('btn-sound-toggle').addEventListener('click', () => {
+      bindClick('btn-sound-toggle', () => {
         AudioEngine.init();
         AudioEngine.enabled = !AudioEngine.enabled;
         document.getElementById('sound-icon').textContent = AudioEngine.enabled ? '🔊' : '🔇';
@@ -1586,15 +1593,15 @@
         }
       });
 
-      document.getElementById('btn-home-logo').addEventListener('click', () => {
+      bindClick('btn-home-logo', () => {
         stopTimer();
         AudioEngine.stopMusic();
         showScreen('screen-home');
       });
 
-      document.getElementById('btn-start').addEventListener('click', startQuiz);
+      bindClick('btn-start', startQuiz);
 
-      document.getElementById('btn-simulate').addEventListener('click', () => {
+      bindClick('btn-simulate', () => {
         const theme = QUIZ_DATA[0];
         const fakeChallenge = {
           t: theme.id,
@@ -1607,30 +1614,31 @@
         showToast('Défi de Julien chargé !');
       });
 
-      document.getElementById('btn-replay-home').addEventListener('click', () => {
+      bindClick('btn-replay-home', () => {
         clearIncomingChallenge();
         showScreen('screen-home');
       });
-      document.getElementById('btn-new-theme-duel').addEventListener('click', () => {
+      bindClick('btn-new-theme-duel', () => {
         clearIncomingChallenge();
         showScreen('screen-home');
       });
 
-      document.getElementById('btn-copy-link').addEventListener('click', () => {
+      bindClick('btn-copy-link', () => {
         trackEvent('share');
         copyTextToClipboard(state.currentChallengeUrl);
       });
-      document.getElementById('btn-copy-revenge').addEventListener('click', () => {
+      bindClick('btn-copy-revenge', () => {
         trackEvent('share');
         copyTextToClipboard(state.currentChallengeUrl);
       });
-      document.getElementById('btn-whatsapp').addEventListener('click', () => trackEvent('share'));
-      document.getElementById('btn-revenge-whatsapp').addEventListener('click', () => trackEvent('share'));
-      document.getElementById('btn-messenger').addEventListener('click', shareToMessenger);
-      document.getElementById('btn-revenge-messenger').addEventListener('click', shareToMessenger);
-      document.getElementById('btn-snapchat').addEventListener('click', shareToSnapchat);
-      document.getElementById('btn-revenge-snapchat').addEventListener('click', shareToSnapchat);
-      document.getElementById('btn-revenge-instagram').addEventListener('click', shareToInstagram);
+      bindClick('btn-whatsapp', () => trackEvent('share'));
+      bindClick('btn-revenge-whatsapp', () => trackEvent('share'));
+      bindClick('btn-messenger', shareToMessenger);
+      bindClick('btn-revenge-messenger', shareToMessenger);
+      bindClick('btn-instagram', shareToInstagram);
+      bindClick('btn-revenge-instagram', shareToInstagram);
+      bindClick('btn-snapchat', shareToSnapchat);
+      bindClick('btn-revenge-snapchat', shareToSnapchat);
     }
 
     document.addEventListener('DOMContentLoaded', init);
